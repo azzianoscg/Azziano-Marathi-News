@@ -1,170 +1,186 @@
 {
-    "lastUpdated": "04-12-2026 | 09:01 PM IST",
+    "lastUpdated": "05-12-2026 | 04:23 AM IST",
     "maharashtra": [
         {
-            "id": "e8d55658e533",
+            "id": "2b63556fbd57",
+            "feed": "maharashtratimes",
+            "title": "Rajendra Shinde Arrested : प्रदीप पूर्णेकर प्रकरणात सर्वात मोठी कारवाई, माजी महापौर मीनाक्षी शिंदे यांचे पती राजेंद्र शिंदे यांना अटक",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-05T01:54:15",
+            "url": "https://maharashtratimes.com/maharashtra/thane/thane-former-mayor-meenakshi-shinde-husband-rajendra-shinde-arrested-in-pradip-purnekar-case/articleshow/136465168.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "561be2773c62",
             "feed": "lokmat",
-            "title": "जिल्हाधिकाऱ्यांच्या नावाने बनावट व्हॉट्सॲप खाते; दोन मोबाईल क्रमांकांचा वापर",
+            "title": "मोठी बातमी! ठाण्याच्या माजी महापौर मीनाक्षी शिंदे यांचे पती राजेंद्र शिंदे यांना एसआयटीकडून अटक; उद्या ठाणे न्यायालयात हजर करणार",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-04T20:59:07",
-            "url": "https://www.lokmat.com/nagpur/fake-whatsapp-account-in-the-name-of-district-magistrate-use-of-two-mobile-numbers-a877-c607/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/whatsapp-scam_2026121833590.jpg",
+            "published": "2026-12-05T00:20:33",
+            "url": "https://www.lokmat.com/maharashtra/pradeep-purnekar-case-rajendra-shinde-husband-of-former-thane-mayor-meenakshi-shinde-arrested-in-pradeep-purnekar-case-by-sit-a607/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/pradip-purnekar-murder-case-rajendra-shinde-arrested-1_2026121833612.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "ad5fe7e0f983",
-            "feed": "lokmat",
-            "title": "लोकप्रतिनिधींनी किमान एक शाळा दत्तक घ्यावी; शिक्षण राज्यमंत्री डॉ. पंकज भोयर यांचे आवाहन",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-04T20:56:54",
-            "url": "https://www.lokmat.com/nagpur/public-representatives-should-adopt-at-least-one-school-minister-of-state-for-education-dr-pankaj-bhoyar-appeals-a873-c607/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/shcol_2026121833589.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "76ae68af010d",
+            "id": "db6c887e59c1",
             "feed": "esakal",
-            "title": "Latest Marathi News Live Update : अनधिकृत फेरीवाल्यांविरोधात भाजप आमदार संजय उपाध्याय आक्रमक",
+            "title": "Gangapur News : पोषण आहार गोदाम सील केल्याचे प्रशासनाचे म्हणणे, प्रत्यक्षात केवळ कुलूप असल्याचा दावा; पत्रकारांच्या प्रश्नांना उत्तरे न देता उपायुक्त निघून गेले",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-04T23:47:00",
+            "url": "https://www.esakal.com/marathwada/gangapur-nutrition-food-warehouse-sealing-controversy-deputy-commissioner-inspection-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-04/67ax15qk/yuvraj-15.jpg",
+            "isBreaking": false,
+            "category_reason": "url"
+        },
+        {
+            "id": "a8eb2631d4b3",
+            "feed": "esakal",
+            "title": "Nashik Kumbh Mela : नाशिक सिंहस्थ कुंभमेळ्याच्या रस्ते कामांत निष्काळजीपणा आढळल्यास अधिकारी आणि ठेकेदारांवर सदोष मनुष्यवधाचा गुन्हा दाखल करणार, मंत्री गिरीश महाजन यांचा इशारा",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-04T20:43:06",
-            "url": "https://www.esakal.com/maharashtra/latest-marathi-news-live-today-04-december-2026-delimitation-controversy-sharad-pawar-ncp-politics-winter-session-weather-update-cm-devendra-fadnavis-tukaram-mundhe-fda-action-up-election-raju-shetti-sugarcane-price-agitation-pm-narendra-modi-amit-shah-rahul-gandhi-bjp-vs-congress-mpsc-exam-gold-rate-mumbai-pune-traffic-update",
-            "image": "https://cf-images.assettype.com/esakal/2026-11-05/qglr7h4m/Latest-Marathi-News-Live-Update",
+            "published": "2026-12-04T23:39:32",
+            "url": "https://www.esakal.com/uttar-maharashtra/nashik/nashik-kumbh-mela-road-safety-girish-mahajan-contractors-officials-action-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-04/sev2fkb0/yuvraj-27.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "a582573d3ef2",
-            "feed": "lokmat",
-            "title": "Top Marathi News Live: एनसीपी नेते अमोल मातेले यांनी ब्रीच कँडी रुग्णालयात जाऊन शरद पवारांची घेतली भेट",
+            "id": "df898669b36d",
+            "feed": "esakal",
+            "title": "Mumbai News : फडणवीसांच्या कामगिरीचे कौतुक, पण महागाईची चिंता; ‘सूत्रम रिसर्च’च्या राज्यभरातील सर्वेक्षणातून झाले स्पष्ट",
             "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-04T20:39:46",
-            "url": "https://www.lokmat.com/maharashtra/maharashtra-marathi-news-live-updates-4-december-2026-delimitation-bill-maharashtra-politics-pm-narendra-modi-amit-shah-supriya-sule-may-join-nda-rahul-gandhi-cm-devendra-fadnavis-drought-rohit-pawar-rbi-repo-rate-a573/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/live-blog-daily_2026021635955.jpeg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "ba221331b19e",
-            "feed": "lokmat",
-            "title": "पुढील वर्षीच्या आरतीपर्यंत इंद्रायणी नदीचे पाणी खऱ्या अर्थाने 'तीर्थ' म्हणून स्वच्छ करण्याचा संकल्प करूया - सुनेत्रा पवार",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-04T20:35:38",
-            "url": "https://www.lokmat.com/pune/let-us-resolve-to-make-the-water-of-the-indrayani-river-clean-and-a-teerth-in-the-true-sense-by-next-years-aarti-sunetra-pawar-a727/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/nm-sunetra-pawar-alandi_2026121833582.jpg",
+            "published": "2026-12-04T23:23:44",
+            "url": "https://www.esakal.com/mumbai/praise-for-cm-devendra-fadnaviss-performance-but-concern-over-inflation-revealed-in-statewide-survey-by-sutram-research-pjp78",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-04/qlytfwe4/CM-Devendra-Fadnavis",
             "isBreaking": false,
             "category_reason": "feed"
         }
     ],
     "india": [
         {
-            "id": "5a28bc55e0f8",
-            "feed": "lokmat",
-            "title": "श्रद्धाच्या लावणीवर गौतमी पाटील फिदा; 'जी जी रे जी' गाण्यावर थिरकतानाचा व्हिडीओ व्हायरल",
+            "id": "e345800ca819",
+            "feed": "maharashtratimes",
+            "title": "अंकभविष्य 5 December 2026: मूलांक 1 व्यवसायात संधी लाभदायक! मूलांक 6 मतभेद दूर करा! जाणून घ्या, अंकशास्त्रानुसार तुमचे राशिभविष्य",
             "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-04T20:50:10",
-            "url": "https://www.lokmat.com/filmy/marathi-cinema/gautami-patil-dances-to-shraddha-kapoors-lavani-song-ji-ji-re-ji-from-eetha-a603/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/gautami-patil-eetha-movie_2026121833587.jpeg",
+            "published": "2026-12-05T04:00:00",
+            "url": "https://maharashtratimes.com/astro/numerology/numerology-horoscope-5-december-2026-kalanidhi-yog-today-daily-astrology-ank-bhavishya-prediction-marathi/articleshow/136412169.cms",
+            "image": "",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "406c7aaad853",
+            "id": "16213192afe5",
+            "feed": "lokmat",
+            "title": "शरद पवारांची राष्ट्रवादी, लालू यादवांची आरजेडी 'इंडिया' आघाडीतून बाहेर पडणार? भोपाळमधील भव्य रॅलीही पुढे ढकलली",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "india"
+            },
+            "published": "2026-12-05T00:07:45",
+            "url": "https://www.lokmat.com/national/india-alliance-ncp-sp-rjd-split-will-sharad-pawars-nationalist-congress-party-and-lalu-yadavs-rjd-exit-the-india-alliance-the-grand-rally-in-bhopal-has-also-been-postponed-a607/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/sharad-pawar-ncp-lalu-prasad-yadav-rjd-to-leave-india-congress_2026121833611.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "c53ae7d7ed1d",
             "feed": "esakal",
-            "title": "Salman Khan: प्रदर्शनाच्या दिवशीच सलमानच्या 'मातृभूमी'ला न्यायालयाचा दणका; नेमके काय घडले?",
+            "title": "रोज भात खाऊनही साऊथचे लोक बारीक कसे राहतात? ते कोणता तांदूळ खातात?",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-04T20:44:31",
-            "url": "https://www.esakal.com/desh/salman-khan-maatrubhoomi-madirapan-song-high-court-ban-film-screening-asj81",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-04/ntrjrjyh/news-59.jpg",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "e4e7aaaab4b7",
-            "feed": "lokmat",
-            "title": "थंडीत करा चमचमीत मुगाच्या डाळीचं पौष्टीक थालिपीठ; सोपी रेसिपी, १ घास खाताच मन होईल तृप्त",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-04T20:42:35",
-            "url": "https://www.lokmat.com/sakhi/photos/food/winter-special-moong-dal-thalipith-recipe-how-to-make-moong-dal-thalipith-a648/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/whatsapp-image-2026-12-04-at-5.11.20-pm_2026121833583.jpeg",
+            "published": "2026-12-04T23:09:27",
+            "url": "https://www.esakal.com/ampstories/web-story/why-south-indians-dont-gain-weight-eating-rice-marathi-sam01",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-04/t8w3bqu9/12.png",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "1f5d962c7362",
+            "id": "305b4e4b1415",
             "feed": "lokmat",
-            "title": "विधानसभा अध्यक्ष राहुल नार्वेकरांनी केली दुष्काळग्रस्त भागाची पाहणी; ठाणेगाव शिवाराला भेट; कापूस, संत्रा, विहिरींची...",
+            "title": "लालू प्रसाद यादवांच्या मुलीने घर सोडले; परिसीमन विधेयकातील क्रॉस-व्होटिंगनंतर यादव कुटुंबात मोठा स्फोट",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
-                "category": null
+                "category": "india"
             },
-            "published": "2026-12-04T20:32:53",
-            "url": "https://www.lokmat.com/vardha/wardha-drought-situation-assembly-speaker-rahul-narvekar-inspects-drought-hit-areas-visits-thanegaon-shivara-cotton-oranges-wells-water-shortage-a793-c1020/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/karanja-ghadge-news_2026121833571.jpeg",
+            "published": "2026-12-04T22:47:04",
+            "url": "https://www.lokmat.com/national/rohini-acharya-leaves-lalu-home-lalu-prasad-yadavs-daughter-leaves-home-big-blow-in-yadav-family-after-cross-voting-in-delimitation-bill-a607/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/rohini-acharya-ewt4_2026121833610.jpg",
             "isBreaking": false,
-            "category_reason": "default"
+            "category_reason": "feed"
         },
         {
-            "id": "506ced634bfa",
-            "feed": "esakal",
-            "title": "Premium|HIV Infection in India : “संसर्ग घटले, मृत्यू घटले; पण एचआयव्हीची लढाई अद्याप संपली नाही”",
+            "id": "027bde2c7316",
+            "feed": "maharashtratimes",
+            "title": "आजचे राशिभविष्य 5 डिसेंबर 2026 : शनिदेवाची राहणार या राशींवर कृपा तर यांच्यासाठी अग्निपरीक्षेचा दिवस ! पहा तुमचे आजचे राशिभविष्य काय सांगते !",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-04T20:11:44",
-            "url": "https://www.esakal.com/premium-article/hiv-infection-aids-deaths-india-progress-955-targets-treatment-challenges-amp17",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-04/4o2rmbpa/Abhi-2026-12-04T200243.719.jpg",
+            "published": "2026-12-04T22:46:00",
+            "url": "https://maharashtratimes.com/astro/daily-rashi-bhavishya/todays-horoscope-5-december-2026-aajache-dainik-rashi-bhavishya-daily-prediction/articleshow/136459731.cms",
+            "image": "",
             "isBreaking": false,
-            "category_reason": "keyword"
+            "category_reason": "default"
         }
     ],
     "world": [
+        {
+            "id": "d9c6e480d649",
+            "feed": "maharashtratimes",
+            "title": "Purple Gold Coin: सोनं चक्क जांभळ्या रंगाचं! सौदी अरेबियाच्या अनोख्या नाण्याची जगभर चर्चा, काय आहे खासियत ?",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": "world"
+            },
+            "published": "2026-12-04T23:03:40",
+            "url": "https://maharashtratimes.com/international/international-news/worlds-first-purple-gold-coin-in-saudi-arabia-what-makes-it-so-special/articleshow/136460868.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
         {
             "id": "1e907a8e0c17",
             "feed": "maharashtratimes",
@@ -214,22 +230,6 @@
             "category_reason": "feed"
         },
         {
-            "id": "7dbc181ff3ce",
-            "feed": "lokmat",
-            "title": "दुबईची बिग तिकीट लॉटरी जिंकली! अपर्णा देवानंदना लागला ६३.३४ कोटींचा महाजॅकपॉट; लकी नंबर कामी आला नाही...",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "world"
-            },
-            "published": "2026-12-04T18:09:09",
-            "url": "https://www.lokmat.com/international/indian-woman-wins-big-ticket-lottery-uae-dubais-big-ticket-lottery-won-aparna-devanand-hits-rs-6334-crores-jackpot-lucky-number-didnt-work-a607/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/uae-63-crores-lottery_2026121833502.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
             "id": "2c10e3e186d4",
             "feed": "esakal",
             "title": "Nvidia CEO: होय, ॲलिससोबत शारीरिक संबंध होते; पण आमच्यात प्रेम नव्हते! जेन्सेन हुआंग यांची सिनेटमध्ये कबुली",
@@ -248,55 +248,87 @@
     ],
     "sports": [
         {
-            "id": "cd7023eaa7b9",
-            "feed": "lokmat",
-            "title": "IND vs SL T20I : संजूसह भुवीलाही ठेंगा! 'वंडर बॉय'सोबत आशिया कपमध्ये चमकलेल्या स्टारचं ३ वर्षांनी कमबॅक",
+            "id": "6f12a280e93a",
+            "feed": "maharashtratimes",
+            "title": "MUM vs RAJ : मुंबईकडून राजस्थानसमोर 207 धावांचं आव्हान, शेवटच्या ओव्हरपर्यंत गेलेल्या सामन्यात कोण विजयी?",
             "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
                 "category": "sports"
             },
-            "published": "2026-12-04T20:45:09",
-            "url": "https://www.lokmat.com/cricket/news/ind-vs-sl-t20i-sanju-samson-bhuvneshwar-kumar-snubbed-shahbaz-ahmed-makes-comeback-after-3-years-alongside-wonder-boy-vaibhav-suryavanshi-a1004/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/ind-vs-sl-t20i-m_2026121833585.jpg",
+            "published": "2026-12-04T23:47:15",
+            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/smat-2026-raj-vs-mum-rajasthan-won-by-3-wickets-against-mumbaiat-nagpur-captain-manav-suthar-potm/articleshow/136463097.cms",
+            "image": "",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "573c50c12929",
-            "feed": "esakal",
-            "title": "Sub Jr. State Kabaddi Championship: परभणीची विजेतेपदाची हॅट्रिक! अंतिम सामन्यात ठाण्याला चारली पराभवाची धुळ",
+            "id": "2453b93b2334",
+            "feed": "maharashtratimes",
+            "title": "Smat 2026 Final : 122 सामन्यानंतर 2 संघ फिक्स, मुंबईला पराभूत करणाऱ्या आंध्रसमोर बडोदाचं आव्हान, फायनल कधी?",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": "sports"
             },
-            "published": "2026-12-04T20:18:20",
-            "url": "https://www.esakal.com/krida/parbhani-maharashtra-sub-juniorkabaddi-championship-winner-hat-trick-derwan-chiplun-psk96",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-04/rbmlu3l0/Parbhani-37th-Sub-Junior-State-Kabaddi-Championship.jpg",
+            "published": "2026-12-04T22:09:50",
+            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/smat-2026-ap-vs-brd-baroda-and-andhra-qualified-for-final-now-clash-on-6-december-for-title-know-venue-match-time-and-all-details/articleshow/136460333.cms",
+            "image": "",
             "isBreaking": false,
-            "category_reason": "url"
+            "category_reason": "feed"
         },
         {
-            "id": "4fd4265771ee",
+            "id": "4913d9c93bc9",
             "feed": "esakal",
-            "title": "IND vs SL: श्रीलंकेविरुद्धच्या मालिकांसाठी भारतीय संघाची घोषणा! कधी आणि कुठे होणार सामने? पाहा संपूर्ण Schedule, पुण्यातही मॅच",
+            "title": "SMAT: सूर्यकुमारने ७ धावांवर OUT, तरी नोंदवला मोठा विक्रम, थेट विराट-रोहितच्या पंक्तीत; शिवम दुबेचीही फिफ्टी, पण तरी मुंबईचा पराभव",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": "sports"
             },
-            "published": "2026-12-04T20:01:55",
-            "url": "https://www.esakal.com/krida/cricket/india-sri-lanka-squad-odi-t20-series-schedule-pune-date-time-venue-live-streaming-where-to-watch-psk96",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-04/jxaqqrvh/India-Team-1.jpg",
+            "published": "2026-12-04T21:58:35",
+            "url": "https://www.esakal.com/krida/cricket/suryakumar-yadav-t20-record-10-thousand-runs-shivam-dube-half-century-mumbai-vs-rajasthan-smat-2026-psk96",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-04/3slqjypv/Suryakuma-Yadav.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         }
     ],
     "business": [
+        {
+            "id": "6cbfb26ca8d1",
+            "feed": "maharashtratimes",
+            "title": "Gold Auction : ना घडणावळ खर्च, ना वेस्टिंग चार्ज; स्वस्त दराने सोने मिळवण्याची सोपी पद्धत, सोने खरेदीदारांसाठी सोन्याची संधी",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": "business"
+            },
+            "published": "2026-12-04T21:42:33",
+            "url": "https://maharashtratimes.com/business/business-news/how-to-buy-pledged-gold-in-auctions-organized-by-banks-and-nbfc-companies/articleshow/136459635.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "583f70d1830f",
+            "feed": "lokmat",
+            "title": "अमेरिकेचा जॉब डेटा येताच सोन्या-चांदीचा जबरदस्त 'यू-टर्न'! झरझर दर वाढले, पुढे काय...",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "business"
+            },
+            "published": "2026-12-04T21:37:44",
+            "url": "https://www.lokmat.com/photos/business/gold-silver-price-mcx-u-turn-us-jobs-data-gold-and-silver-take-a-huge-u-turn-as-soon-as-us-jobs-data-comes-rates-rise-sharply-what-next-a607/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/gold-price-america-data-come-10-th1_2026121833602.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
         {
             "id": "500b217f2d19",
             "feed": "lokmat",
@@ -312,38 +344,6 @@
             "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/radha-sagar_2026121833569.jpg",
             "isBreaking": false,
             "category_reason": "keyword"
-        },
-        {
-            "id": "901c23e8cf86",
-            "feed": "lokmat",
-            "title": "उसापासून गूळ तयार करण्याचा व्यवसाय, प्लांट उभारणीला किती खर्च येईल, जाणून घ्या संपूर्ण गणित",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-04T19:35:01",
-            "url": "https://www.lokmat.com/agriculture/agri-business/agro-products/jaggery-business-making-from-sugarcane-set-up-plant-cost-know-complete-business-plan-a993/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/gul-udyog_2026121833538.jpeg",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "6c02a5d4591c",
-            "feed": "lokmat",
-            "title": "मुख्यमंत्री पशुधन योजनेत शेळ्यांसाठी किती अनुदान मिळते, कोणती कागदपत्रे लागतील, वाचा सविस्तर",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-04T19:00:02",
-            "url": "https://www.lokmat.com/agriculture/agri-business/dairy/sheli-palan-goat-farm-scheme-subsidy-under-the-chief-ministers-livestock-scheme-read-in-detail-a993/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/sheli-bili_2026121833535.jpeg",
-            "isBreaking": false,
-            "category_reason": "url"
         }
     ]
 }
