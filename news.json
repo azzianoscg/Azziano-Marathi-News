@@ -1,333 +1,349 @@
 {
-    "lastUpdated": "03-12-2026 | 01:58 PM IST",
+    "lastUpdated": "04-12-2026 | 12:25 PM IST",
     "maharashtra": [
         {
-            "id": "5e269ca90184",
-            "feed": "maharashtratimes",
-            "title": "Mahaparinirvan Din: महापरिनिर्वाण दिनानिमित्त मध्य रेल्वेचा मोठा निर्णय; अनुयायांसाठी 12 विशेष लोकल धावणार, पाहा वेळापत्रक",
+            "id": "76ae68af010d",
+            "feed": "esakal",
+            "title": "Latest Marathi News Live Update :   राज ठाकरेंची कोर्टात हजेरी; जामीन मंजूर, खटला लवकर निकाली काढण्याचे आदेश",
             "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-03T13:55:56",
-            "url": "https://maharashtratimes.com/maharashtra/mumbai-news/central-railway-decided-to-run-12-special-local-trains-on-mahaparinirvan-din-6-december-2026/articleshow/136408355.cms",
-            "image": "",
+            "published": "2026-12-04T12:21:49",
+            "url": "https://www.esakal.com/maharashtra/latest-marathi-news-live-today-04-december-2026-delimitation-controversy-sharad-pawar-ncp-politics-winter-session-weather-update-cm-devendra-fadnavis-tukaram-mundhe-fda-action-up-election-raju-shetti-sugarcane-price-agitation-pm-narendra-modi-amit-shah-rahul-gandhi-bjp-vs-congress-mpsc-exam-gold-rate-mumbai-pune-traffic-update",
+            "image": "https://cf-images.assettype.com/esakal/2026-11-05/qglr7h4m/Latest-Marathi-News-Live-Update",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "3e6e65de7400",
+            "id": "b891a3a4d153",
             "feed": "lokmat",
-            "title": "तिकीट नाही म्हणून प्रवासी हक्क नाकारता येणार नाही",
+            "title": "कोल्हापूर जिल्हा परिषदेत परवाना रद्द कंपनीकडून औषध पुरवठा; साडेतीन कोटींचा घोटाळा",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-03T13:55:49",
-            "url": "https://www.lokmat.com/mumbai/passenger-rights-cannot-be-denied-due-to-lack-of-ticket-a653/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/court-gds-sd-fd-ssf_2026121832376.jpg",
+            "published": "2026-12-04T12:17:47",
+            "url": "https://www.lokmat.com/kolhapur/kolhapur-zilla-parishad-supplies-medicines-from-a-company-with-a-revoked-license-scam-worth-rs-3-crore-a746/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/zp-medical-news_2026121833022.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "f7625c89b32b",
+            "id": "3ea2e8ae7901",
             "feed": "lokmat",
-            "title": "सरकारी डाॅक्टरांना खासगी प्रॅक्टिस आता पडणार महागात; शासनाची नजर, होणार थेट निलंबन",
+            "title": "रोहित पवारांना काँग्रेसचं प्रदेशाध्यक्षपद? विजय वडेट्टीवारांनी एकाच वाक्यात विषय संपवला",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-03T13:55:42",
-            "url": "https://www.lokmat.com/chhatrapati-sambhajinagar/chhatrapati-sambhajinagar-private-practice-by-government-doctors-to-invite-strict-disciplinary-action-ghati-hospital-administration-gears-up-a320/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/chhatrapati-sambhajinagar-government-medical-college-hospital-ghati-strict-action-against-private-practice-by-government-doctors-dean-dr-shivaji-sukre-medical-education-department-order-december-2026_2026121832368.jpg",
+            "published": "2026-12-04T12:15:51",
+            "url": "https://www.lokmat.com/maharashtra/rohit-pawar-to-be-congress-state-president-vijay-vadettiwar-ended-the-topic-in-one-sentence-a629/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/vijay-wadettiwar-congress-on-rohit-pawar-1_2026121833016.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "4ba02b5bc5d3",
-            "feed": "maharashtratimes",
-            "title": "Property Tax Bill: मालमत्ता करदेयक, पावती व्हॉट्सॲपवर;मुंबई महापालिकेची करदात्यांसाठी डिजिटल सुविधा",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-03T13:52:26",
-            "url": "https://maharashtratimes.com/maharashtra/mumbai-news/mumbai-municipal-corporation-will-send-property-tax-bill-to-taxpayers-on-whatsapp/articleshow/136408218.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "7f2cc01c245e",
+            "id": "fcb0c505aa13",
             "feed": "lokmat",
-            "title": "माझ्या बोलण्याने अनेक वाद झाले, माझे पुतळे जाळले, आता जे बोलायचे आहे ते संमेलनातच बोलेन - डॉ. शरणकुमार लिंबाळे",
+            "title": "१३५० प्रेगाबालिन कॅप्सूल जप्त,अंतर्वस्त्रांमध्ये लपविल्या होत्या गोळ्या; मुंबई विमानतळावरील कारवाई",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-03T13:51:55",
-            "url": "https://www.lokmat.com/pune/my-speech-caused-many-controversies-my-effigies-were-burned-now-i-will-say-what-i-want-to-say-in-the-conference-itself-dr-sharankumar-limbale-a727/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/nm-sharankumar-limbale-4_2026121832369.jpg",
+            "published": "2026-12-04T12:15:27",
+            "url": "https://www.lokmat.com/mumbai/1350-pregabalin-capsules-seized-pills-hidden-in-underwear-action-taken-at-mumbai-airport-a653/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/hgjdnf_2026121833018.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "7c4edd9b69a0",
+            "feed": "lokmat",
+            "title": "अतिक्रमणविरोधी मोहिमेची धुरा महिला अधिकाऱ्यांच्या हाती; १४ दिवसांत ५८ एकर जागा अतिक्रमणमुक्त",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-04T12:14:56",
+            "url": "https://www.lokmat.com/pune/pune-anti-encroachment-campaign-led-by-women-officers-58-acres-of-land-encroached-free-in-14-days-a1008/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/atikramn-vibhag0002_2026121833019.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         }
     ],
     "india": [
         {
-            "id": "1b15e5417f7e",
+            "id": "2b9f97dd635f",
             "feed": "lokmat",
-            "title": "हातात पिस्तुल आणि सफेद कोट! टायगर श्रॉफच्या नवीन चित्रपटाची घोषणा; 'या' तारखेला होणार रिलीज",
+            "title": "'द डर्टी पिक्चर २'मध्ये झीनत अमान यांची भूमिका कोण साकारणार? 'या' अभिनेत्रींच्या नावांची चर्चा",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-03T13:51:07",
-            "url": "https://www.lokmat.com/filmy/bollywood/tiger-shroffs-new-film-hitman-announced-after-attack-on-his-car-will-be-released-on-this-date-a998/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/tiger-shroffs-new-film-hitman-announced-after-attack-on-his-car-will-be-released-on-this-date_2026121832362.jpg",
+            "published": "2026-12-04T12:18:29",
+            "url": "https://www.lokmat.com/filmy/bollywood/the-dirty-picture-2-zeenat-aman-role-actress-a988/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/who-will-play-zeenat-aman-in-the-dirty-picture-2-1_2026121833023.jpg",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "0633444ba1f1",
+            "id": "9fa604d6820d",
             "feed": "maharashtratimes",
-            "title": "Gaurav More On Father : 11 वर्षांपूर्वी  वडिलांनी जगाचा निरोप घेतला, AI मुळे गौरव मोरेच्या आयुष्यात फुलला क्षणभर आनंद, भावुक पोस्ट चर्चेत",
+            "title": "Eetha Social Media Review : ईठाच्या रिलीजनंतर सोशल मीडियावर प्रेक्षकांच्या प्रतिक्रिया समोर, एक म्हणतोय अंगावर काटा आणणारा सिनेमा, तर काही जण अजय-अतुलच्या संगीताच्या प्रेमात!",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-03T13:47:41",
-            "url": "https://maharashtratimes.com/entertainment/entertainment-news/bollywood-news/gaurav-more-emotional-on-ai-photo-with-father-on-his-11-th-death-anniversary/articleshow/136408296.cms",
+            "published": "2026-12-04T12:14:26",
+            "url": "https://maharashtratimes.com/entertainment/entertainment-news/bollywood-news/eetha-movie-social-media-review-for-sharddha-kapoor-film/articleshow/136442964.cms",
             "image": "",
             "isBreaking": false,
             "category_reason": "url"
         },
         {
-            "id": "a06c08e93b71",
+            "id": "0d8947a2c70a",
             "feed": "lokmat",
-            "title": "रणबीर कपूरच्या ‘रामायण’मध्ये झळकली, पण पदरी निराशा; सोनिया बलानीने सांगितला अनुभव",
+            "title": "‘डिलिमिटेशन’मुळे POKतील २४ मतदारसंघांचे काय होणार? महत्त्वाची अपडेट समोर, १९५६ला संविधानात...",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
-                "category": null
+                "category": "india"
             },
-            "published": "2026-12-03T13:47:09",
-            "url": "https://www.lokmat.com/filmy/bollywood/ramayana-actress-sonia-balani-breaks-down-after-her-scenes-as-urmila-were-cut-from-the-film-a603/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/ramayana-actress-sonia-balani_2026121832366.jpeg",
+            "published": "2026-12-04T12:11:54",
+            "url": "https://www.lokmat.com/national/what-will-happen-to-the-24-constituencies-in-pakistan-oriented-kashmir-pok-due-to-delimitation-bill-2026-important-update-a719/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/delimitation-2026-impact-on-pok-seats_2026121833015.jpg",
             "isBreaking": false,
-            "category_reason": "default"
+            "category_reason": "feed"
         },
         {
-            "id": "abfd96726a75",
-            "feed": "lokmat",
-            "title": "Datta Jayanti 2026: ३ ते २३ डिसेंबर या २१ दिवसांत करा 'या' ३ पैकी कोणतीही एक दत्तउपासना; होईल गुरुकृपा!",
+            "id": "1b4c7ffa1ba2",
+            "feed": "esakal",
+            "title": "Shiva Sharma Case: श्रद्धा दुबेच्या अडचणी वाढल्या? शिवा शर्मा केसमध्ये मोठा खुलासा! चौथ्या मजल्यावरून पुतळा टाकला अन्..",
             "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-03T13:46:26",
-            "url": "https://www.lokmat.com/bhakti/datta-jayanti-2026-perform-any-one-of-these-3-datta-upasanas-during-the-21-days-from-december-3-to-23-you-will-receive-gurus-grace-a679/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/datta-jayanti-2026-guru-upasana_2026121832364.jpg",
+            "published": "2026-12-04T12:09:15",
+            "url": "https://www.esakal.com/desh/police-examine-forensic-findings-in-the-death-case-of-cafe-operator-shiva-sharma-in-lucknow",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-04/cpiilgbj/Shiva-Sharma-death-case-shraddha-dubey-scene-recreation.jpg.jpeg",
             "isBreaking": false,
             "category_reason": "url"
         },
         {
-            "id": "99624efee196",
+            "id": "da86e954212a",
             "feed": "maharashtratimes",
-            "title": "एक बल्ब बदलण्यासाठी घेतले ४८०० रुपये! लंडनमध्ये राहणाऱ्या भारतीय महिलेचा व्हिडीओ व्हायरल, लोक म्हणाले, मायदेशी परत या पैसे वाचतील",
+            "title": "३० वर्षांचं कर्ज ३ वर्षांत फेडलं! नोकरी गेल्यानंतरही कसे परत केले ६३ लाख? तरुणानं सांगितली खास युक्ती, रेडिट पोस्ट व्हायरल",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-03T13:36:08",
-            "url": "https://maharashtratimes.com/viral/viral-news/one-bulb-40-pounds-indian-womans-london-experience-sparks-debate/articleshow/136408801.cms",
+            "published": "2026-12-04T12:09:01",
+            "url": "https://maharashtratimes.com/viral/viral-news/a-man-paid-off-his-63-lakh-home-loan-in-just-3-years-heres-how-he-shared-his-experience-on-reddit/articleshow/136443310.cms",
             "image": "",
             "isBreaking": false,
-            "category_reason": "keyword"
+            "category_reason": "default"
         }
     ],
     "world": [
         {
-            "id": "e530bc134816",
-            "feed": "lokmat",
-            "title": "Panchayat 5: नापास झाल्याने शिक्षण सोडलं, कोणाला न सांगता मुंबईत आला! कोण आहे DSP राकेश?",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-03T13:13:43",
-            "url": "https://www.lokmat.com/filmy/photos/web-series/who-is-dsp-rakesh-in-panchayat-5-webseries-actor-priyank-tiwari-work-with-akshay-kumar-a998/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/who-is-dsp-rakesh-in-panchayat-5-webseries-actor-priyank-tiwari-work-with-akshay-kumar_2026121832327.jpg",
-            "isBreaking": false,
-            "category_reason": "keyword"
-        },
-        {
-            "id": "68bc95f25e36",
+            "id": "76f5d313fbc1",
             "feed": "esakal",
-            "title": "राष्ट्रवादीपूर्वी बारामतीत कुणाची सत्ता होती?",
+            "title": "माणसांना चक्क प्राणीसंग्रहालयात ठेवलं! १३४ वर्षांपूर्वीचा काळा इतिहास, ६ आदिवासींचे अवशेष आता मायदेशी परतणार",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-03T11:20:39",
-            "url": "https://www.esakal.com/ampstories/web-story/who-held-power-in-baramati-before-the-nationalist-congress-party-ncp-srk94",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-03/0b6eap7q/web-story-4.jpg",
+            "published": "2026-12-04T10:15:16",
+            "url": "https://www.esakal.com/global/paris-human-zoo-amazon-tribal-remains-returned-france-after-134-years-six-people-spb94",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-04/t07p3pk1/Human-Zoo-Paris",
+            "isBreaking": false,
+            "category_reason": "url"
+        },
+        {
+            "id": "b99603d07a00",
+            "feed": "lokmat",
+            "title": "हात सोडतील ते ‘हात’ धरतील का? काँग्रेससमोर राजकीय संधी; उद्धव-राज यांनाही नवी व्होटबँक मिळण्याची शक्यता",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": null
+            },
+            "published": "2026-12-04T10:10:28",
+            "url": "https://www.lokmat.com/editorial/will-those-who-give-up-their-hands-hold-hands-political-opportunity-before-congress-uddhav-raj-also-likely-to-get-a-new-vote-bank-a285-c653/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/congress-ncp-sharad-pawar_2026121832939.jpg",
             "isBreaking": false,
             "category_reason": "keyword"
         },
         {
-            "id": "72d1868c34c3",
-            "feed": "maharashtratimes",
-            "title": "जिथे श्वास घेणंही कठीण, तिथे धावते रेल्वे; डब्यात ऑक्सिजन मास्कची व्यवस्था, जगातील सर्वात उंच धावणारी ट्रेन कोणती?",
+            "id": "09dcbbe6946a",
+            "feed": "esakal",
+            "title": "Viral Video: अंतराळातून दिसला अद्भुत नजारा! दिवसातून १६ वेळा सूर्योदय अन् आकाशात असं काही दिसलं की सर्वच हैराण",
             "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": "world"
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
             },
-            "published": "2026-12-02T20:02:33",
-            "url": "https://maharashtratimes.com/international/international-news/worlds-highest-railway-route-where-breathing-is-difficult-oxygen-mask-arrangement-in-carraiges/articleshow/136376542.cms",
-            "image": "",
+            "published": "2026-12-04T09:55:22",
+            "url": "https://www.esakal.com/sci-tech/international-space-station-16-sunrises-a-day-northern-lights-earth-atmosphere-viral-video-srk94",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-04/1fz79evo/Spectacular-View-of-Earth-from-the-International-Space-Station.jpg",
             "isBreaking": false,
-            "category_reason": "feed"
+            "category_reason": "keyword"
         },
         {
-            "id": "260fb8381ad1",
-            "feed": "maharashtratimes",
-            "title": "Russia Ukraine War: रशियाचा युक्रेनच्या बस स्थानकावर हल्ला, 6 जणांचा मृत्यू, 12 जण जखमी",
+            "id": "94a1c3967419",
+            "feed": "esakal",
+            "title": "Titanic दुर्घटनेत मृत घोषित केलेला खलाशी ११४ वर्षांनी जिवंत असल्याचे उघड; पबमध्ये बीअर पिण्यासाठी थांबल्याने वाचला जीव!",
             "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": "world"
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
             },
-            "published": "2026-12-02T17:49:35",
-            "url": "https://maharashtratimes.com/international/international-news/russia-attack-on-ukraine-bus-station-6-people-died-12-injured/articleshow/136370884.cms",
-            "image": "",
+            "published": "2026-12-04T08:39:38",
+            "url": "https://www.esakal.com/global/titanic-disaster-survivor-george-marett-pub-beer-114-years-historical-discovery-viral-news-srk94",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-04/hdxqiqhj/Titanic-Survivor-Mystery-Solved-After-114-Years.jpg",
             "isBreaking": false,
-            "category_reason": "feed"
+            "category_reason": "url"
+        },
+        {
+            "id": "ba8e62ac9bca",
+            "feed": "esakal",
+            "title": "Riyadh Attack: रियाधवर हुती बंडखोरांचा पहिल्यांदाच क्षेपणास्त्र हल्ला! सौदीने बघा काय केले",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-03T20:40:00",
+            "url": "https://www.esakal.com/global/saudi-arabia-riyadh-houthi-cruise-missile-attack-four-injured-air-defence-asj81",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-03/3k4t7hi1/news-51.jpg",
+            "isBreaking": false,
+            "category_reason": "url"
         }
     ],
     "sports": [
         {
-            "id": "f6e04710968f",
-            "feed": "lokmat",
-            "title": "T20 New World Record: अभिषेक, सरफराजसह 'या' फलंदाजांची तुफान फटकेबाजी! टी-२० क्रिकेटमध्ये ५८२ धावांचा नवा विश्वविक्रम",
+            "id": "31c427c4abee",
+            "feed": "esakal",
+            "title": "Cambodia Sports: आशियाई स्पर्धेसाठी तुषार पवारची निवड; कंबोडियात होणार किकबॉक्सिंग स्पर्धा; कूपर कॉर्पोरेशनचे खेळाडूस मिळाले बळ",
             "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "sports"
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
             },
-            "published": "2026-12-03T13:37:34",
-            "url": "https://www.lokmat.com/cricket/news/mumbai-vs-punjab-match-enters-the-record-books-a-new-world-record-set-for-the-highest-number-of-runs-in-a-t20-match-abhishek-sharma-sarfaraz-khan-prabhsimran-singh-shivam-dube-a1004/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/mumbai-vs-punjab-match-enters-the-record-books-a-new-world-record-m_2026121832347.jpg",
+            "published": "2026-12-04T12:22:15",
+            "url": "https://www.esakal.com/krida/tushar-pawar-selected-for-asian-kickboxing-championship-in-cambodia-with-support-from-cooper-corporation-for-international-event-sdj87",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-04/j1v5qyvt/sudhir-jadhav-satara-20.jpg",
             "isBreaking": false,
-            "category_reason": "feed"
+            "category_reason": "url"
         },
         {
-            "id": "6994e5962986",
+            "id": "340a83dc9e0d",
             "feed": "esakal",
-            "title": "Gautam Gambhir भारतात येताच BCCI घेणार क्लास! माजी खेळाडूंवर केलेलं वक्तव्य महागात पडणार",
+            "title": "GAUTAM GAMBHIR: 'गौतम गंभीरने विराट कोहलीचं कसोटी करिअर संपवलं'; माजी क्रिकेटपटूचा गंभीरवर थेट आरोप",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": "sports"
             },
-            "published": "2026-12-03T13:27:45",
-            "url": "https://www.esakal.com/krida/cricket/bcci-not-happy-gautam-gambhir-india-vs-new-zealand-test-series-mohammed-siraj-controversy-psk96",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-03/7llwjdqx/Gautam-Gambhir-3.jpg",
+            "published": "2026-12-04T12:07:04",
+            "url": "https://www.esakal.com/krida/cricket/gautam-gambhir-virat-kohli-test-retirement-krishnamachari-srikkanth-allegations-indian-cricket-news-vsb99",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-04/7uexfcka/Gautam-Gambhir-Virat-Kohli.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "dadf39bbfb17",
-            "feed": "esakal",
-            "title": "Ravi Bishnoi DSP Salary: सिराजपाठोपाठ आता भारतीय संघाचा आणखी एक क्रिकेटपटू बनला DSP; जाणून घ्या किती मिळते सॅलरी?",
+            "id": "8b5821278f56",
+            "feed": "maharashtratimes",
+            "title": "IND vs NZ : गंभीरला रोखठोकपणा भोवणार; बीसीसीआयकडून हेड कोचची 'फिल्डींग'? पडद्यामागे काय घडतंय?",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
                 "category": "sports"
             },
-            "published": "2026-12-03T13:17:59",
-            "url": "https://www.esakal.com/krida/cricket/ravi-bishnoi-dsp-salary-rajasthan-police-mohammed-siraj-cricketer-government-job-pay-scale-vsb99",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-03/d599jw8y/dilip-vengaska.jpg",
+            "published": "2026-12-04T11:36:18",
+            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/ind-vs-nz-gautam-gambhir-outspoken-remarks-bcci-unhappy-head-coach-future-update/articleshow/136442095.cms",
+            "image": "",
             "isBreaking": false,
             "category_reason": "feed"
         }
     ],
     "business": [
         {
-            "id": "bfaefbd5b949",
-            "feed": "maharashtratimes",
-            "title": "बँक खातेधारकाचा मृत्यू झाल्यानंतर नॉमिनी नसेल तर पैसे कुणाला मिळतात? नियमासह प्रक्रिया समजून घ्या",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": "business"
-            },
-            "published": "2026-12-03T13:37:58",
-            "url": "https://maharashtratimes.com/business/business-news/what-happens-if-bank-ac-holder-dies-with-un-registered-nominee-who-can-get-money-know-process/articleshow/136403813.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "54f0d761eae8",
+            "id": "4ef38d0991a7",
             "feed": "lokmat",
-            "title": "वृद्धपकाळात नियमित उत्पन्न हवंय? SCSS, MIS, FD यांपैकी कोणत्या योजनेत गुंतवणूक करावी? जाणून घ्या...",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "business"
-            },
-            "published": "2026-12-03T13:37:55",
-            "url": "https://www.lokmat.com/photos/business/want-a-regular-income-in-old-age-which-scheme-should-you-invest-in-among-scss-mis-fd-find-out-a732/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/post-office-investment_2026121832354.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "3c4d7546f48e",
-            "feed": "lokmat",
-            "title": "Soybean Market : सोयाबीनच्या तेजीला ब्रेक! ११ दिवसांत कमाल दरात ४८० रुपयांची घसरण; कोणत्या वाणाला किती भाव?",
+            "title": "राजेश खन्नांची नात बॉलिवूडच्या वाटेवर! 'या' अभिनेत्यासोबत शेअर करणार स्क्रिन, कधी प्रदर्शित होणार सिनेमा?",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-03T13:34:07",
-            "url": "https://www.lokmat.com/agriculture/market-yard/latest-news-soybean-market-break-in-soybean-boom-maximum-price-falls-by-rs-480-in-11-days-what-is-the-price-of-which-variety-a1003/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/soybean-narmaiyee-1_2026121832346.jpg",
+            "published": "2026-12-04T12:20:32",
+            "url": "https://www.lokmat.com/filmy/bollywood/rajesh-khanna-grand-daughter-naomika-saran-making-her-bollywood-debut-soon-appear-in-jaan-hai-tu-meri-film-share-screen-with-vedang-raina-a991/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/naomika-saran_2026121833020.jpg",
+            "isBreaking": false,
+            "category_reason": "keyword"
+        },
+        {
+            "id": "ecb364be91ab",
+            "feed": "lokmat",
+            "title": "Crop Insurance : दुष्काळात शेतकऱ्यांना दुहेरी फटका; पीकविम्याचे अर्ज बाद होण्यामागचे कारण काय? वाचा सविस्तर",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": null
+            },
+            "published": "2026-12-04T12:06:11",
+            "url": "https://www.lokmat.com/agriculture/farming-ideas/latest-news-crop-insurance-farmers-face-double-blow-in-drought-what-is-the-reason-behind-rejection-of-crop-insurance-applications-read-in-detail-a1003/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/crop-insurance-nan-1_2026121833006.jpg",
             "isBreaking": false,
             "category_reason": "url"
+        },
+        {
+            "id": "adec7c66a1ac",
+            "feed": "maharashtratimes",
+            "title": "Repo Rate Hike : रेपो रेट वाढल्यानंतरही मार्केटची उलटी चाल! शेअर बाजारात उसळी कशी आली, त्याची कारणे समजून घ्या",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": "business"
+            },
+            "published": "2026-12-04T12:04:03",
+            "url": "https://maharashtratimes.com/business/share-bazaar/rbi-increased-repo-rate-to-6-percent-why-share-market-is-gaining-know-reasons/articleshow/136440850.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "feed"
         }
     ]
 }
