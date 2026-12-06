@@ -1,170 +1,202 @@
 {
-    "lastUpdated": "06-12-2026 | 02:33 AM IST",
+    "lastUpdated": "06-12-2026 | 08:22 AM IST",
     "maharashtra": [
         {
-            "id": "3366bfc48af0",
-            "feed": "loksatta",
-            "title": "दुष्काळाच्या सावटामुळे ज्वारीची व्यापारी, नागरिकांकडून साठवणूक ; मागणी घटल्याने दरात किलोमागे आठ ते दहा रुपयांनी घट",
+            "id": "f4264cd4f050",
+            "feed": "esakal",
+            "title": "Latest Marathi News Live Update : डॉक्टर बाबासाहेब आंबेडकर यांना अभिवादन करण्यासाठी चैत्यभूमीवर मुख्यमंत्री दाखल",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-06T02:25:59",
-            "url": "https://www.loksatta.com/pune/jowar-price-drop-pune-stockpiling-drought-fear-pune-print-news-amy-95-6298701/",
-            "image": "https://images.loksattaimg.com/2026/12/jawari-market.jpg",
+            "published": "2026-12-06T08:09:32",
+            "url": "https://www.esakal.com/maharashtra/latest-marathi-news-live-today-06-december-2026-ambedkar-mahaparinirvan-din-tribute-at-chaityabhoomi-delimitation-controversy-sharad-pawar-ncp-politics-winter-session-weather-update-cm-devendra-fadnavis-tukaram-mundhe-fda-action-up-election-raju-shetti-sugarcane-price-agitation-pm-narendra-modi-amit-shah-rahul-gandhi-bjp-vs-congress-mpsc-exam-gold-rate-mumbai-pune-traffic-update",
+            "image": "https://cf-images.assettype.com/esakal/2026-11-05/qglr7h4m/Latest-Marathi-News-Live-Update",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "d6d5ae7ea109",
-            "feed": "loksatta",
-            "title": "विमानाच्या आवाजामुळे विद्यार्थ्याकडून पुणे विमानतळावर बाॅम्ब ठेवल्याची धमकी; पोलिसांकडून अल्पवयीनाच्या आई-वडिलांना नोटीस",
+            "id": "9af75e3c8938",
+            "feed": "esakal",
+            "title": "Road Accident : तीर्थयात्रेहून परतताना तुळजापूरचे तिघे ठार ,मध्य प्रदेशातील जबलपूरजवळ अपघात, पाचजण जखमी",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-06T02:24:18",
-            "url": "https://www.loksatta.com/pune/pune-airport-bomb-threat-student-aircraft-noise-pune-print-news-amy-95-6298702/",
-            "image": "https://images.loksattaimg.com/2026/12/pune-airport.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "8454c14ceb61",
-            "feed": "loksatta",
-            "title": "स्वारगेट अत्याचार प्रकरणातील पीडितेने आरोपीला ओळखले",
-            "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-06T02:22:27",
-            "url": "https://www.loksatta.com/pune/swargate-assault-case-victim-identifies-accused-pune-court-pune-print-news-amy-95-6298704/",
-            "image": "https://images.loksattaimg.com/2026/12/rape-case.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "9cacc3e06707",
-            "feed": "loksatta",
-            "title": "ऐतिहासिक ‘बर्वे अहवाल’ आजही दिशादर्शक",
-            "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-06T00:18:22",
-            "url": "https://www.loksatta.com/sampadkiya/features/barve-committee-report-mumbai-urban-planning-relevance-amy-95-6298653/",
-            "image": "https://images.loksattaimg.com/2026/12/mumbai-local-1.jpg",
+            "published": "2026-12-06T08:07:46",
+            "url": "https://www.esakal.com/marathwada/tuljapur-jabalpur-jeep-accident-three-pilgrims-death-vss03",
+            "image": "https://cf-images.assettype.com/esakal/2026-09-25/zpejx9hk/Advait-2.jpg",
             "isBreaking": false,
-            "category_reason": "keyword"
+            "category_reason": "url"
         },
         {
-            "id": "dcae87b7e76d",
-            "feed": "loksatta",
-            "title": "मोठी स्वप्ने पाहण्याचे धाडस देणारा नेता!",
+            "id": "10d9e86ff28f",
+            "feed": "lokmat",
+            "title": "मुख्यमंत्री देवेंद्र फडणवीस २ दिवसांत शरद पवारांची भेट घेणार; शिंदेंच्या नाराजीवरही केले भाष्य",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": null
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "maharashtra"
             },
-            "published": "2026-12-06T00:18:16",
-            "url": "https://www.loksatta.com/sampadkiya/features/aamir-khan-devendra-fadnavis-paani-foundation-maharashtra-water-cup-amy-95-6298650/",
-            "image": "https://images.loksattaimg.com/2026/12/devendra-fadanvis.jpg",
+            "published": "2026-12-06T08:01:11",
+            "url": "https://www.lokmat.com/maharashtra/chief-minister-devendra-fadnavis-will-meet-sharad-pawar-in-2-days-also-commented-on-shindes-displeasure-a629/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/fadnavis-meet-sharad-pawar3_2026121834159.jpg",
             "isBreaking": false,
-            "category_reason": "keyword"
+            "category_reason": "feed"
+        },
+        {
+            "id": "e7ab7f1a07b5",
+            "feed": "maharashtratimes",
+            "title": "Maharashtra Winter Session 2026: महाविकास आघाडीच्या ऐक्याला सुरुंग, विरोधकांची कसोटी; हिवाळी अधिवेशन वादळी ठरणार, गोकुळसह कोणते मुद्दे गाजणार?",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-06T07:53:36",
+            "url": "https://maharashtratimes.com/maharashtra/mumbai-news/maharashtra-winter-session-2026-controversies-within-mva-debates-on-law-order-and-water-crisis-expected/articleshow/136491953.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "8f4e9ae8e7e7",
+            "feed": "lokmat",
+            "title": "Lokmat Impact: खुर्चीचा तोरा उतरला ! डायस हटणार; जनतेसमोर उंच बसण्याचे दिवस संपणार",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-06T07:50:48",
+            "url": "https://www.lokmat.com/maharashtra/orders-have-been-issued-to-remove-the-raised-daises-in-the-offices-of-the-sub-divisional-officer-and-the-tehsildar-within-seven-days-a629/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/tehsilkad-office_2026121834156.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
         }
     ],
     "india": [
         {
-            "id": "746a747f65db",
-            "feed": "loksatta",
-            "title": "‘जे केलं ते मनापासून!’",
+            "id": "2de689be1fd5",
+            "feed": "maharashtratimes",
+            "title": "Eetha VS Maatrubhumi Box Office : श्रद्धा कपूरचा ईठा की सलमान खानचा मातृभूमी, दुसऱ्या दिवशी थिएटरमध्ये कोणाचं राज्य?  बॉक्स ऑफिस कमाईचे आकडे समोर",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-06T01:05:00",
-            "url": "https://www.loksatta.com/lokrang/madhuri-purandare-loksatta-abhijat-litfest-art-writing-journey-interview-css-98-6298377/",
-            "image": "https://images.loksattaimg.com/2026/12/New-Project-2026-12-05T192138.630.jpg",
+            "published": "2026-12-06T08:02:28",
+            "url": "https://maharashtratimes.com/entertainment/entertainment-news/box-office-collections/shraddha-kapoor-eetha-vs-salman-khan-maatrubhumi-box-office-collection-day-2/articleshow/136491958.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "url"
+        },
+        {
+            "id": "17a888fb7009",
+            "feed": "lokmat",
+            "title": "व्यसन अन् पैशांचा वाद... लेकानेच घेतला वडिलांचा जीव; रिटायर्ड जज हत्याप्रकरणाचा रक्तरंजित थरार",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": null
+            },
+            "published": "2026-12-06T08:00:34",
+            "url": "https://www.lokmat.com/crime/lucknow-retired-judge-mohan-lal-singhal-murder-son-drug-addiction-money-dispute-a597/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/mohan-lal-singhal_2026121834158.png",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "b555da683c35",
-            "feed": "loksatta",
-            "title": "संपूर्णत्वाच्या शोधातील लेखणी",
+            "id": "dff530466d54",
+            "feed": "esakal",
+            "title": "Anant Joshi Artist : अनंत जोशी यांचे कलाविश्व: स्मरण, स्थलांतर आणि हरवलेल्या वस्तूंच्या आठवणींचा अनोखा आविष्कार",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-06T01:04:00",
-            "url": "https://www.loksatta.com/lokrang/vijaya-rajadhyaksha-tribute-marathi-literature-journey-lokrang-article-css-98-6298426/",
-            "image": "https://images.loksattaimg.com/2026/12/New-Project-2026-12-05T193638.578.jpg",
-            "isBreaking": false,
-            "category_reason": "default"
-        },
-        {
-            "id": "b7f5427f1f98",
-            "feed": "loksatta",
-            "title": "जादूई दिवस: दिल्लीतलं मराठीपण",
-            "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": null
-            },
-            "published": "2026-12-06T01:03:00",
-            "url": "https://www.loksatta.com/lokrang/delhi-marathi-culture-memoirs-reveal-47-years-of-enriching-friendships-zws-70-6298442/",
-            "image": "https://images.loksattaimg.com/2026/12/lokrang-01.jpeg",
+            "published": "2026-12-06T08:00:00",
+            "url": "https://www.esakal.com/saptarang/anant-joshi-artist-contemporary-indian-art-memory-migration-amp17",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-05/c72hnx24/Abhi-2026-12-05T191216.828.jpg",
             "isBreaking": false,
             "category_reason": "keyword"
         },
         {
-            "id": "a6da03677f58",
-            "feed": "loksatta",
-            "title": "बालमैफल: डोंगरोबा झोपेतून जागा झाला",
+            "id": "66c118811b14",
+            "feed": "maharashtratimes",
+            "title": "Tharala Tar Mag : प्रियामुळे श्वेता अडचणीत, सायलीच्या नजरेतून थोडक्यात वाचली! तुरुंगात सुभेदारांच्या धाकट्या सुनने चांगलाच खाल्ला मार",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-06T01:02:00",
-            "url": "https://www.loksatta.com/balmaifalya/dongaroba-zhopetun-jaga-zhala-marathi-balakatha-amy-95-6298299/",
-            "image": "https://images.loksattaimg.com/2026/12/balmaifal.jpg",
+            "published": "2026-12-06T07:30:47",
+            "url": "https://maharashtratimes.com/entertainment/entertainment-news/television-news/tharala-tar-mag-serial-6-december-2026-episode-jailor-punish-priya/articleshow/136491772.cms",
+            "image": "",
             "isBreaking": false,
-            "category_reason": "default"
+            "category_reason": "url"
         },
         {
-            "id": "4361796be630",
-            "feed": "loksatta",
-            "title": "पडसाद: अभ्यासपूर्ण विवेचन",
+            "id": "30c9a9eb5678",
+            "feed": "lokmat",
+            "title": "आजचे राशीभविष्य: ०६ डिसेंबर २०२६: अचानक धनलाभाने त्रास दूर होणार; वैवाहिक सुख मिळेल",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-06T01:01:00",
-            "url": "https://www.loksatta.com/lokrang/ashok-vajpeyi-sahitya-satyagrah-loksatta-litfest-reader-reactions-zws-70-6298484/",
-            "image": "https://images.loksattaimg.com/2026/12/lokrang-padsad-02.jpeg",
+            "published": "2026-12-06T07:28:01",
+            "url": "https://www.lokmat.com/astro/articles/today-daily-horoscope-06-december-2026-astrology-zodiac-sign-marathi-rashi-bhavishya-a1001/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/bhavishya-sunday_202208863659.jpg",
             "isBreaking": false,
             "category_reason": "default"
         }
     ],
     "world": [
+        {
+            "id": "dc9aa62a2131",
+            "feed": "esakal",
+            "title": "अमेरिकेने H-1B व्हिसा देणाऱ्या कंपन्यांचे ऑडिट सुरू केले; भारतीय IT कर्मचाऱ्यांवर काय परिणाम होणार?",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-06T07:59:21",
+            "url": "https://www.esakal.com/global/us-h1b-visa-company-audit-labor-department-indian-it-professionals-employment-based-green-card-perm-process-trump-administration-srk94",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-06/35l4ngvn/How-Will-the-H-1B-Visa-Audit-Affect-Indian-IT-Professionals.jpg",
+            "isBreaking": false,
+            "category_reason": "url"
+        },
+        {
+            "id": "8a03864e257d",
+            "feed": "esakal",
+            "title": "मुंगीच्या नजरेतून दिसणारे जग कसे असते?",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-06T07:28:17",
+            "url": "https://www.esakal.com/ampstories/web-story/what-is-the-world-like-when-seen-through-the-eyes-of-an-ant-photo-srk94",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-05/5iljd2l2/web-story-9.jpg",
+            "isBreaking": false,
+            "category_reason": "keyword"
+        },
         {
             "id": "b7b9dc2bf06f",
             "feed": "lokmat",
@@ -212,138 +244,106 @@
             "image": "",
             "isBreaking": false,
             "category_reason": "feed"
-        },
+        }
+    ],
+    "sports": [
         {
-            "id": "715d127600a2",
-            "feed": "lokmat",
-            "title": "युद्धाची समीकरणे बदलणार! चीनने अंतराळातून निशाना साधला, पृथ्वीवरून झेपावलेले क्षेपणास्त्र उडविले...",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "world"
-            },
-            "published": "2026-12-05T19:01:28",
-            "url": "https://www.lokmat.com/international/china-space-missile-interception-test-shiyan-33-satellite-the-equations-of-war-will-change-china-targeted-from-space-fired-a-missile-launched-from-earth-a607/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/shiyan-446_2026121834084.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "902f01ac98d7",
+            "id": "f2c441f98831",
             "feed": "esakal",
-            "title": "हा चहा पिल्याने लागते चांगली झोप; थेट जर्मनीतून आली मागणी!",
+            "title": "Gagan Narang: भारतीय ऑलिंपिक संघटनेच्या अध्यक्षपदी गगन नारंग यांची निवड",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-05T18:43:00",
-            "url": "https://www.esakal.com/ampstories/web-story/herbal-tea-chamomile-flowers-better-sleep-health-bebefits-babuna-stress-relief-germany-demand",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-05/6qnya2w6/2.jpg",
-            "isBreaking": false,
-            "category_reason": "keyword"
-        }
-    ],
-    "sports": [
-        {
-            "id": "c74acd23782e",
-            "feed": "loksatta",
-            "title": "अस्वीकार्ह…अशोभनीय! माजी खेळाडूंबाबत वक्तव्यांवरून गंभीरवर कपिल देव यांची तीव्र नाराजी",
-            "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": null
-            },
-            "published": "2026-12-06T00:29:26",
-            "url": "https://www.loksatta.com/krida/kapil-dev-gautam-gambhir-remarks-row-amy-95-6298676/",
-            "image": "https://images.loksattaimg.com/2026/12/kapil-dev-1.jpg",
+            "published": "2026-12-06T08:16:28",
+            "url": "https://www.esakal.com/krida/gagan-narang-ioa-president-indian-olympic-association-election-2036-olympics-vss03",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-06/floxla4y/jpg",
             "isBreaking": false,
             "category_reason": "url"
         },
         {
-            "id": "58a2351de5b5",
-            "feed": "loksatta",
-            "title": "एकतर्फी वर्चस्वासह आरपी सिंह अध्यक्षपदी; ‘हॉकी इंडिया’च्या सरचिटणीसपदी भोलानाथ यांची फेरनिवड",
-            "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": null
-            },
-            "published": "2026-12-06T00:27:13",
-            "url": "https://www.loksatta.com/krida/rp-singh-hockey-india-president-election-sports-news-amy-95-6298675/",
-            "image": "https://images.loksattaimg.com/2026/12/rp-singh.jpg",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "7dab67af667e",
-            "feed": "loksatta",
-            "title": "ऑलिम्पिक संघटनेची नारंगकडे धुरा; उपाध्यक्षपदासाठी सचदेवा यांची विजेंदरवर मात",
-            "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": null
-            },
-            "published": "2026-12-06T00:25:18",
-            "url": "https://www.loksatta.com/krida/gagan-narang-ioa-president-election-sports-news-amy-95-6298674/",
-            "image": "https://images.loksattaimg.com/2026/12/gagan-narag.jpg",
-            "isBreaking": false,
-            "category_reason": "url"
-        }
-    ],
-    "business": [
-        {
-            "id": "e9fe8c169628",
-            "feed": "lokmat",
-            "title": "भारताचे काय घेऊन बसला, फोर्डने जर्मनीतही प्लांट बंद केला; १९३० पासून सुरू होते उत्पादन",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-05T22:11:11",
-            "url": "https://www.lokmat.com/auto/ford-cologne-plant-shutdown-2028-germany-what-happened-to-india-ford-closed-its-plant-in-germany-too-production-started-in-1930-a607/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/ford-germany-exit_2026121834136.jpg",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "f87883194d6a",
+            "id": "b54751065d20",
             "feed": "maharashtratimes",
-            "title": "अर्थमंत्र्यांचा कंपन्यांना मोलाचा सल्ला; प्रत्यक्षात आल्यास कर्मचाऱ्यांवर लक्ष्मी प्रसन्न होणार",
+            "title": "U19 IND vs ENG : वुमन्स इंडिया विजयी पंचसाठी सज्ज, इंग्लंडसमोर दौऱ्याचा शेवट गोड करण्याचं आव्हान, कोण जिंकणार?",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
-                "category": "business"
+                "category": "sports"
             },
-            "published": "2026-12-05T20:35:53",
-            "url": "https://maharashtratimes.com/business/business-news/distribute-salary-as-you-distribute-dividends-nirmala-sitharaman-advice-companies/articleshow/136483943.cms",
+            "published": "2026-12-05T23:37:07",
+            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/u19-wind-vs-weng-women-t20-series-india-vs-england-5th-and-final-match-on-6-december-at-surat-bhavika-ahire-will-lead-know-match-time-venue-and-all-details/articleshow/136487395.cms",
             "image": "",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "0be5b0b87e58",
-            "feed": "lokmat",
-            "title": "दुष्काळात पशुधनाचे संगोपन; चारा व्यवस्थापनासह थंडीपासून संरक्षणासाठी हे उपाय करा, वाचा सविस्तर",
+            "id": "198a03b9b5ff",
+            "feed": "esakal",
+            "title": "IND vs SL: भारतीय संघ करणार वर्ल्ड रेकॉर्ड? श्रीलंकेविरुद्ध एक विजय अन् वनडे क्रिकेटमध्ये घडणार इतिहास",
             "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": "sports"
+            },
+            "published": "2026-12-05T23:04:42",
+            "url": "https://www.esakal.com/krida/cricket/india-vs-sri-lanka-most-odi-wins-against-single-team-world-record-100-victories-psk96",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-05/395a4v7x/Team-India-World-Record.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        }
+    ],
+    "business": [
+        {
+            "id": "178c2f5267c3",
+            "feed": "maharashtratimes",
+            "title": "Mahaparinirvan Din 2026 Quotes : महापरिनिर्वाण दिनानिमित्त डॉ. बाबासाहेब आंबेडकर यांना करा विनम्र अभिवादन; शेअर करा व्हॉट्सॲप आणि फेसबुक मेसेज",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-05T20:35:02",
-            "url": "https://www.lokmat.com/agriculture/agri-business/dairy/livestock-rearing-during-drought-take-these-measures-to-protect-against-cold-along-with-fodder-management-read-in-detail-a993/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/janavare_2026121834117.jpeg",
+            "published": "2026-12-06T05:45:00",
+            "url": "https://maharashtratimes.com/lifestyle-news/relationships/mahaparinirvan-din-2026-quotes-in-marathi-images-status-messages-6th-december-dr-babasaheb-ambedkar-mahaparinirvan-din-photo-thoughts-to-share/articleshow/136486375.cms",
+            "image": "",
             "isBreaking": false,
-            "category_reason": "url"
+            "category_reason": "keyword"
+        },
+        {
+            "id": "6b7dd8ba02b8",
+            "feed": "esakal",
+            "title": "कन्या साप्ताहिक राशिभविष्य (५ ते १२ डिसेंबर २०२६) : व्यवसायात तेजी; नोकरीत आनंद, तर शेवटी शत्रूंवर मिळू शकतो विजय!",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-06T05:00:00",
+            "url": "https://www.esakal.com/horoscope/virgo-weekly-horoscope-5th-december-2026-to-12th-december-2026-boom-in-business-joy-in-job-and-likely-victory-over-enemies-by-weeks-end-pjp78",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-05/i93puxr8/Virgo-Weekly-Horoscope-5th-december-2026-to-12th-December-2026",
+            "isBreaking": false,
+            "category_reason": "keyword"
+        },
+        {
+            "id": "2e4a731982c4",
+            "feed": "esakal",
+            "title": "वृश्चिक साप्ताहिक राशिभविष्य (५ ते १२ डिसेंबर) : बोलण्यावर नियंत्रण ठेवा; मग साधू शकाल व्यवसायात मोठ्या संधी!",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-06T04:30:00",
+            "url": "https://www.esakal.com/horoscope/scorpio-weekly-horoscope-5th-december-2026-to-12th-december-2026-control-your-speech-then-you-can-seize-big-opportunities-in-business-pjp78",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-05/uknvi251/Scorpio-Weekly-Horoscope-5th-december-2026-to-12th-December-2026",
+            "isBreaking": false,
+            "category_reason": "keyword"
         }
     ]
 }
