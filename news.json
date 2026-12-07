@@ -1,347 +1,347 @@
 {
-    "lastUpdated": "07-12-2026 | 07:06 AM IST",
+    "lastUpdated": "07-12-2026 | 04:14 PM IST",
     "maharashtra": [
         {
-            "id": "372d2c75c528",
-            "feed": "esakal",
-            "title": "Maharashtra Weather : राज्यात उकाडा वाढला; कडाक्याच्या थंडीसाठी आणखी प्रतीक्षा, तुमच्या भागात आज कसे असेल हवामान? जाणून घ्या",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-07T07:05:45",
-            "url": "https://www.esakal.com/maharashtra/maharashtra-weather-update-cold-wave-weakens-temperature-rises-ratnagiri-dhule-imd-forecast-7-december-bay-of-bengal-depression-ymk86",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-07/j53zuq9g/Weather-in-Maharashtra-.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "4f67200e6fbf",
-            "feed": "loksatta",
-            "title": "गोष्ट मुंबईच्या अंडरवर्ल्डची: दाऊद इब्राहिमला मारण्यासाठी दुबईला बोट पाठविणारा कुमार पिल्ले कोण? (भाग १६)",
-            "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": null
-            },
-            "published": "2026-12-07T07:00:00",
-            "url": "https://www.loksatta.com/explained/kumar-pillai-mumbai-underworld-gangster-story-revenge-dawood-ibrahim-vp-70-6300410/",
-            "image": "https://images.loksattaimg.com/2026/12/Mumbai-Underworld-Dockside-Portrait.png",
-            "isBreaking": false,
-            "category_reason": "keyword"
-        },
-        {
-            "id": "e64cf5a22f5f",
-            "feed": "esakal",
-            "title": "ढिंग टांग : मी ओळखून आहे, सारे इथे बहाणे..!",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-07T06:38:00",
-            "url": "https://www.esakal.com/sampadakiya/satirical/devendra-fadnavis-two-years-government-political-satire-maharashtra-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-06/98hccn45/yuvraj-20.jpg",
-            "isBreaking": false,
-            "category_reason": "keyword"
-        },
-        {
-            "id": "d4094677c06d",
+            "id": "af010c2456a2",
             "feed": "lokmat",
-            "title": "Maharashtra Winter Session 2026: हिवाळी अधिवेशनापूर्वी मविआमध्ये दुफळी? विरोधकांच्या बैठकीला शरद पवार गटाच्या नेत्यांची दांडी",
+            "title": "‘डेटा प्रोटेक्शन’च्या नावाखाली सांगलीतील वृद्धाला १.१३ कोटींचा गंडा, तिघांविरुद्ध गुन्हा दाखल",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": null
+            },
+            "published": "2026-12-07T16:09:20",
+            "url": "https://www.lokmat.com/sangli/an-elderly-man-in-sangli-was-duped-of-rs-1-crore-in-the-name-of-data-protection-a-case-was-registered-against-three-a746/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/sangli-furad-case-news-photo_2026121834963.jpg",
+            "isBreaking": false,
+            "category_reason": "url"
+        },
+        {
+            "id": "c86667365ec3",
+            "feed": "lokmat",
+            "title": "PESA : पेसा क्षेत्रातील नगरपंचायतींना घटनात्मक पेच; स्वतंत्र कायदा केव्हा?; २५ वर्षांपासून नव्या कायद्याची...",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": null
+            },
+            "published": "2026-12-07T16:04:42",
+            "url": "https://www.lokmat.com/amravati/pesa-constitutional-dilemma-for-nagar-panchayats-in-pesa-area-when-is-a-separate-law-new-law-needed-for-25-years-waited-amravati-news-a782-c1020/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/tribal-dominated-areas_2026121834948.jpeg",
+            "isBreaking": false,
+            "category_reason": "url"
+        },
+        {
+            "id": "3f35abcdafb8",
+            "feed": "lokmat",
+            "title": "Video: कुंभमेळ्यासाठी ३५ हजार कोटी मग दुष्काळासाठी निधी का नाही? राजू शेट्टींचा सरकारला सवाल",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-07T06:35:34",
-            "url": "https://www.lokmat.com/nagpur/maharashtra-assembly-winter-session-2026-in-nagpur-faction-in-mahavikas-aghadi-before-winter-session-sharad-pawar-faction-leaders-absent-in-opposition-meeting-a629/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/mahavikas-aghadi-ncp-absent_2026121834509.jpg",
+            "published": "2026-12-07T16:03:03",
+            "url": "https://www.lokmat.com/pune/35-thousand-crores-for-kumbh-mela-why-no-funds-for-drought-raju-shetty-questions-the-government-a727/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/nm-raju-shetty-4-a_2026121834950.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "9f3bcd46967d",
+            "id": "d15c06b24e22",
             "feed": "lokmat",
-            "title": "शरद पवारांच्या NCP साठी धोक्याची घंटा; ६ आमदार वेगळा गट स्थापन करणार?; राजकीय हालचालींना वेग",
+            "title": "रोहित पवारांनी पक्ष संपवण्याची सुपारी घेतलीय, शरद पवार गटाच्या आमदाराचा सनसनाटी आरोप",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-07T06:27:32",
-            "url": "https://www.lokmat.com/maharashtra/sharad-pawar-ncp-gets-a-shock-6-mlas-will-form-a-separate-group-over-joining-mahayuti-government-a285-c629/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/pawar-sharad-ncp-mla_2026121834507.jpg",
+            "published": "2026-12-07T15:57:32",
+            "url": "https://www.lokmat.com/maharashtra/maharashtra-assembly-winter-session-2026-in-nagpur-rohit-pawar-has-taken-the-betel-nut-to-end-the-party-sensational-allegation-by-sharad-pawar-faction-mla-a301/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/rohit-pawar-ncp-sp-1_2026121834940.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "8683a993fb8e",
+            "feed": "lokmat",
+            "title": "मुंबई वंदे भारत स्लीपर ट्रेन सुपरहिट; १२२% तुफान प्रतिसाद, देशभरात प्रवाशांची सर्वाधिक पसंती",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-07T15:55:57",
+            "url": "https://www.lokmat.com/photos/mumbai/mumbai-bengaluru-vande-bharat-sleeper-trains-get-superhit-with-122-percent-stormy-response-most-preferred-by-passengers-across-the-country-in-a-month-a719/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/mumbai-sleeper-vande-bharat-train_2026121834935.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         }
     ],
     "india": [
         {
-            "id": "e03890148b1b",
-            "feed": "loksatta",
-            "title": "विश्लेषण : ना मतपत्रिका, ना मतदान यंत्र… मतदानासाठी चक्क ‘गोट्यां’चा वापर; आफ्रिकेतील गांबिया या देशातील अनोखी निवडणूक प्रक्रिया काय आहे?",
+            "id": "4fa68aa82bf8",
+            "feed": "lokmat",
+            "title": "फक्त १००० रुपयांत डिझायनर पार्टीवेअर ऑर्गेंझा साडी, नाजुक काठ आणि आकर्षक रंग, पाहा ७ प्रकार",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-07T07:01:00",
-            "url": "https://www.loksatta.com/explained/gambia-election-voting-marbles-adama-barrow-ssb-93-6300468/",
-            "image": "https://images.loksattaimg.com/2026/12/Gemini_Generated_Image_jsxqxkjsxqxkjsxq.jpg",
+            "published": "2026-12-07T16:06:58",
+            "url": "https://www.lokmat.com/sakhi/photos/shopping/budget-organza-saree-options-under-rs1000-party-wear-organza-saree-under-1000-a602/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/budget-organza-saree-options-under-1000_2026121834958.jpeg",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "1a974fde5f61",
-            "feed": "loksatta",
-            "title": "सूर्य, बुध आणि चंद्राचा त्रिग्रही; वर्ष संपता संपता ‘३’ राशींना मिळणार कुबेराचा आशीर्वाद, पैशांचा ओघ वाढणार",
+            "id": "5c82ecb86264",
+            "feed": "maharashtratimes",
+            "title": "१००० लाडूंपैकी एकामध्ये विष! शोधण्यासाठी फक्त २४ तास, १० उंदरांच्या मदतीने कसा शोधाल?, कोणाला सापडते या कोड्यामागची गणिती ट्रिक!",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-07T07:00:00",
-            "url": "https://www.loksatta.com/astrology/trigrahi-yog-7-december-2026-sun-mercury-moon-conjunction-zodiac-signs-hsp-89-6300422/",
-            "image": "https://images.loksattaimg.com/2026/12/trigrahi-yog-1.jpg",
+            "published": "2026-12-07T16:05:46",
+            "url": "https://maharashtratimes.com/viral/viral-news/1000-ladoos-10-rats-and-just-24-hours-can-you-solve-this-mind-bending-puzzle/articleshow/136525075.cms",
+            "image": "",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "9f4f3397dc58",
-            "feed": "loksatta",
-            "title": "विश्लेषण : घटनादुरुस्ती विधेयकाला राज्यांच्या विधिमंडळाच्या अनुमोदनाची गरज का?",
+            "id": "da5c73445869",
+            "feed": "lokmat",
+            "title": "\"डिंपल भौजी न सिंदूर लगाती हैं न लिपस्टिक...!\"; भाजप आमदाराच्या विधानावरून वाद",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": null
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "india"
             },
-            "published": "2026-12-07T07:00:00",
-            "url": "https://www.loksatta.com/explained/constitutional-amendment-state-ratification-132nd-bill-print-exp-ssb-93-6300463/",
-            "image": "https://images.loksattaimg.com/2026/12/New-Project-2026-12-07T002437.661.jpg",
+            "published": "2026-12-07T16:04:35",
+            "url": "https://www.lokmat.com/national/dimple-bhauji-neither-use-vermilion-nor-lipstick-controversy-over-bjp-mlas-statement-a653/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/anil-kumar-singh-dimpal-yadav_2026121834952.jpg",
             "isBreaking": false,
-            "category_reason": "default"
+            "category_reason": "feed"
         },
         {
-            "id": "8fffad4b2293",
-            "feed": "esakal",
-            "title": "DMK BJP Alliance: द्रमुक- भाजपचे नवे समीकरण",
+            "id": "f72a4a90ed49",
+            "feed": "lokmat",
+            "title": "बिहारच्या राजकारणात मोठा भूकंप! ३० वर्षे जुनी काँग्रेस-राजद युती तुटली; बिहार काँग्रेस प्रदेशाध्यक्ष राजेश राम यांची मोठी घोषणा",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "india"
             },
-            "published": "2026-12-07T07:00:00",
-            "url": "https://www.esakal.com/sampadakiya/editorial-articles/dmk-bjp-new-political-equation-signals-a-possible-shift-in-tamil-nadu-politics-and-raises-questions-about-future-alliances-sdj87",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-06/1h14hq2y/sudhir-jadhav-satara-22.jpg",
+            "published": "2026-12-07T15:57:18",
+            "url": "https://www.lokmat.com/national/bihar-congress-rjd-alliance-split-big-earthquake-in-bihar-politics-30-year-old-congress-rjd-alliance-breaks-bihar-congress-state-president-rajesh-ram-makes-a-big-announcement-a607/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/lalu-prasad-congress-rjd-split_2026121834942.jpg",
             "isBreaking": false,
-            "category_reason": "default"
+            "category_reason": "feed"
         },
         {
-            "id": "8ab2ac450a99",
-            "feed": "esakal",
-            "title": "म्युच्युअल फंड : सेक्टर रोटेशन लॉँग-शॉर्ट फंडचा पर्याय",
+            "id": "e501651d6e56",
+            "feed": "lokmat",
+            "title": "किचनमध्ये झुरळं खूप होतात? 'ही' छोटी गोळी ओट्याजवळ ठेवा; ५ मिनिटांत गायब होतील झुरळं",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-07T07:00:00",
-            "url": "https://www.esakal.com/sakal-money/mutual-fund-sector-rotation-long-short-fund-icici-prudential-new-fund-offer-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-04-19/69wnjp9x/Sakal-Money-1.jpg",
+            "published": "2026-12-07T15:52:34",
+            "url": "https://www.lokmat.com/sakhi/social-viral/how-to-get-rid-of-cockroaches-from-house-use-these-home-remedy-to-get-rid-of-cockroaches-a648/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/whatsapp-image-2026-12-06-at-5.32.50-pm_2026121834850.jpeg",
             "isBreaking": false,
             "category_reason": "default"
         }
     ],
     "world": [
         {
-            "id": "54795bbc8c8f",
+            "id": "57c39e61568d",
+            "feed": "maharashtratimes",
+            "title": "भर सकाळी आकाश जांभळं झालं, खिडक्या हादरल्या; जपानमध्ये नेमकं काय घडलं? ‘A टू Z’ इथे वाचा",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": null
+            },
+            "published": "2026-12-07T16:00:00",
+            "url": "https://maharashtratimes.com/gadget-news/science-technology/mysterious-pink-purple-sky-and-loud-boom-in-osaka-japan-know-scientific-truth-behind-video/articleshow/136517769.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "keyword"
+        },
+        {
+            "id": "60769399bebf",
             "feed": "lokmat",
-            "title": "पर्यटन छे छे, धमाल सुट्टी! माझं गाव हेच माझं जग होतं; कधी कंटाळा नाही की, कधी तब्येत बिघडली नाही",
+            "title": "हिवाळा येताच शरीर होतं मंद! ३० वर्षें झोपून राहिलेल्या महिलेचं रहस्य, विज्ञानालाही पडलं मोठं कोडं",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-07T06:02:57",
-            "url": "https://www.lokmat.com/editorial/tourism-fun-vacation-my-village-was-my-world-i-never-got-bored-my-health-never-deteriorated-a629/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/tourisum-19_2026121834503.jpg",
+            "published": "2026-12-07T15:47:30",
+            "url": "https://www.lokmat.com/sakhi/social-viral/woman-who-slept-for-30-years-mystery-medical-mystery-of-a-woman-sleeping-for-30-years-woman-entered-hibernation-like-state-during-winter-a1011/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/rare-sleep-disorders-that-doctors-find-mysterious_2026121834927.jpeg",
             "isBreaking": false,
             "category_reason": "keyword"
         },
         {
-            "id": "41383f02c3f6",
-            "feed": "loksatta",
-            "title": "शेख हसीना विमानाऐवजी रस्ते मार्गाने बांगलादेशात परतणार? अवामी लीगच्या नेत्यांकडून भारत-बांगलादेश सीमेवर इमिग्रेशन चेकपॉईंटची पाहणी",
+            "id": "e26ca38cd25e",
+            "feed": "esakal",
+            "title": "'या' लोकांनी खाऊ नये मुळा ! खाल्ला तर होईल भलतंच काहीतरी...",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-06T22:03:52",
-            "url": "https://www.loksatta.com/desh-videsh/sheikh-hasina-return-to-bangladesh-road-route-changrabandha-burimari-border-awami-league-gkt-96-6300416/",
-            "image": "https://images.loksattaimg.com/2026/12/Sheikh-Hasina-Return-To-Bangladesh-5.jpg",
+            "published": "2026-12-07T15:22:42",
+            "url": "https://www.esakal.com/ampstories/web-story/who-should-avoid-eating-radish-side-effects-marathi-health-sam01",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-07/w9a09wyd/Who-Should-Avoid-Eating-Radish.png",
             "isBreaking": false,
             "category_reason": "keyword"
         },
         {
-            "id": "962af0f33b6a",
+            "id": "05e1483e7632",
             "feed": "maharashtratimes",
-            "title": "Gaza Israel Strike: युद्धविरामाच्या चर्चेदरम्यान गाझात इस्रायलचा मोठा हल्ला,  लष्करी प्रमुखचा मृत्यू",
+            "title": "Israel New PM: Gadi Eisenkot यांचा सरकार स्थापनेचा दावा, नेतन्याहूंचा खेळ संपला?",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
-                "category": "world"
+                "category": null
             },
-            "published": "2026-12-06T19:44:36",
-            "url": "https://maharashtratimes.com/international/international-news/major-israeli-attack-in-gaza-during-ceasefire-talks-military-commander-killed-b/articleshow/136502016.cms",
+            "published": "2026-12-07T14:25:02",
+            "url": "https://maharashtratimes.com/video/mt-originals/gadi-eisenkot-has-formed-a-government-to-oust-netanyahu/videoshow/136521279.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "keyword"
+        },
+        {
+            "id": "3ddead1838e8",
+            "feed": "esakal",
+            "title": "जगातील १० ठिकाणे जिथे सूर्य मावळतच नाही! निसर्गाचा चमत्कार पाहून व्हाल थक्क",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-07T14:09:29",
+            "url": "https://www.esakal.com/ampstories/web-story/travel-places-in-the-world-where-sun-never-sets-midnight-sun-north-cape-tromso-svalbard-iceland-finland-sweden-alaska-greenland-antarctica-ymk86",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-07/mze5jcxb/1.jpg",
+            "isBreaking": false,
+            "category_reason": "keyword"
+        }
+    ],
+    "sports": [
+        {
+            "id": "bd36b35de272",
+            "feed": "lokmat",
+            "title": "SMAT 2026 स्पर्धा गाजवणारे हे ५ स्टार्स IPL Auction 2027 मध्ये होऊ शकतात मालामाल!",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "sports"
+            },
+            "published": "2026-12-07T16:01:20",
+            "url": "https://www.lokmat.com/cricket/photos/kerala-star-mohammed-azharuddeen-to-vidarbha-atharva-taide-5-players-who-could-attract-big-bids-in-ipl-auction-2027-after-shining-in-smat-2026-a1004/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/5-players-who-could-attract-big-bids-in-ipl-auction-2027-after-shining-in-smat-2026-m-8_2026121834933.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "1ce8ff959b8f",
+            "feed": "maharashtratimes",
+            "title": "Smat 2026 : सय्यद मुश्ताक अली ट्रॉफीत सर्वाधिक धावा करणारे 5 फलंदाज, सूर्यकुमार यादवचा कितवा नंबर?",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": "sports"
+            },
+            "published": "2026-12-07T15:41:53",
+            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/smat-2026-top-5-batters-to-make-most-runs-in-edition-atharva-taide-priyansh-arya-azharuddeen-yash-dhll-and-rasheed-surykumar-yadav/articleshow/136523290.cms",
             "image": "",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "5517bf5830ba",
+            "id": "fa68c0f58978",
             "feed": "esakal",
-            "title": "Malaysia Airlines : बारा वर्षांपासून बेपत्ता असलेल्या MH370 विमानाचा पुन्हा शोध सुरू; सापडल्यास कंपनीला मिळणार ६५० कोटी रुपये",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-06T18:39:11",
-            "url": "https://www.esakal.com/global/mh370-search-resumes-ocean-infinity-southern-indian-ocean-malaysia-airlines-no-find-no-fee-70-million-dollar-12-years-missing-plane-ymk86",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-06/zmv4uzrn/MH-370-1.jpg",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "bf2ef1dc5f93",
-            "feed": "lokmat",
-            "title": "मंकीपॉक्सनंतर आता 'बोरियलपॉक्स'ची दहशत! अलास्कामध्ये आढळले नवे रुग्ण; पाळीव प्राण्यांपासूनही संसर्गाचा धोका?",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "world"
-            },
-            "published": "2026-12-06T17:35:46",
-            "url": "https://www.lokmat.com/international/after-monkeypox-now-the-fear-of-borealpox-new-patients-found-in-alaska-risk-of-infection-from-pets-too-a1013/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/alaska-pox_2026121834450.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        }
-    ],
-    "sports": [
-        {
-            "id": "30cf0cb5fb81",
-            "feed": "esakal",
-            "title": "SMAT: कृणाल पांड्याची सर्वाधिक T20 Final जिंकण्याच्या विक्रमात जडेजाची बरोबरी, रोहित अजूनही नंबर-१; पाहा संपूर्ण लिस्ट",
+            "title": "IPL AUCTION 2027: कर्नाटकच्या ऑल राऊंडरसाठी CSK vs MI भिडणार? सय्यद मुश्ताक अली ट्रॉफी गाजवणारा Manvanth Kumar कोण?",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": "sports"
             },
-            "published": "2026-12-06T21:59:26",
-            "url": "https://www.esakal.com/krida/cricket/krunal-pandya-ravindra-jadeja-rohit-sharma-most-t20-finals-won-smat2026-psk96",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-06/vgmc0hwt/Krunal-Pandya-SMAT-2026.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "9f223b2c09a6",
-            "feed": "lokmat",
-            "title": "SMAT Winners Team And Captains Full List : क्रुणाल पांड्याची ईशान, श्रेयस अन् अजिंक्यच्या पंक्तीत एन्ट्री! पाहा चॅम्पियन्सची संपूर्ण यादी",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "sports"
-            },
-            "published": "2026-12-06T21:21:03",
-            "url": "https://www.lokmat.com/cricket/news/syed-mushtaq-ali-trophy-winners-and-winning-captains-full-list-from-krunal-pandya-to-ishan-kishan-ajinkya-rahane-and-shreyas-iyer-a1004/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/syed-mushtaq-ali-trophy-winners-and-captains-full-list-m_2026121834493.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "b0941f33b854",
-            "feed": "lokmat",
-            "title": "\"तेरा गम मेरा गम एक जैसा...\" हरमनप्रीत कौरला हिटमॅन रोहित शर्मानं दिला धीर; नेमकं काय म्हणाला?",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "sports"
-            },
-            "published": "2026-12-06T20:45:01",
-            "url": "https://www.lokmat.com/cricket/news/i-was-captain-once-upon-a-time-and-then-i-am-not-rohit-sharmas-message-for-harmanpreet-kaur-a1004/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/rohit-sharmas-message-for-harmanpreet-kaur-m_2026121834490.jpg",
+            "published": "2026-12-07T15:09:02",
+            "url": "https://www.esakal.com/krida/cricket/who-is-manvanth-kumar-karnataka-all-rounder-who-could-attract-csk-and-mi-at-ipl-2027-auction-svg87",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-07/t4nioy6s/Manvanth-Kumar",
             "isBreaking": false,
             "category_reason": "feed"
         }
     ],
     "business": [
         {
-            "id": "7c9a6cb56ccf",
-            "feed": "esakal",
-            "title": "अर्थवेध : ‘बिटकॉइन’मध्ये खळबळ कशामुळे?",
+            "id": "84288ff5a5c9",
+            "feed": "lokmat",
+            "title": "Tembhu Yojana : टेंभू योजनेचे रब्बी आवर्तन सुरू; 'या' तीन जिल्ह्यांतील ५५ हजार हेक्टर शेतीला मिळणार पाणी",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-07T06:29:00",
-            "url": "https://www.esakal.com/sakal-money/bitcoin-price-crash-quantum-computing-ai-crypto-market-etf-outflows-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-06/i3c22rui/yuvraj-12.jpg",
+            "published": "2026-12-07T16:10:05",
+            "url": "https://www.lokmat.com/agriculture/weather/tembhu-yojana-rabi-cycle-of-tembhu-yojana-begins-55-thousand-hectares-of-agriculture-in-these-three-districts-will-get-water-a975/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/tembhu-water_2026121834960.jpeg",
             "isBreaking": false,
-            "category_reason": "keyword"
+            "category_reason": "url"
         },
         {
-            "id": "e920ae69af5b",
-            "feed": "esakal",
-            "title": "अर्थभान : चांदी कधी विकायची हे ठरवले होते का?",
+            "id": "9f9dec656be0",
+            "feed": "lokmat",
+            "title": "रिअल इस्टेट क्षेत्र सुस्साट..! ६ महिन्यांत 'या' २९ कंपन्यांनी विकली ९८,४०० कोटी रुपयांची घरे",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "business"
             },
-            "published": "2026-12-07T06:27:00",
-            "url": "https://www.esakal.com/sakal-money/silver-investment-strategy-profit-booking-portfolio-rebalancing-silver-price-fall-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-06/a331yj7z/yuvraj-11.jpg",
+            "published": "2026-12-07T15:46:40",
+            "url": "https://www.lokmat.com/business/savings-investments/real-estate-sector-is-booming-these-29-companies-sold-houses-worth-rs-98400-crore-in-just-6-months-a732/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/real-estate-business_2026121834929.jpg",
             "isBreaking": false,
-            "category_reason": "keyword"
+            "category_reason": "feed"
         },
         {
-            "id": "394f6af5bb1c",
+            "id": "e542b13a2496",
             "feed": "esakal",
-            "title": "अर्थबोध : रिझर्व्ह बँकेचा निर्णय :विकासाचा विश्वास आणि नवी दिशा!",
+            "title": "Gold Rate: अमेरिकेत नोकऱ्या घटल्या, आता सोनं 1 लाखांवर येणार की 2 लाख होणार? 11 महिन्यांत 51 हजारांनी स्वस्त; 2027 मध्ये काय असेल भाव?",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-07T06:04:00",
-            "url": "https://www.esakal.com/sakal-money/rbi-repo-rate-hike-monetary-policy-inflation-control-indian-economy-stock-market-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-06/4lprd6je/yuvraj-9.jpg",
+            "published": "2026-12-07T15:20:53",
+            "url": "https://www.esakal.com/sakal-money/personal-finance/will-gold-drop-to-1-lakh-or-rise-to-2-lakh-falla-51000-in-2026-gold-price-prediction-2027-vsd00",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-07/l91jq6uy/Copy-of-Copy-of-banner-2026-12-07T145836.964.jpg",
             "isBreaking": false,
             "category_reason": "keyword"
         }
