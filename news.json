@@ -1,349 +1,268 @@
 {
-    "lastUpdated": "10-12-2026 | 04:25 AM IST",
+    "lastUpdated": "10-12-2026 | 04:28 PM IST",
     "maharashtra": [
         {
-            "id": "1733379eb3f7",
-            "feed": "loksatta",
-            "title": "लोकजागर : गडचिरोली ते मेळघाट",
-            "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-10T03:14:49",
-            "url": "https://www.loksatta.com/nagpur/melghat-pumped-storage-project-tree-felling-adani-tribals-ssb-93-6308811/",
-            "image": "https://images.loksattaimg.com/2026/12/WhatsApp-Image-2026-12-09-at-11.30.17-PM.jpeg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "e1430d7d046f",
-            "feed": "loksatta",
-            "title": "लोकमानस : राज्याची वाटचाल दिवाळखोरीच्या दिशेने",
-            "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": null
-            },
-            "published": "2026-12-10T01:37:00",
-            "url": "https://www.loksatta.com/sampadkiya/columns/maharashtra-debt-drought-kumbh-mela-lokmanas-ssb-93-6308746/",
-            "image": "https://images.loksattaimg.com/2026/12/lokmanas1_437f52.png",
-            "isBreaking": false,
-            "category_reason": "keyword"
-        },
-        {
-            "id": "5fa6c92b2325",
+            "id": "5cd5979b6c08",
             "feed": "esakal",
-            "title": "Akola Crime : पोलीस ठाण्यासमोरच ३० वर्षीय युवकाची चाकूने वार करून हत्या; हल्लेखोर फरार",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-09T23:52:39",
-            "url": "https://www.esakal.com/akola/30-year-old-youth-stabbed-to-death-right-in-front-of-police-station-assailants-absconding-crime-pjp78",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-09/7sfit7nx/akola-police-station-old-city",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "4bc0abc04942",
-            "feed": "esakal",
-            "title": "Satara Crime : सातारा शहरातील दोन टोळ्या तडीपार; सातारा, शाहूपुरी परिसरात गंभीर गुन्हे",
+            "title": "Uruli Kanchan Theft : ज्येष्ठाला चहा पिणे पडले महागात चोरट्याने मारला दोन लाखावर हात!",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-09T23:37:48",
-            "url": "https://www.esakal.com/satara/two-gangs-in-satara-city-externed-serious-offenses-registered-in-satara-and-shahupuri-areas-crime-pjp78",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-09/75lsxmn4/Two-Gangs-in-Satara-City-Externed-Serious-Offenses-Registered-in-Satara-and-Shahupuri-Areas",
+            "published": "2026-12-10T16:26:31",
+            "url": "https://www.esakal.com/pune/tea-break-turns-costly-for-senior-citizen-thief-makes-off-with-over-rupees-2-lakh-crime-uruli-kanchan-pjp78",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-10/ejgh9pyj/Money-Theft",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "d2517e1e3581",
-            "feed": "loksatta",
-            "title": "‘सिंहगड’वर ईडीचे छापे; सहा कोटींचे सोने जप्त",
+            "id": "e8f7b83c95b0",
+            "feed": "esakal",
+            "title": "पवईत दोन प्रकल्पांसाठी ३३ झाडे बाधित, वृक्ष प्राधिकरणाकडे प्रस्ताव; हरकती, सूचनांसाठी सात दिवसांची मुदत",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-09T23:32:52",
-            "url": "https://www.loksatta.com/pune/sinhhgad-institute-ed-raids-gold-seized-pune-print-news-ssb-93-6308738/",
-            "image": "https://images.loksattaimg.com/2026/12/New-Project-2026-12-09T233102.538.jpg",
+            "published": "2026-12-10T16:21:59",
+            "url": "https://www.esakal.com/mumbai/thirty-three-trees-will-be-affected-by-two-proposed-development-projects-in-powai-and-paspoli-area-mvk02",
+            "image": "https://cf-images.assettype.com/esakal/2026-03-18/osibclrb/Tree-Cutting",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "7d737216fbf3",
+            "feed": "esakal",
+            "title": "Nhavare Burglary : न्हावरेत मोठी घरफोडी; साडेसदतीस तोळे सोने, सहा भार चांदी आणि ३३ हजारांची रोकड चोरट्यांनी केली लंपास",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-10T16:21:49",
+            "url": "https://www.esakal.com/pune/nhavare-house-burglary-shirur-gold-silver-cash-theft-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-10/8wogs4wo/yuvraj-40.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "af12f7b4375e",
+            "feed": "esakal",
+            "title": "Latest Marathi News Live Update :  नागपुरात NSUI च्या कार्यकर्त्यांची धरपकड",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-10T16:18:17",
+            "url": "https://www.esakal.com/maharashtra/latest-marathi-news-live-today-10-december-2026-winter-session-in-nagpur-delimitation-bill-women-reservation-shaktipeeth-expressway-caste-based-census-for-obc-rohit-pawar-farmers-protest-sharad-pawar-ncp-politics-weather-update-cm-devendra-fadnavis-tukaram-mundhe-fda-action-up-election-raju-shetti-sugarcane-price-agitation-pm-narendra-modi-amit-shah-rahul-gandhi-bjp-vs-congress-mpsc-exam-gold-rate-mumbai-pune-traffic-update",
+            "image": "https://cf-images.assettype.com/esakal/2026-11-05/qglr7h4m/Latest-Marathi-News-Live-Update",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "dcaaf7b54365",
+            "feed": "lokmat",
+            "title": "छ. संभाजीनगरच्या ZP शाळेतील ४५ गुणवंत विद्यार्थी १० महिन्यांपासून 'इस्रो' हवाई सहलीच्या प्रतीक्षेत",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-10T16:16:23",
+            "url": "https://www.lokmat.com/chhatrapati-sambhajinagar/chhatrapati-sambhajinagar-45-selected-zp-school-students-await-isro-air-tour-for-10-months-education-chairperson-promises-departure-within-15-days-a320/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/chhatrapati-sambhajinagar-zp-school-45-meritorious-students-await-isro-sriharikota-educational-air-tour-for-10-months-education-chairperson-anita-dnyaneshwar-mothe-30-lakh-approved-ram-shingare-december-10-2026._2026121837059.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         }
     ],
     "india": [
         {
-            "id": "11cd06af2bc0",
-            "feed": "maharashtratimes",
-            "title": "अंकभविष्य 10 December 2026: मूलांक 5 विचारांवर ठाम राहा! मूलांक 7 संवादाने समस्या दूर करा! जाणून घ्या, अंकशास्त्रानुसार तुमचे राशिभविष्य",
+            "id": "428c5cb9647f",
+            "feed": "esakal",
+            "title": "1996 नंतर थेट 2026 मध्ये दुर्मिळ योग! उद्या पहाटे 5 वाजता शनि मार्गी; 'या' 3 गोष्टींवर दिसेल मोठा परिणाम...",
             "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-10T04:00:00",
-            "url": "https://maharashtratimes.com/astro/numerology/numerology-horoscope-10-december-2026-margashirsha-laxmi-vrat-today-daily-astrology-ank-bhavishya/articleshow/136603875.cms",
-            "image": "",
+            "published": "2026-12-10T16:24:09",
+            "url": "https://www.esakal.com/culture-and-religion/shani-margi-2026-december-11-uttarabhadrapada-nakshatra-effects-remedies-marathi-horoscope-career-astrology-sam01",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-10/9swehdrv/Shani-Margi-2026-Rare-Alignment-on-Dec-11-Effects-Remedies.png",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "bfa98cf18c6e",
-            "feed": "loksatta",
-            "title": "बलात्कार पीडितेसह बाळही भरपाईस पात्र",
-            "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": null
-            },
-            "published": "2026-12-10T03:01:27",
-            "url": "https://www.loksatta.com/desh-videsh/supreme-court-ruling-rape-survivor-child-compensation-wayanad-ssb-93-6308607/",
-            "image": "https://images.loksattaimg.com/2026/12/New-Project-2026-12-10T030012.070.jpg",
-            "isBreaking": false,
-            "category_reason": "default"
-        },
-        {
-            "id": "edb69fe37b29",
-            "feed": "loksatta",
-            "title": "स्टॅलिन, कनिमोळी यांच्या सोनिया गांधींना शुभेच्छा",
-            "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": null
-            },
-            "published": "2026-12-10T02:55:44",
-            "url": "https://www.loksatta.com/desh-videsh/sonia-gandhi-80th-birthday-mk-stalin-kanimozhi-greetings-political-context-ssb-93-6308537/",
-            "image": "https://images.loksattaimg.com/2026/12/New-Project-2026-12-10T025209.775.jpg",
-            "isBreaking": false,
-            "category_reason": "default"
-        },
-        {
-            "id": "484fcabe6ae2",
-            "feed": "loksatta",
-            "title": "कॅनडाबरोबर अणुसहकार्यवृद्धीचे प्रयत्न; पंतप्रधान मोदींच्या दौऱ्याच्या पार्श्वभूमीवर भारताची भूमिका",
-            "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": null
-            },
-            "published": "2026-12-10T02:39:46",
-            "url": "https://www.loksatta.com/desh-videsh/india-canada-nuclear-cooperation-pm-modi-visit-uranium-cepa-trade-ssb-93-6308506/",
-            "image": "https://images.loksattaimg.com/2026/12/Gemini_Generated_Image_9piwyu9piwyu9piw-nuclear.png",
-            "isBreaking": false,
-            "category_reason": "keyword"
-        },
-        {
-            "id": "31717824f21b",
-            "feed": "loksatta",
-            "title": "बांग्लादेशकडून गंगा पाणी करारासाठी नवा प्रस्ताव",
-            "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": null
-            },
-            "published": "2026-12-10T02:31:36",
-            "url": "https://www.loksatta.com/desh-videsh/ganga-water-treaty-bangladesh-new-proposal-india-12-december-ssb-93-6308494/",
-            "image": "https://images.loksattaimg.com/2026/12/Gemini_Generated_Image_bdxadmbdxadmbdxa-river.png",
-            "isBreaking": false,
-            "category_reason": "keyword"
-        }
-    ],
-    "world": [
-        {
-            "id": "c035c6edf68f",
+            "id": "31915f031601",
             "feed": "lokmat",
-            "title": "गूगलची नोकरी सोडून इंजिनिअरने सुरू केलं प्रायव्हेट फोटो ॲप; कंपनीही पाहू शकणार नाही Photos",
+            "title": "चहा पिऊन प्रोटीन मिळतं, चहात दूध घालताना ‘हा’ सोपा बदल करा-चहाचा त्रास होणं बंद",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-09T18:44:08",
-            "url": "https://www.lokmat.com/jarahatke/who-is-vishnu-mohandas-engineer-leaves-google-to-build-privacy-focused-alternative-to-google-photos-a747/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/vishnu-mohandas-0912_2026121836635.jpg",
+            "published": "2026-12-10T16:20:20",
+            "url": "https://www.lokmat.com/sakhi/weight-loss-diet/how-to-make-protein-rich-milk-tea-protein-rich-chai-recipe-how-to-add-protein-in-chai-a648/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/whatsapp-image-2026-12-10-at-12.24.45-pm_2026121836865.jpeg",
             "isBreaking": false,
-            "category_reason": "keyword"
+            "category_reason": "default"
         },
         {
-            "id": "b4e40664a457",
-            "feed": "esakal",
-            "title": "Spotify 400 Jobs Layoffs : नफा अन् युजर्स वाढत असतानाही 'स्पॉटिफाय'चा ४०० कर्मचाऱ्यांना धक्का! २०२७ मध्येही आणखी २५० जणांची नोकरी धोक्यात?",
+            "id": "a35e06b5d161",
+            "feed": "lokmat",
+            "title": "घरी कमी जागेत-कुंडीत लावा केळीचं रोप; ३ टिप्स-केळीचा घडही मिळेल काही दिवसांत",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-09T17:14:05",
-            "url": "https://www.esakal.com/global/spotify-layoffs-5-percent-400-jobs-cut-250-roles-2027-ai-restructuring-seven-months-severance-vsw03",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-09/r5cqsism/Sakal-6.jpg",
+            "published": "2026-12-10T16:15:20",
+            "url": "https://www.lokmat.com/sakhi/gardening/how-to-grow-banana-plant-in-small-pot-at-home-easy-method-to-grow-banana-plant-a648/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/whatsapp-image-2026-12-10-at-12.56.58-pm_2026121837050.jpeg",
+            "isBreaking": false,
+            "category_reason": "default"
+        },
+        {
+            "id": "7f7d0f7424b8",
+            "feed": "maharashtratimes",
+            "title": "शेजारी राज्यात निपाहचं थैमान, 5 जणांचा मृत्यू, 700 क्वारंटिन; करोनासारख्या महामारीचा किती धोका?",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": null
+            },
+            "published": "2026-12-10T16:14:21",
+            "url": "https://maharashtratimes.com/india-news/nipah-virus-death-in-telangana-does-it-spread-like-covid-pandemic-expert-answered/articleshow/136619504.cms",
+            "image": "",
             "isBreaking": false,
             "category_reason": "url"
         },
         {
-            "id": "484c8a089c77",
+            "id": "897ddb8e96d3",
             "feed": "maharashtratimes",
-            "title": "US Government Shutdown : ट्रम्प यांचा शटडाऊनचा इशारा,  इराणमधून अमेरिका सैन्य परत बोलावणार?",
+            "title": "Khashaba Movie Update: 'फडात उतरायला जरा उशीर होतोय,पण जवा उतरू तवा दणक्यात उतरू', 'खाशाबा'च्या रिलीजसंदर्भात नागराज मंजुळेंचा मोठा निर्णय, बॉक्स ऑफिसवरचा संघर्ष टळला",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-09T15:03:01",
-            "url": "https://maharashtratimes.com/video/mt-originals/us-government-shutdown-explained/videoshow/136587646.cms",
+            "published": "2026-12-10T16:11:07",
+            "url": "https://maharashtratimes.com/entertainment/entertainment-news/bollywood-news/nagraj-manjule-khashaba-marathi-movie-release-date-changed-clash-at-box-office-on-1-january-2027-averted/articleshow/136619312.cms",
             "image": "",
             "isBreaking": false,
-            "category_reason": "keyword"
-        },
-        {
-            "id": "19f0b561a6ec",
-            "feed": "maharashtratimes",
-            "title": "WhatsApp वरील एका फेक ऑडिओने हिंसाचार पेटला, 64 जणांचा मृत्यू, 11 हजार लोक बेघर",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": "world"
-            },
-            "published": "2026-12-09T13:52:39",
-            "url": "https://maharashtratimes.com/international/international-news/indonesia-whatsapp-fake-audio-clip-violence-64-dead-11000-displaced/articleshow/136584751.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "4613071d42e8",
-            "feed": "maharashtratimes",
-            "title": "23 वर्षीय विद्यार्थ्याचा करुण अंत; शेवटची इच्छा पूर्ण होताच दुसऱ्या दिवशी जगाचा निरोप",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": "world"
-            },
-            "published": "2026-12-09T13:02:38",
-            "url": "https://maharashtratimes.com/international/international-news/malaysian-student-dies-at-23-after-final-wish-of-wearing-graduation-and-cap-fulfilled/articleshow/136583985.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "feed"
+            "category_reason": "url"
         }
     ],
+    "world": [],
     "sports": [
         {
-            "id": "1669d4166102",
+            "id": "7dd63014fe80",
+            "feed": "lokmat",
+            "title": "IND vs SL : एक शतक अन् विराट सचिनला टाकणार मागे; मायदेशात नवा विश्वविक्रम प्रस्थापित करण्याची संधी!",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "sports"
+            },
+            "published": "2026-12-10T16:14:17",
+            "url": "https://www.lokmat.com/cricket/news/ind-vs-sl-virat-kohli-needs-one-century-to-surpass-sachin-tendulkar-in-the-list-of-batters-with-the-most-international-centuries-in-a-single-country-a1004/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/ind-vs-sl-virat-kohli-needs-one-century-to-surpass-sachin-tendulkar-m_2026121837056.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "8b2457db9c0a",
             "feed": "maharashtratimes",
-            "title": "Mumbai : मुंबईचा कर्णधार निश्चित, सूर्यकुमार यादवच्या अनुपस्थितीत 3 सामन्यांसाठी कुणाकडे नेतृत्व? पहिला सामना 14 डिसेंबरला",
+            "title": "VHT : वैभव सूर्यवंशी कर्णधारपदी, मात्र क्रिकेट बोर्डाकडून मोठी चूक, नक्की काय झालं?",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
                 "category": "sports"
             },
-            "published": "2026-12-10T03:35:02",
-            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/vht-2026-2027-sarfaraz-khan-will-set-for-lead-mumbai-in-first-3-match-in-absence-of-suryakumar-yadav/articleshow/136605236.cms",
+            "published": "2026-12-10T15:46:27",
+            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/bihar-cricket-board-coreection-of-ashish-surname-kumar-instead-of-singh-after-mistake-vht-2026-27-hazare-trophy-squad-to-vaibhav-sooryavanshi-captaincy/articleshow/136618688.cms",
             "image": "",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "37794ddccc39",
-            "feed": "esakal",
-            "title": "Vaibhav Sooryavanshi वन डे संघाचा कर्णधार; बनला Youngest Captain In Men's List A history, हा विक्रम आधी कोणाच्या नावावर होता माहित्येय?",
+            "id": "0839473ae67d",
+            "feed": "lokmat",
+            "title": "Googles Year in Search 2026: मैदानानंतर आता इंटरनेटवरही वैभव सूर्यवंशीची क्रेझ कायम; सलग दुसऱ्यांदा गुगलवर केला 'असा' धमाका!",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
                 "category": "sports"
             },
-            "published": "2026-12-09T22:48:05",
-            "url": "https://www.esakal.com/krida/cricket/vaibhav-sooryavanshi-named-bihar-captain-for-vijay-hazare-trophy-become-youngest-captain-in-mens-list-a-history-svg87",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-09/bn36mnjz/Vaibhav-Sooryavanshi-youngest-captain-in-mens-List-A-cricket-history",
+            "published": "2026-12-10T15:27:03",
+            "url": "https://www.lokmat.com/cricket/news/googles-year-in-search-cricketers-searched-on-google-in-india-this-year-vaibhav-suryavanshi-number-1-this-year-too-who-is-in-the-top-10-a1012/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/whatsapp-image-2026-12-10-at-3.09.00-pm_2026121837011.jpeg",
             "isBreaking": false,
             "category_reason": "feed"
-        },
-        {
-            "id": "73fb8c463f95",
-            "feed": "loksatta",
-            "title": "भारताच्या लेकींनी दक्षिण आफ्रिकेला कसोटीच्या पहिल्याच दिवशी केलं ऑलआऊट! सायली सातघरे-स्नेह राणा ठरल्या गेमचेंजर",
-            "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": null
-            },
-            "published": "2026-12-09T22:15:56",
-            "url": "https://www.loksatta.com/krida/ind-w-vs-sa-w-test-day-1-updates-south-africa-all-out-276-sayali-satghare-4-wickets-sneh-rana-3-wickets-bdg-99-6308671/",
-            "image": "https://images.loksattaimg.com/2026/12/IND-W-vs-SA-W-3.jpg",
-            "isBreaking": false,
-            "category_reason": "url"
         }
     ],
     "business": [
         {
-            "id": "ae33c9f2330b",
-            "feed": "loksatta",
-            "title": "अग्रलेख : अवघे अधांतर…",
+            "id": "fe068b4cf8d2",
+            "feed": "lokmat",
+            "title": "सातबारा, फेरफार आणि वारस नोंदींबाबत जमिनीचे वाद आता ३ सुनावण्यांत निकाली काढणार; महसूल अधिकाऱ्यांना निर्देश",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-10T01:30:00",
-            "url": "https://www.loksatta.com/sampadkiya/editorial/spicejet-aviation-crisis-atf-gst-airline-monopoly-editorial-ssb-93-6308776/",
-            "image": "https://images.loksattaimg.com/2026/12/spice-jet-reuters.png",
+            "published": "2026-12-10T16:16:38",
+            "url": "https://www.lokmat.com/agriculture/farming-ideas/land-disputes-regarding-satbara-alteration-and-inheritance-records-will-now-be-resolved-in-3-hearings-instructions-to-revenue-officers-a975/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/jamin-vad_2026121837061.jpeg",
             "isBreaking": false,
-            "category_reason": "keyword"
+            "category_reason": "url"
         },
         {
-            "id": "24ffcb4f57fd",
-            "feed": "loksatta",
-            "title": "सायबर फसवणुकीत ४८ तासांत पैसे परत न केल्यास बँकांना द्यावे लागणार ८% व्याज! सर्वोच्च न्यायालयाचा मोठा निर्णय",
+            "id": "b79ec8c2c0e2",
+            "feed": "lokmat",
+            "title": "फेडने व्याजदर वाढविले, तरी सोन्याचे दर कमी व्हायचे सोडून वाढले... नेमकं असं का घडलं? १.५ लाख पार...",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
                 "category": "business"
             },
-            "published": "2026-12-09T23:45:26",
-            "url": "https://www.loksatta.com/business/technology/supreme-court-cyber-fraud-frozen-money-refund-48-hours-8-percent-interest-banks-rap-91-6308747/",
-            "image": "https://images.loksattaimg.com/2026/12/supreme-court-cyber-fraud-refund-rules-frozen-money-interest.jpg",
+            "published": "2026-12-10T15:19:24",
+            "url": "https://www.lokmat.com/business/news/gold-rate-today-10-december-2026-india-even-though-the-fed-raised-interest-rates-gold-prices-instead-of-falling-increased-why-exactly-did-this-happen-a607/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/gold-rate-454_2026121836993.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "94594d391d6a",
-            "feed": "loksatta",
-            "title": "वांगचुक यांच्या संस्थेला कर विभागाची नोटीस",
+            "id": "94bdaa040f7f",
+            "feed": "lokmat",
+            "title": "दहा हजारांवरून तूर बाजार मोठ्या फरकाने खाली; वाचा तुरीला किती मिळतोय दर",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-09T22:03:34",
-            "url": "https://www.loksatta.com/desh-videsh/sonam-wangchuk-hial-gst-notice-leh-ssb-93-6308491/",
-            "image": "https://images.loksattaimg.com/2026/12/New-Project-2026-12-09T215951.395.jpg",
+            "published": "2026-12-10T15:19:05",
+            "url": "https://www.lokmat.com/agriculture/market-yard/tur-market-drops-by-a-huge-margin-from-over-10000-read-how-much-price-tur-is-getting-a999/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/34-tur-market-rate_2026121836968.jpeg",
             "isBreaking": false,
-            "category_reason": "keyword"
+            "category_reason": "url"
         }
     ]
 }
