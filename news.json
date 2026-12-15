@@ -1,317 +1,349 @@
 {
-    "lastUpdated": "14-12-2026 | 01:53 PM IST",
+    "lastUpdated": "15-12-2026 | 11:23 AM IST",
     "maharashtra": [
         {
-            "id": "5acab138a7d6",
+            "id": "927fd9345f98",
             "feed": "lokmat",
-            "title": "नवीन वर्षात रस्त्यावर एकही भंगार ST बस दिसणार नाही, ११ हजार नव्या बस सेवेत: प्रताप सरनाईक",
+            "title": "केंद्रीय मंत्री मुरलीधर मोहोळ यांच्या विमानात बिघाड, कोल्हापूरमध्ये इमर्जन्सी लँडिंग",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-14T13:45:54",
-            "url": "https://www.lokmat.com/maharashtra/not-a-single-junked-st-bus-will-be-seen-on-the-road-in-the-new-year-11000-new-buses-will-be-in-service-said-minister-pratap-sarnaik-a719/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/st-bus-and-pratap-sarnaik-1_2026051701695.jpg",
+            "published": "2026-12-15T11:20:22",
+            "url": "https://www.lokmat.com/maharashtra/union-minister-muralidhar-mohols-plane-malfunctions-makes-emergency-landing-in-kolhapur-a301/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/murlidhar-mohol-1_2026121839565.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "9fbe5b844b60",
+            "id": "64c65105e45e",
+            "feed": "lokmat",
+            "title": "दुबईच्या धर्तीवर मुंबईत एनजीओ सिटी; मुख्य सचिवांच्या अध्यक्षतेखाली समिती स्थापन करणार",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-15T11:16:52",
+            "url": "https://www.lokmat.com/maharashtra/ngo-city-in-mumbai-on-the-lines-of-dubai-committee-to-be-formed-under-the-chairmanship-of-chief-secretary-a629/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/samant-uday-on-csr-city_2026121839571.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "3092bd9f149c",
             "feed": "esakal",
-            "title": "Child Marriage: 'हळदी'ची तयारी सुरू, पण लग्नाआधीच पोलिसांची एन्ट्री; नवी मुंबईत थांबवला   बालविवाह!",
+            "title": "Murlidhar Mohol Emergency Landing : मुरलीधर मोहोळ यांच्या विमानाचे कोल्हापुरात इमर्जन्सी लँडिंग; तापमान वाढल्याने पायलटचा निर्णय",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-14T13:43:57",
-            "url": "https://www.esakal.com/mumbai/navi-mumbai-minor-girl-child-marriage-stopped-by-police-haldi-ceremony-agn97",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-14/q3l4aq1x/Child-Marriage-हळदीची-तयारी-सुरू-पण-लग्नाआधीच-पोलिसांची-एन्ट्री-नवी-मुंबईत-थांबवला-बालविवाह-.png",
+            "published": "2026-12-15T11:13:21",
+            "url": "https://www.esakal.com/paschim-maharashtra/kolhapur/union-minister-of-state-murlidhar-mohol-private-aircraft-made-an-emergency-landing-in-kolhapur-after-a-sudden-temperature-rise-srs92",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-15/btfbe2m9/sandeep-shirguppe-2026-12-15T111300.118.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "44afd7810b2f",
+            "id": "5097ce5a7e7d",
+            "feed": "esakal",
+            "title": "Karad News : कऱ्हाडात अल्पवयीन मुलीची आत्महत्या, हवालदारासह पत्नीला अटक; २ दिवसांपासून होती बेपत्ता, 'त्या' रात्री काय घडलं?",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-15T11:11:54",
+            "url": "https://www.esakal.com/satara/karad-minor-girl-death-case-constable-wife-arrested-vss03",
+            "image": "https://cf-images.assettype.com/esakal/2026-03-19/avtg5c0x/Crime",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "3121917d9da4",
             "feed": "maharashtratimes",
-            "title": "Dombivli Crime : पंकजची वाईट नजर, माझ्या मागे यायचा; 26 वर्षीय तरुणाच्या आईची तक्रार, डोंबिवलीतील बॉडीगार्डने गोळ्या चालवल्या, बिल्डरच्या मृत्यू प्रकरणी नवी माहिती",
+            "title": "Pune Crime: 70 वर्षीय आजींचं धाडस! चेहऱ्यावर वार होऊनही हार मानली नाही, सोनसाखळी चोरट्यांशी दोन हात, काय घडलं?",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-14T13:41:44",
-            "url": "https://maharashtratimes.com/maharashtra/thane/dombivli-firing-pankaj-ray-molested-woman-bindass-mhatre-dies-after-fight/articleshow/136718625.cms",
+            "published": "2026-12-15T11:06:46",
+            "url": "https://maharashtratimes.com/maharashtra/pune-news/pune-crime-attempt-to-snatch-necklace-worth-one-lakh-rupees-from-a-70-yrs-old-woman/articleshow/136745738.cms",
             "image": "",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "ccb7ca6840fa",
-            "feed": "esakal",
-            "title": "Latest Marathi News Live Update : संजय राऊतांची माफी मागण्यास नारायण राणेंचा नकार; कोर्टाने काय दिले आदेश?",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-14T13:41:41",
-            "url": "https://www.esakal.com/maharashtra/latest-marathi-news-live-today-14-december-2026-west-bengal-coal-mine-explosion-winter-session-nagpur-shaktipeeth-expressway-women-reservation-bill-delimitation-sharad-pawar-ncp-raju-shetti-sugarcane-agitation-maharashtra-politics-devendra-fadnavis-eknath-shinde-pm-modi-amit-shah-rahul-gandhi-gold-rate-weather-mumbai-pune-traffic",
-            "image": "https://cf-images.assettype.com/esakal/2026-11-05/qglr7h4m/Latest-Marathi-News-Live-Update",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "90f50c709961",
-            "feed": "lokmat",
-            "title": "गोकुळचे महायुतीचे संचालक आज मुख्यमंत्र्यांच्या भेटीला; दूध अनुदानासह चारा, पशुखाद्याच्या प्रश्नांवर करणार चर्चा",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-14T13:40:44",
-            "url": "https://www.lokmat.com/kolhapur/gokul-mahayuti-director-to-meet-chief-minister-today-will-discuss-issues-of-fodder-and-animal-feed-including-milk-subsidy-a746/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/gokul-cm-bhet-news_2026121838980.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         }
     ],
     "india": [
         {
-            "id": "3ffd7e260517",
+            "id": "9acce0861249",
+            "feed": "lokmat",
+            "title": "\"हा काय अ‍ॅक्टर आहे, काळा-बेंद्रा दिसतोय...\", सिनेमात उपेंद्र लिमयेंना पाहून हिणवलं, अभिनेत्रीने दिलं सडेतोड उत्तर",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": null
+            },
+            "published": "2026-12-15T11:18:45",
+            "url": "https://www.lokmat.com/filmy/marathi-cinema/trupti-bhoir-talk-about-tuzya-mazya-sansarala-ani-kay-hav-movie-said-people-ask-me-why-cast-upendra-limaye-a971/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/upendra-limaye-trupti-bhoir-1_2026121839576.jpg",
+            "isBreaking": false,
+            "category_reason": "default"
+        },
+        {
+            "id": "c47fbbc0057c",
             "feed": "esakal",
-            "title": "सावधान! डी-मार्टमधून 'प्रीमिया' तांदळाचं पीठ खरेदी करताय? FSSAI च्या तपासणीत आढळले विषारी कीटकनाशक",
+            "title": "Ketan Agrawal Murder Case: 'दहशतवादीही असा कट रचणार नाहीत'; उज्ज्वल निकमांचा कोर्टात मोठा दावा!",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-14T13:47:57",
-            "url": "https://www.esakal.com/desh/dmart-premia-rice-flour-unsafe-fssai-finds-chlorpyrifos-pesticide-residue-update-spb94",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-14/ahkxdixx/D-Mart-Premia-Rice-Flour-Unsafe",
+            "published": "2026-12-15T11:16:40",
+            "url": "https://www.esakal.com/videos/ketan-agrawal-murder-case-ujjwal-nikam-shocking-claims-court-hearing",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-15/r7yttq5m/maxresdefault-6.jpg",
+            "isBreaking": false,
+            "category_reason": "default"
+        },
+        {
+            "id": "9069dd2fce62",
+            "feed": "lokmat",
+            "title": "आजचा अग्रलेख: डिजिटल ढगफुटीचा तडाखा, मायक्रोसॉफ्टच्या क्लाउड बिघाडाने जगाला दाखवला आरसा",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": null
+            },
+            "published": "2026-12-15T11:12:38",
+            "url": "https://www.lokmat.com/editorial/microsoft-azure-outage-exposes-risks-of-digital-dependence-why-human-skills-still-matter-a1012/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/microsoft-azure-outage_2026121839567.jpg",
+            "isBreaking": false,
+            "category_reason": "default"
+        },
+        {
+            "id": "f48986c2fc17",
+            "feed": "maharashtratimes",
+            "title": "Tharala Tar Mag : फरार प्रिया पुन्हा पोलिसांच्या तावडीत, अर्जुनचं ओपन चॅलेंज, मगरीचे अश्रू ढाळून श्वेताने सुभेदारांचा कमावला विश्वास पण सायलीचा संशय कायम",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": null
+            },
+            "published": "2026-12-15T11:09:47",
+            "url": "https://maharashtratimes.com/entertainment/entertainment-news/television-news/tharala-tar-mag-serial-15-december-2026-episode-priya-again-arrest/articleshow/136746735.cms",
+            "image": "",
             "isBreaking": false,
             "category_reason": "url"
         },
         {
-            "id": "3e9db283bff4",
-            "feed": "lokmat",
-            "title": "इडलीवाल्यांसारखी पातळ 'नीर चटणी' घरीच करा; रेसिपी अशी की चटणीला परफेक्ट चव येईल",
+            "id": "f420bd46b8e3",
+            "feed": "esakal",
+            "title": "इलेक्ट्रिक वाहनांच्या बॅटरीसाठी सरकारचा नवा नियम; ग्राहकांना काय फायदा होणार?",
             "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-14T13:43:00",
-            "url": "https://www.lokmat.com/sakhi/food/how-to-make-south-indian-hotel-style-neer-chutney-at-home-neer-chutney-recipe-a648/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/sery_2026121838509.jpeg",
+            "published": "2026-12-15T11:08:36",
+            "url": "https://www.esakal.com/desh/what-is-bpan-number-india-s-new-rule-for-ev-battery-safety-explained-ssy93",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-15/c10xe06p/ev-battery.jpg",
             "isBreaking": false,
-            "category_reason": "keyword"
-        },
-        {
-            "id": "cc462d9f9e8a",
-            "feed": "lokmat",
-            "title": "पर्ल वर्क साडी आणि वेलवेट लोटस ब्लाऊज ट्रेंड; ७ सुंदर साड्या-पार्टीवेअरसाठी सुपरहीट लूक",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-14T13:42:31",
-            "url": "https://www.lokmat.com/sakhi/photos/fashion/pearl-work-saree-with-lotus-work-velvet-blouse-7-patterns-of-party-wear-sarees-with-blouse-a648/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/whatsapp-image-2026-12-13-at-2.25.19-pm_2026121838582.jpeg",
-            "isBreaking": false,
-            "category_reason": "default"
-        },
-        {
-            "id": "29d3128b9bd8",
-            "feed": "lokmat",
-            "title": "साध्या वरणाची चव १० पटीनं वाढेल; फोडणी देण्याच्या ७ पद्धती, खमंग डाळ तडका करा घरीच",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-14T13:41:58",
-            "url": "https://www.lokmat.com/sakhi/photos/food/7-types-of-dal-tadka-recipes-how-to-make-hotel-style-dal-tadka-at-home-a648/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/whatsapp-image-2026-12-13-at-5.10.42-pm_2026121838732.jpeg",
-            "isBreaking": false,
-            "category_reason": "default"
-        },
-        {
-            "id": "1be21845905e",
-            "feed": "lokmat",
-            "title": "Kids lunch box : मुलांच्या टिफिनसाठी झटपट करा मऊ जाळीदार पालक डोसा; सोपी रेसिपी-पटकन नाश्ता",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-14T13:41:14",
-            "url": "https://www.lokmat.com/sakhi/photos/food/how-to-make-palak-dosa-at-home-palak-dosa-recipe-how-to-make-soft-palak-dosa-a648/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/whatsapp-image-2026-12-13-at-5.14.54-pm_2026121838804.jpeg",
-            "isBreaking": false,
-            "category_reason": "default"
+            "category_reason": "url"
         }
     ],
     "world": [
         {
-            "id": "dc524621eb0c",
-            "feed": "esakal",
-            "title": "Israel Protest: इस्त्रायलमध्ये नेतान्याहू समर्थकांचा 'राडा'! तेल अवीवच्या रस्त्यावर निदर्शने, हिंसाचार अन् अटकसत्र",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-14T13:41:32",
-            "url": "https://www.esakal.com/global/israel-protest-benjamin-netanyahu-supporters-violent-demonstration-tel-aviv-gadi-eisenkot-government-asj81",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-14/qkeynry8/news-75.jpg",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "14930c58cf5b",
-            "feed": "esakal",
-            "title": "China Earthquake: चीनमध्ये १० सेकंदात ३९ जणांना मृत्यूने कवटाळले, शक्तीशाली भूकंपाने हाहाकार",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-14T12:18:08",
-            "url": "https://www.esakal.com/global/china-earthquake-5-point-8-magnitude-in-gansu-39-people-died-and-66-were-injured-within-10-seconds-mvk02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-14/dgyhiaae/China-Earthquake.jpg",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "a26da0b38246",
+            "id": "6a7493e253c7",
             "feed": "maharashtratimes",
-            "title": "इराणमध्ये मोजतबा खामेनेईंचा धार्मिक पदाला नकार,  अमेरिका- इस्रायलला दिला इशारा",
+            "title": "झाडाच्या फांद्या शिरल्या घरात, महानगरपालिकेला द्यावे लागले १.१ कोटी रुपये, जोडपं २ झाडांमुळे रातोरात झालं करोडपती",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
-                "category": "world"
+                "category": null
             },
-            "published": "2026-12-13T17:54:59",
-            "url": "https://maharashtratimes.com/international/international-news/mojtaba-khamenei-declines-religious-position-us-and-israel-warning/articleshow/136700641.cms",
+            "published": "2026-12-15T10:31:25",
+            "url": "https://maharashtratimes.com/viral/viral-news/two-protected-oak-trees-damaged-their-home-uk-couple-wins-1-crore-rs-compensation/articleshow/136746883.cms",
             "image": "",
             "isBreaking": false,
+            "category_reason": "keyword"
+        },
+        {
+            "id": "d6b179fd3345",
+            "feed": "lokmat",
+            "title": "\"अमेरिकेचे राष्ट्राध्यक्षपद सोडल्यानंतर निवडणूक लढवण्यासाठी भारतात जाण्याचा विचार करतोय...!\"; असं का म्हणाले डोनाल्ड ट्रम्प? (Watch Video)",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "world"
+            },
+            "published": "2026-12-15T08:57:23",
+            "url": "https://www.lokmat.com/international/if-a-movie-is-made-on-modi-he-will-have-to-play-the-role-himself-so-the-idea-of-going-to-india-to-contest-elections-what-exactly-did-donald-trump-say-a653/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/donald-trump-narendra-modi_2026121839515.jpg",
+            "isBreaking": false,
             "category_reason": "feed"
+        },
+        {
+            "id": "919c64b24ce0",
+            "feed": "esakal",
+            "title": "India US Trade Deal : तुम्ही २०२९ ची लोकसभा निवडणूक लढवली तर... ट्रेड डील नंतर पंतप्रधान मोदींना ट्रम्प नेमकं काय म्हणाले?",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-15T07:56:18",
+            "url": "https://www.esakal.com/global/trump-praises-modi-leadership-india-us-trade-deal-progress-will-support-modi-2029-lok-sabha-election-statement-ymk86",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-15/rclyvdp8/Modi-Trump-.jpg",
+            "isBreaking": false,
+            "category_reason": "url"
+        },
+        {
+            "id": "b27c1160d95c",
+            "feed": "esakal",
+            "title": "एकाच वनडेत विराट-रोहितचे शतके! कोणकोणत्या सामन्यात केलाय असा पराक्रम?",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-14T21:32:51",
+            "url": "https://www.esakal.com/ampstories/web-story/virat-kohli-rohit-sharma-centuries-in-same-odi-list-of-matches-world-record-psk96",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-14/gerfgl3y/Rohit-Sharma-Virat-Kohli-8.jpg",
+            "isBreaking": false,
+            "category_reason": "keyword"
+        },
+        {
+            "id": "84acffb806b1",
+            "feed": "esakal",
+            "title": "चीनची प्रसिद्ध भिंत कोणी आणि कशासाठी बांधली?",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-14T21:02:34",
+            "url": "https://www.esakal.com/ampstories/web-story/who-built-the-great-wall-of-china-why-when-and-how-it-was-built-history-and-total-length-snk89",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-14/rcer7fdy/1.jpg",
+            "isBreaking": false,
+            "category_reason": "keyword"
         }
     ],
     "sports": [
         {
-            "id": "d1e7c6178d00",
+            "id": "68f9b8dd799a",
             "feed": "esakal",
-            "title": "PSL ने आणखी एक मासा गळाला लावला! IPL 2027 मधून स्टार खेळाडूची माघार; पाकिस्तान क्रिकेट नेमके काय डावपेच टाकतंय? Inside Story",
+            "title": "IPL Auction 2027 च्याच दिवशी भारत-श्रीलंका दुसरी वन डे! मग Live केव्हा, कुठे अन्  किती वाजता पाहता येणार? जाणून घ्या डिटेल्स",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": "sports"
             },
-            "published": "2026-12-14T13:14:38",
-            "url": "https://www.esakal.com/krida/cricket/jake-fraser-mcgurk-has-pulled-out-of-the-2027-ipl-auction-signed-a-psl-deal-with-multan-sultans-check-inside-story-svg87",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-14/ktqfi8dw/Why-Jake-Fraser-McGurk-withdrew-from-IPL-2027-auction",
+            "published": "2026-12-15T10:39:29",
+            "url": "https://www.esakal.com/krida/cricket/ipl-auction-ind-vs-sl-2nd-odi-when-and-where-to-watch-both-events-tv-channels-and-live-streaming-details-svg87",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-14/6vx6iou1/IND-vs-SL-2nd-ODI-India-playing-XI-changes",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "283254745b56",
-            "feed": "maharashtratimes",
-            "title": "IND vs SL : श्रीलंकेचा भारतीय भूमीवर ऐतिहासिक पराक्रम, पाकिस्ताननंतर भारतात केली खास विक्रमाची नोंद; जाणून घ्या",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": "sports"
-            },
-            "published": "2026-12-14T12:55:07",
-            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/ind-vs-sl-sri-lanka-second-best-successful-chase-in-one-day-international-cricket/articleshow/136718724.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "ce4ebdc2160c",
+            "id": "84e145eae09c",
             "feed": "esakal",
-            "title": "Vaibhav Sooryavanshi च्या डावपेचांची ऐशीतैशी! भारतीय फलंदाजाने ठोकले द्विशतक, सलामीला जगदीशनसोबत कुटल्या ३५० धावा... तेंडुलकर-गांगुलीचा विक्रम मोडला",
+            "title": "Where to Watch IPL Auction 2027 Live? PSL साठी मोठ्या खेळाडूंची माघार, तरीही आयपीएल लिलाव दणक्यात होणार; केव्हा, कुठे Free मध्ये Live पाहता येणार? वेळेत बदल अन्...",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": "sports"
             },
-            "published": "2026-12-14T12:49:47",
-            "url": "https://www.esakal.com/krida/cricket/vaibhav-sooryavanshi-bihar-captaincy-tamil-nadu-sai-sudharsan-slams-double-ton-n-jagadeesan-century-in-vijay-hazare-trophy-svg87",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-14/cb99ubzx/Sai-Sudharsan",
+            "published": "2026-12-15T10:19:24",
+            "url": "https://www.esakal.com/krida/cricket/ipl-auction-2027-live-streaming-date-time-tv-channel-and-where-to-watch-online-in-india-svg87",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-15/4v56cyis/Where-to-Watch-IPL-Auction-2027-Live",
             "isBreaking": false,
             "category_reason": "feed"
+        },
+        {
+            "id": "5199887b16c1",
+            "feed": "esakal",
+            "title": "एकट्या रोहित शर्मालाच सवलत, अनेक सेलिब्रिटींनी मागितलेली परवानगी; परिवहन मंत्र्यांची विधानसभेत माहिती... नेमकं प्रकरण काय?",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-15T10:06:58",
+            "url": "https://www.esakal.com/krida/maharashtra-black-glass-rules-rohit-sharma-gets-special-permission-as-transport-minister-announces-strict-action-on-tinted-cars-ssy93",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-15/8j8dywb5/pratap-sarnaik.jpg",
+            "isBreaking": false,
+            "category_reason": "url"
         }
     ],
     "business": [
         {
-            "id": "5b326c0414da",
+            "id": "2345a373d13c",
             "feed": "lokmat",
-            "title": "एल निनोचा प्रभाव कधी संपणार, 2027 चा पाऊस कधीपासून जोर धरणार, जाणून घ्या सविस्तर",
+            "title": "आज सोन्या-चांदीचे दर वाढले की घसरले? जाणून घ्या तुमच्या शहरातील २४ अन् २२ कॅरेट सोन्याचा भाव",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "business"
+            },
+            "published": "2026-12-15T11:16:04",
+            "url": "https://www.lokmat.com/business/savings-investments/gold-silver-rate-15-december-2026-did-gold-and-silver-prices-increase-or-decrease-today-know-the-price-of-24-and-22-carat-gold-in-your-city-a732/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/gold-silver-rate-15-dec_2026121839570.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "391da4108f71",
+            "feed": "lokmat",
+            "title": "मनरेगामधील विहीर, गायगोठ्यांचे थकीत अनुदान 'या' तारखेनंतर मिळणार; रोजगार हमी मंत्र्यांची घोषणा",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-14T13:40:01",
-            "url": "https://www.lokmat.com/agriculture/weather/rain-update-of-2027-effect-of-el-nino-end-when-will-the-2027-rains-start-know-in-detail-a993/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/2027_2026121838929.jpeg",
+            "published": "2026-12-15T11:15:01",
+            "url": "https://www.lokmat.com/agriculture/farming-ideas/mnrega-well-and-cowshed-subsidy-dues-will-be-received-after-this-date-employment-guarantee-minister-announces-a975/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/manrega-anudan_2026121839562.jpeg",
             "isBreaking": false,
             "category_reason": "url"
         },
         {
-            "id": "d7ed4b6e0cb8",
-            "feed": "maharashtratimes",
-            "title": "Bank Outage : तीन बड्या बँकांना तांत्रिक बिघाडाचा फटका, सायबर हल्लाही नाही; तरीही एटीएम, यूपीआयसह अनेक व्यवहार रखडले",
+            "id": "ead990f4c9e7",
+            "feed": "esakal",
+            "title": "Motor Insurance Rules: आजपासून कार-बाइक इन्शुरन्सचे नियम बदलले! पॉलिसीचे ४ भाग होणार; तुम्हाला काय फायदा?",
             "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": "business"
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
             },
-            "published": "2026-12-14T13:39:24",
-            "url": "https://maharashtratimes.com/business/business-news/microsoft-azure-outage-impact-on-banks-hdfc-kotak-mahindra-punjab-national-indigo/articleshow/136717436.cms",
-            "image": "",
+            "published": "2026-12-15T11:02:58",
+            "url": "https://www.esakal.com/sakal-money/personal-finance/irdai-new-motor-insurance-rules-four-layer-car-bike-policy-15-december-2026-update-vsd00",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-15/cna4evqi/Copy-of-Copy-of-banner-2026-12-15T105422.654.jpg",
             "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "1d853f4af960",
-            "feed": "lokmat",
-            "title": "महिन्याला ₹५०,००० पगार असेल, तर ₹१० लाखांची कार खरेदी करता येईल का? जाणून घ्या डाउन पेमेंट आणि EMI चे गणित...",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "business"
-            },
-            "published": "2026-12-14T13:35:07",
-            "url": "https://www.lokmat.com/business/banking-loans/if-you-have-a-monthly-salary-of-rs50000-can-you-buy-a-car-worth-rs10-lakh-know-the-math-of-down-payment-and-emi-a732/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/car-loan-calculation_2026121838972.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
+            "category_reason": "keyword"
         }
     ]
 }
