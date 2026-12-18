@@ -1,6 +1,54 @@
 {
-    "lastUpdated": "19-12-2026 | 12:00 AM IST",
+    "lastUpdated": "19-12-2026 | 04:02 AM IST",
     "maharashtra": [
+        {
+            "id": "3e0a0138d3ef",
+            "feed": "lokmat",
+            "title": "टोव्हींग ट्रकच्या अचानक ब्रेकने घेतला दोन भावांचा जीव, नागपूरवरून निघाले होते अमरावतीकडे",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": null
+            },
+            "published": "2026-12-19T00:37:34",
+            "url": "https://www.lokmat.com/vardha/two-brothers-died-after-a-towing-truck-suddenly-braked-they-were-heading-towards-amravati-from-nagpur-a571/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/wardha-accident-news-1_2026121842656.jpg",
+            "isBreaking": false,
+            "category_reason": "keyword"
+        },
+        {
+            "id": "03d61ddc8288",
+            "feed": "lokmat",
+            "title": "Kolhapur: गारगोटीच्या कन्येचे मोठे यश! सिद्धी खोपडे यूपीएससी इएसई परीक्षेत देशात सातवी",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-19T00:18:10",
+            "url": "https://www.lokmat.com/kolhapur/kolhapur-big-success-of-gargotis-daughter-siddhi-khopde-ranks-seventh-in-the-country-in-upsc-ese-exam-a571/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/siddhi-suhas-khopade-upsc-rank_2026121842654.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "8dad02bbd071",
+            "feed": "lokmat",
+            "title": "उरुळी कांचनमध्ये भीषण अपघात; महावितरण कर्मचाऱ्याचा आयशर टेम्पोच्या धडकेत जागीच मृत्यू! बसस्टॉप चौका",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-19T00:06:25",
+            "url": "https://www.lokmat.com/pune/pune-accident-horrific-accident-in-uruli-kanchan-mahavitaran-employee-dies-a571/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/pune-accident-news_2026121842652.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
         {
             "id": "7e7b2c735d82",
             "feed": "lokmat",
@@ -32,54 +80,6 @@
             "image": "https://cf-images.assettype.com/esakal/2026-01-30/ta20gkq3/crime",
             "isBreaking": false,
             "category_reason": "url"
-        },
-        {
-            "id": "65333f0104cc",
-            "feed": "esakal",
-            "title": "Pune Bribe Case : लाच प्रकरणी नगररचना विभागातील तिघेजण ताब्यात; सहाय्यक संचालकासह सहाय्यक नगररचनाकार व ऑपरेटरचा समावेश",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-18T22:31:19",
-            "url": "https://www.esakal.com/pune/three-from-town-planning-department-detained-in-bribery-case-assistant-director-assistant-town-planner-and-operator-among-those-held-crime-pjp78",
-            "image": "https://cf-images.assettype.com/esakal/2026-09-02/npizfro4/Bribe-Case",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "8fbcee26c0f8",
-            "feed": "esakal",
-            "title": "सभापतीपदावरील अविश्‍वास ठराव बेकायदेशीर",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-18T22:29:03",
-            "url": "https://www.esakal.com/uttar-maharashtra/nashik/nashik-market-no-confidence-motion",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-18/u5uu12rp/Sakal20Wesite20Banner20_20Nashik.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "c30cc4023657",
-            "feed": "esakal",
-            "title": "लुटमारीतील टोळीचा पर्दाफाश",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-18T22:28:50",
-            "url": "https://www.esakal.com/uttar-maharashtra/nashik/dhule-police-fake-currency-scam",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-18/iyru9s1o/Sakal20Wesite20Banner20_20Nashik.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
         }
     ],
     "india": [
