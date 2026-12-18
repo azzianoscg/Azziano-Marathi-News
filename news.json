@@ -1,88 +1,120 @@
 {
-    "lastUpdated": "18-12-2026 | 01:38 AM IST",
+    "lastUpdated": "18-12-2026 | 05:31 AM IST",
     "maharashtra": [
         {
-            "id": "dd30fc42a61e",
-            "feed": "lokmat",
-            "title": "संजू परब यांच्यावरील हल्ला प्रकरणात अटक झालेले संशयित आरोपी कोण? तिघेजण अद्याप फरार",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-18T00:12:10",
-            "url": "https://www.lokmat.com/sindhudurga/who-are-the-suspects-arrested-in-the-attack-on-sanju-parab-three-are-still-absconding-a571/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/sanju-parab-attack-news_2026121841833.jpg",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "4c3ee890a91f",
-            "feed": "lokmat",
-            "title": "Balaji Phalke: \"माझा मृत्यू ही हत्याच आहे; चव्हाण आणि त्याचे साथीदार...\", डॉ. फाळकेंनी मुख्यमंत्री फडणवीसांना मृत्यूपूर्वी लिहिलेल्या पत्रात काय?",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-17T23:20:23",
-            "url": "https://www.lokmat.com/nagpur/balaji-phalke-death-case-my-death-is-a-murder-committed-by-the-system-satish-chavan-and-his-associates-are-responsible-dr-what-did-phalke-write-in-his-letter-to-chief-minister-fadnavis-before-his-death-a877-c571/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/balaji-phalke-death-case-devendra-fadnavis-news_2026121841829.jpeg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "223f35bf8b8a",
+            "id": "92bb8b51f31a",
             "feed": "esakal",
-            "title": "MPSC Inquiry Commission : पेपरफुटी आणि परीक्षा गैरप्रकारांच्या चौकशीचा अहवाल रखडला; मुदतवाढीऐवजी आतापर्यंतच्या तपासाची माहिती जाहीर करण्याची विद्यार्थ्यांची मागणी",
+            "title": "Kolhapur Alternate Day Water : कोल्हापूरकरांसाठी महत्त्वाची बातमी! आजपासून शहरात दिवसाआड पाणीपुरवठा; काळम्मावाडीतील पाणीसाठा घटल्याने महापालिकेचा मोठा निर्णय",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-17T23:16:41",
-            "url": "https://www.esakal.com/pune/mpsc-inquiry-commission-report-paper-leak-exam-irregularities-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-17/18asurn1/yuvraj-2026-12-17T231611.076.jpg",
+            "published": "2026-12-18T05:08:00",
+            "url": "https://www.esakal.com/paschim-maharashtra/kolhapur/alternate-day-water-supply-from-december-18-kalammawadi-dam-water-storage-kolhapur-municipal-corporation-water-supply-schedule-bam92",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-17/cvbxunl8/Kalammawadi-dam-water-storage-latest-news",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "d5626378c1e3",
+            "id": "443388164e1c",
             "feed": "esakal",
-            "title": "Pali Bus Stand Accident : रायगडच्या पाली बस स्थानकातील अपघाताने प्रवाशांच्या सुरक्षेचा प्रश्न ऐरणीवर; चालकाच्या निष्काळजीपणाबाबत नागरिकांकडून संताप व्यक्त",
+            "title": "Leopard Attack Borgaon : बोरगाव-नवेखेड रस्त्यावर मध्यरात्री थरार! गोठ्यात शिरलेला बिबट्या सीसीटीव्हीत कैद; वन विभागाच्या डोळ्यादेखत ठोकली धूम",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-17T22:50:01",
-            "url": "https://www.esakal.com/kokan/pali-bus-stand-st-bus-accident-woman-seriously-injured-raigad-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-17/motlzhl3/yuvraj-2026-12-17T224931.317.jpg",
+            "published": "2026-12-18T04:43:07",
+            "url": "https://www.esakal.com/paschim-maharashtra/borgaon-navkhed-leopard-enters-cattle-shed-patil-mala-goat-calf-injured-forest-department-rescue-escape-news-bam92",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-17/cxj3ceal/Leopard-entered-cattle-shed-in-Borgaon",
+            "isBreaking": false,
+            "category_reason": "keyword"
+        },
+        {
+            "id": "3543e4c848ce",
+            "feed": "esakal",
+            "title": "₹358.75 Crore Sugarcane Payment Dues : सोलापूरच्या ऊस उत्पादकांची मोठी कोंडी! 24 साखर कारखान्यांनी थकवले 358.75 कोटी; पालकमंत्री गोरेंचा प्रस्तावही फेटाळला",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-18T04:02:29",
+            "url": "https://www.esakal.com/paschim-maharashtra/solapur/solapur-sugar-factories-sugarcane-farmers-payment-dues-358-crore-pending-24-sugar-mills-crushing-season-2026-bam92",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-17/yny5jog2/Solapur-sugarcane-farmers-payment-delay-news",
             "isBreaking": false,
             "category_reason": "url"
         },
         {
-            "id": "08a197215b90",
-            "feed": "lokmat",
-            "title": "मुंबईतील सफाई कामगारांना कायमस्वरूपी घरे देणार, १२ हजार घरे उपलब्ध होणार; राज्य सरकारची विधानसभेत माहिती",
+            "id": "0822d7116ae3",
+            "feed": "esakal",
+            "title": "₹543 Crore Electricity Bill Waiver for Farmers : शेतकऱ्यांना मोठा दिलासा! एक लाख 38 हजार कृषी पंपधारकांचे 543 कोटींचे वीजबिल होणार माफ; पाहा कोणाला मिळणार लाभ?",
             "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-17T22:44:00",
-            "url": "https://www.lokmat.com/mumbai/permanent-houses-will-be-provided-to-sanitation-workers-in-mumbai-state-government-informs-the-assembly-a571/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/mumbai-safai-karmchari-housing-scheme_2026121841827.jpg",
+            "published": "2026-12-18T03:46:13",
+            "url": "https://www.esakal.com/paschim-maharashtra/kolhapur/kolhapur-farmers-agricultural-electricity-bill-waiver-543-crore-138120-farmers-maharashtra-government-devendra-fadnavis-jaysingpur-division-power-arrears-news-bam92",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-17/lo557llf/ELTA.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "f48572a4f4c4",
+            "feed": "esakal",
+            "title": "NH 166 Land Acquisition : कोल्हापूरकरांसाठी महत्त्वाची बातमी! NH-166 साठी गगनबावड्यातील 'या' 9 गावांमध्ये होणार आणखी भूसंपादन; कुठे आणि कधी नोंदवायचे आक्षेप?",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-18T03:30:00",
+            "url": "https://www.esakal.com/paschim-maharashtra/kolhapur/kolhapur-nh-166-national-highway-additional-land-acquisition-gaganbawada-nine-villages-15-days-objection-notice-bam92",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-17/m9qkh4vw/NH-166-additional-land-acquisition-in-Kolhapur",
             "isBreaking": false,
             "category_reason": "feed"
         }
     ],
     "india": [
+        {
+            "id": "dc6058a0801e",
+            "feed": "esakal",
+            "title": "CM Vijay Gifts Scorpio Cars to MLAs : मुख्यमंत्र्यांची मोठी भेट! थलपती विजय यांनी 123 आमदारांना दिल्या नव्याकोऱ्या 'महिंद्रा स्कॉर्पिओ'; पण 'द्रमुक'ने का दिला नकार?",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-18T04:27:28",
+            "url": "https://www.esakal.com/desh/tamil-nadu-cm-vijay-gifts-123-mahindra-scorpio-suv-cars-to-mlas-dmk-refuses-15-86-crore-vehicle-purchase-supreme-court-notice-assembly-speaker-bam92",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-17/ima1hal8/Tamil-Nadu-government-spends-Rs-15.86-crore-on-SUVs",
+            "isBreaking": false,
+            "category_reason": "url"
+        },
+        {
+            "id": "a9733a134c13",
+            "feed": "maharashtratimes",
+            "title": "अंकभविष्य 18 December 2026: मूलांक 3 ऑफिसमध्ये कौतुक! मूलांक 8 आर्थिक लाभाची संधी! जाणून घ्या,अंकशास्त्रानुसार तुमचे राशिभविष्य",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": null
+            },
+            "published": "2026-12-18T04:00:00",
+            "url": "https://maharashtratimes.com/astro/numerology/numerology-horoscope-18-december-malavya-rajyog-today-daily-astrology-ank-bhavishya/articleshow/136831473.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "default"
+        },
         {
             "id": "03938e5fccc7",
             "feed": "esakal",
@@ -130,38 +162,6 @@
             "image": "https://cf-images.assettype.com/esakal/2026-12-17/gt0c6vok/Latest-Marathi-Breaking-News-2026-12-17T222024.929.jpg",
             "isBreaking": false,
             "category_reason": "url"
-        },
-        {
-            "id": "e827556cc20d",
-            "feed": "maharashtratimes",
-            "title": "आजचे राशिभविष्य 18 डिसेंबर 2026 : मालव्य राजयोगाचा या राशींना फायदा,शुक्र देणार संपत्ती,लक्झरी लाईफ ! पहा तुमचे आजचे राशिभविष्य !",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": null
-            },
-            "published": "2026-12-17T22:24:47",
-            "url": "https://maharashtratimes.com/astro/daily-rashi-bhavishya/todays-horoscope-18-december-2026-aajache-dainik-rashi-bhavishya-daily-prediction/articleshow/136828596.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "default"
-        },
-        {
-            "id": "0194f54f1266",
-            "feed": "maharashtratimes",
-            "title": "पंचांग 18 December 2026: मालव्य राजयोग, सर्वार्थसिद्धि योग! तिथीसह पाहा शुभ मुहूर्त, योग आणि राहुकाळ",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": null
-            },
-            "published": "2026-12-17T22:21:00",
-            "url": "https://maharashtratimes.com/astro/daily-marathi-panchang/panchang-18-december-in-marathi-malavya-rajyog-sarvartha-siddhi-yog-and-shubha-muhurta/articleshow/136826369.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "default"
         }
     ],
     "world": [
