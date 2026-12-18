@@ -1,331 +1,347 @@
 {
-    "lastUpdated": "18-12-2026 | 06:59 PM IST",
+    "lastUpdated": "19-12-2026 | 12:00 AM IST",
     "maharashtra": [
         {
-            "id": "f1bf949c630e",
-            "feed": "maharashtratimes",
-            "title": "Amit Shah : महाराष्ट्र आणि देशाच्या राजकारणातील महत्त्वाची घडामोड, अमित शाह यांनी घेतली शरद पवारांची भेट, 20 मिनिटे चर्चा, नेमके संकेत काय?",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-18T18:52:35",
-            "url": "https://maharashtratimes.com/maharashtra/mumbai-news/amit-shah-meets-sharad-pawar-at-silver-oak-20-minute-discussion/articleshow/136853386.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "668afcc20317",
+            "id": "7e7b2c735d82",
             "feed": "lokmat",
-            "title": "Rohit Pawar: \"काही आमदार माझ्या अंगावर आले; मला...\"; रोहित पवार विधानसभेतून बाहेर येऊन काय बोलले?",
+            "title": "Latest Marathi News LIVE: रोहित पवारांची प्रकृती बिघडली, उपचारासाठी नागपूरवरून पुण्याला शिफ्ट करणार",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-18T18:44:00",
-            "url": "https://www.lokmat.com/nagpur/rohit-pawar-some-mlas-attacked-me-i-was-not-allowed-to-speak-what-did-rohit-pawar-say-after-coming-out-of-the-assembly-a571/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/rohit-pawar-gets-angry-on-devendra-fadnavis_2026121842514.jpg",
+            "published": "2026-12-18T23:04:56",
+            "url": "https://www.lokmat.com/maharashtra/maharashtra-marathi-news-live-updates-18-december-2026-maharashtra-assembly-winter-session-vidhan-sabha-adhiveshan-2026-cm-devendra-fadnavis-drought-congress-vs-ncp-sharad-pawar-pm-narendra-modi-rahul-gandhi-ipl-2027-mumbai-firing-rohit-pawar-a573/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/live-blog-marathi-news-_2026021636877.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "a7c612bf5d50",
+            "id": "476176e5c886",
             "feed": "esakal",
-            "title": "आंतरराष्ट्रीय अल्पसंख्याक दिनानिमित्त बेंडाळे महिला महाविद्यालयात व्याख्यान संपन्न",
+            "title": "Umarkhed Crime : वडिलांना मारण्याची धमकी देत मुलीवर अत्याचार, आरोपीस अटक",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-18T22:46:19",
+            "url": "https://www.esakal.com/vidarbha/man-assaults-girl-by-threatening-to-kill-her-father-accused-arrested-crime-pjp78",
+            "image": "https://cf-images.assettype.com/esakal/2026-01-30/ta20gkq3/crime",
+            "isBreaking": false,
+            "category_reason": "url"
+        },
+        {
+            "id": "65333f0104cc",
+            "feed": "esakal",
+            "title": "Pune Bribe Case : लाच प्रकरणी नगररचना विभागातील तिघेजण ताब्यात; सहाय्यक संचालकासह सहाय्यक नगररचनाकार व ऑपरेटरचा समावेश",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-18T18:39:23",
-            "url": "https://www.esakal.com/uttar-maharashtra/nashik/minority-womens-rights-lecture",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-18/iox4iv9e/Sakal20Wesite20Banner20_20Nashik.jpg",
+            "published": "2026-12-18T22:31:19",
+            "url": "https://www.esakal.com/pune/three-from-town-planning-department-detained-in-bribery-case-assistant-director-assistant-town-planner-and-operator-among-those-held-crime-pjp78",
+            "image": "https://cf-images.assettype.com/esakal/2026-09-02/npizfro4/Bribe-Case",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "4e448cca195f",
+            "id": "8fbcee26c0f8",
             "feed": "esakal",
-            "title": "पाटण शुगरकेन चा 3700 रुपये दर जाहीर बातमी.",
+            "title": "सभापतीपदावरील अविश्‍वास ठराव बेकायदेशीर",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-18T18:39:02",
-            "url": "https://www.esakal.com/pune/patan-sugarcane-industry-deposit-3700",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-18/m4eg82yp/Banner1.png",
+            "published": "2026-12-18T22:29:03",
+            "url": "https://www.esakal.com/uttar-maharashtra/nashik/nashik-market-no-confidence-motion",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-18/u5uu12rp/Sakal20Wesite20Banner20_20Nashik.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "429316c14262",
-            "feed": "lokmat",
-            "title": "Maharashtra Winter Session 2026 : भूमी अभिलेख विभागाची ४९ नवी कार्यालये लवकरच पूर्ण क्षमतेने सुरू होणार; महसूलमंत्री चंद्रशेखर बावनकुळे ...",
+            "id": "c30cc4023657",
+            "feed": "esakal",
+            "title": "लुटमारीतील टोळीचा पर्दाफाश",
             "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-18T18:38:27",
-            "url": "https://www.lokmat.com/nagpur/maharashtra-assembly-winter-session-2026-in-nagpur-maharashtra-winter-session-2026-49-new-offices-of-land-records-department-will-soon-be-opened-with-full-capacity-revenue-minister-chandrashekhar-bawankule-a876-c1020/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/land-records-department_2026121842502.png",
+            "published": "2026-12-18T22:28:50",
+            "url": "https://www.esakal.com/uttar-maharashtra/nashik/dhule-police-fake-currency-scam",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-18/iyru9s1o/Sakal20Wesite20Banner20_20Nashik.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         }
     ],
     "india": [
         {
-            "id": "1c29f010aa9d",
+            "id": "51b23884efde",
+            "feed": "maharashtratimes",
+            "title": "चपातीच्या पिठात फक्त मिसळून खा 'हा' एक पदार्थ, फक्त 1 चपाती खाल्ली तरी मिळेल चिकन मटणसारखं भरपूर प्रोटीन",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": null
+            },
+            "published": "2026-12-18T22:40:05",
+            "url": "https://maharashtratimes.com/lifestyle-news/health-news/high-protein-roti-chapati-recipe-soybean-flour-flaxseeds-chia-seeds-moong-dal/articleshow/136859238.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "default"
+        },
+        {
+            "id": "5a27c3e132c5",
+            "feed": "maharashtratimes",
+            "title": "आजचे राशिभविष्य 19 डिसेंबर 2026 : ग्रहांची चाल बदलणार या राशींचे नशीब,कामे लागणार मार्गी ! पहा तुमचे आजचे राशिभविष्य !",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": null
+            },
+            "published": "2026-12-18T22:36:00",
+            "url": "https://maharashtratimes.com/astro/daily-rashi-bhavishya/todays-horoscope-19-december-2026-aajache-dainik-rashi-bhavishya-daily-prediction/articleshow/136853087.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "default"
+        },
+        {
+            "id": "748c1de2b00d",
             "feed": "esakal",
-            "title": "BJP National Executive: भाजपच्या राष्ट्रीय कार्यकारिणीत दोन नव्या नियुक्त्या! अध्यक्ष नितीन नवीन यांनी 'या' दोघांवर दिली मोठी जबाबदारी",
+            "title": "जमिनीखाली खोदत गेलं तर पृथ्वी संपू शकते का?",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-18T18:54:37",
-            "url": "https://www.esakal.com/desh/bjp-national-executive-expansion-president-nitin-nabin-appoints-ravi-shankar-prasad-and-tejasvi-surya-snk89",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-18/oat7u31n/Latest-Marathi-Breaking-News-2026-12-18T184906.640.jpg",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "8a214f2553d5",
-            "feed": "lokmat",
-            "title": "कांदा कापताच जळजळ, डोळ्यांतून पाणी येतंय? 'या' सोप्या उपायांनी कमी करा त्रास",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-18T18:53:30",
-            "url": "https://www.lokmat.com/sakhi/food/tips-and-tricks-do-your-eyes-water-as-soon-as-you-start-cutting-onions-learn-8-easy-ways-to-avoid-tears-a597/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/onion-cutting_2026121842532.jpeg",
+            "published": "2026-12-18T22:28:46",
+            "url": "https://www.esakal.com/ampstories/web-story/what-happens-if-we-keep-digging-deep-underground-earth-interior-layers-core-snk89",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-18/rezuajus/1.jpg",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "c258261ec7f0",
+            "id": "b6d97a4db397",
             "feed": "maharashtratimes",
-            "title": "शिक्षिका आईसमोर बसलेल्या मुलानं मान टाकली; 11 वर्षीय विद्यार्थ्यानं वर्गातच जीव सोडला",
+            "title": "पंचांग 19 December 2026: नवम-पंचम योग, रवि योग! तिथीसह पाहा शुभ मुहूर्त, योग आणि राहुकाळ",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-18T18:51:19",
-            "url": "https://maharashtratimes.com/india-news/gujrat-11-year-old-student-dies-after-collapsing-school-cctv-footage/articleshow/136852944.cms",
+            "published": "2026-12-18T22:12:41",
+            "url": "https://maharashtratimes.com/astro/daily-marathi-panchang/panchang-19-december-in-marathi-navam-pancham-yog-and-shubha-muhurta/articleshow/136856538.cms",
             "image": "",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "efef28b54426",
-            "feed": "lokmat",
-            "title": "नववीत शिकणाऱ्या मुलाने लिहिलं होतं कतरिना कैफच्या करिअरमधील 'हे' आयकॉनिक गाणं; आजही प्रत्येक पार्टीची शान!",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-18T18:43:37",
-            "url": "https://www.lokmat.com/filmy/bollywood/katrina-kaif-kala-chashma-song-interesting-story-a-ninth-grade-student-wrote-this-iconic-song-a988/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/new-project-3_2026121842513.jpg",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "f5ac3e113751",
+            "id": "e74221da993b",
             "feed": "maharashtratimes",
-            "title": "लेकीची बर्थडेटच पासवर्ड! बायकोला मेसेज; 40 पानी पत्र मागे सोडून बीटेक पास शिवमचा शेवट",
+            "title": "दोन चिमण्या, एकच घरटं, दोन्ही दिसताहेत हुबेहुब सारखेच, शांतपणे चित्र पाहा आणि फरक शोधून दाखवा",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-18T18:39:15",
-            "url": "https://maharashtratimes.com/india-news/up-agra-btech-graduate-dies-left-40-page-note-with-mobile-password/articleshow/136853092.cms",
+            "published": "2026-12-18T21:53:08",
+            "url": "https://maharashtratimes.com/viral/viral-news/only-sharp-eyes-can-spot-all-3-differences-in-this-bird-puzzle-can-you-do-it/articleshow/136858219.cms",
             "image": "",
             "isBreaking": false,
-            "category_reason": "url"
+            "category_reason": "default"
         }
     ],
     "world": [
         {
-            "id": "41f062b4a911",
-            "feed": "maharashtratimes",
-            "title": "Asansol Coal Mine Blast: Chinakuri बोगद्यातील मदतीसाठी आलेले Australian Arnold Dix कोण आहेत?",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": null
-            },
-            "published": "2026-12-18T17:52:02",
-            "url": "https://maharashtratimes.com/video/mt-originals/arnold-dix-silkyara-tunnel-rescue-nepal-asansol-mine-disaster/videoshow/136852022.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "keyword"
-        },
-        {
-            "id": "d0ee2fb3ff09",
+            "id": "90a0a8ae6f54",
             "feed": "lokmat",
-            "title": "कोरोनाकाळात जिच्या 'किस'मुळे गेलेली खुर्ची; ब्रिटिश माजी मंत्र्याचे 'त्या' मैत्रिणीसोबतचे नातेही तुटले!",
+            "title": "मोठी कारवाई! भारतीय नौदलाच्या मदतीने मॉरिशसने पकडले ५४० कोटींचे ड्रग्ज साठा असलेले जहाज; जहाजात ४ पाकिस्तानी नागरिक",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": "world"
             },
-            "published": "2026-12-18T17:22:53",
-            "url": "https://www.lokmat.com/international/the-chair-that-was-lost-due-to-a-kiss-during-the-corona-period-the-relationship-of-the-former-british-minister-with-that-friend-also-broke-down-a1013/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/matt-hancock-gina-coladangelo_2026121842389.jpg",
+            "published": "2026-12-18T23:39:44",
+            "url": "https://www.lokmat.com/international/biggest-operation-mauritius-seizes-ship-with-drugs-worth-rs-540-crore-with-help-of-indian-navy-4-pakistani-nationals-on-board-a571/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/rs-540-crore-drug-vessel-seize_2026121842650.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "e0b815fa405b",
-            "feed": "lokmat",
-            "title": "Dawood Ibrahim News: पाकिस्तानात दाऊद इब्राहिमला कार बॉम्बची भीती; कराचीतील घराबाहेर खास बॅरिकेड्स, सुरक्षा वाढवल्याचे फोटो समोर",
+            "id": "f1c1ed46f360",
+            "feed": "esakal",
+            "title": "अमेरिकेत Middle Class घरं कशी असतात?",
             "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "world"
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
             },
-            "published": "2026-12-18T16:43:39",
-            "url": "https://www.lokmat.com/international/dawood-ibrahim-news-dawood-ibrahim-fears-car-bomb-in-pakistan-special-barricades-outside-his-house-in-karachi-photos-of-increased-security-revealed-a941/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/sawood-ibrahim_2026121842339.jpg",
+            "published": "2026-12-18T21:30:00",
+            "url": "https://www.esakal.com/ampstories/web-story/what-are-middle-class-homes-like-in-us-america-mvk02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-18/q7j7ngia/US-Middle-Class-House.jpg",
             "isBreaking": false,
-            "category_reason": "feed"
+            "category_reason": "keyword"
         },
         {
-            "id": "e4d9a243f0e2",
+            "id": "8cd7dfc0597c",
             "feed": "maharashtratimes",
-            "title": "Book Lovers by Birth Month: पुस्तकांच्या दुनियेत रमणारे असतात या महिन्यांत जन्मलेले लोक! वाचनाची प्रचंड आवड!",
+            "title": "बालेन शाह यांच्यानंतर आणखी एक रॅपर राजकारणात, जेम्सीची महापौरपदासाठी उमेदवारी जाहीर",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
-                "category": null
+                "category": "world"
             },
-            "published": "2026-12-18T13:21:00",
-            "url": "https://maharashtratimes.com/astro/religion-festival-news/rashi-signs-who-love-reading-birth-months-book-lovers-astrology/articleshow/136841708.cms",
+            "published": "2026-12-18T20:00:46",
+            "url": "https://maharashtratimes.com/international/international-news/nepal-rapper-jamesy-announces-pokhra-mayor-candidacy/articleshow/136855326.cms",
             "image": "",
             "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "c32426db6b0d",
+            "feed": "esakal",
+            "title": "Premium|Study Room : हसीना पर्वाचा अंत ते चीन-पाकिस्तान सोबतची जवळीक! भारतासाठी बांगलादेश का महत्त्वाचा?",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-18T19:50:01",
+            "url": "https://www.esakal.com/study-room/bangladesh-india-relations-sheikh-hasina-extradition-political-transition-china-pakistan-border-security-minority-rights-northeast-india-diplomatic-tensions-amp17",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-18/x89ypqeg/Abhi-2026-12-18T194931.514.jpg",
+            "isBreaking": false,
             "category_reason": "keyword"
+        },
+        {
+            "id": "3f0dac11f4ba",
+            "feed": "maharashtratimes",
+            "title": "प्रवाशांची बोट बेटाच्या खडकांवर आदळली; 6 मुलांसह 14 जणांचा करुण अंत; आक्रोशानं किनारा सुन्न",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": "world"
+            },
+            "published": "2026-12-18T19:38:12",
+            "url": "https://maharashtratimes.com/international/international-news/14-dies-after-boat-overturns-near-italys-lampedusa-island-search-operation-underway/articleshow/136854620.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "feed"
         }
     ],
     "sports": [
         {
-            "id": "ec09a06dcfbc",
+            "id": "a7b60e5f9092",
+            "feed": "maharashtratimes",
+            "title": "IND vs SL : टीम इंडिया फायनलसाठी तयार, रोहित सलग तिसऱ्या शतकासाठी सज्ज, हिटमॅनची अहमदाबादमधील कामगिरी कशी?",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": "sports"
+            },
+            "published": "2026-12-18T22:28:00",
+            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/ind-vs-sl-india-against-sri-lanka-3rd-and-odi-series-decider-match-see-rohit-sharma-stats-at-ahmedabad/articleshow/136858780.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "a2763e8f9153",
             "feed": "lokmat",
-            "title": "भारताविरुद्धच्या पराभवानंतर दक्षिण आफ्रिकेला ICC चा दणका; लॉराच्या संघावर नेमकी काय कारवाई झाली?",
+            "title": "ODI World Cup 2027: सिराजबद्दल मोठी घोषणा! बुमराहच्या साथीने वर्ल्डकप मध्ये गाजवणार वर्चस्व",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": "sports"
             },
-            "published": "2026-12-18T18:29:56",
-            "url": "https://www.lokmat.com/cricket/news/icc-slams-south-africa-after-defeat-against-india-why-and-what-action-was-taken-against-lauras-team-a1004/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/icc-fines-south-africa-women-for-slow-over-rate-after-india-m_2026121842499.jpg",
+            "published": "2026-12-18T21:04:53",
+            "url": "https://www.lokmat.com/cricket/photos/mohammed-siraj-odi-world-cup-2027-plans-jasprit-bumrah-bowling-combination-india-sairaj-bahutule-a747/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/siraj-wc-1812_2026121842642.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "e714a4b2e214",
-            "feed": "esakal",
-            "title": "एकाने मोडला स्पर्धेचा विक्रम, दुसऱ्याने वेगाच्या जोरावर पटकावले सुवर्ण! वीरेंद्र रणवीरच्या धमाक्याने खेलो इंडियात महाराष्ट्राचा डंका",
+            "id": "f00bb9d1e61f",
+            "feed": "maharashtratimes",
+            "title": "W IND vs W ENG : शनिवारपासून वानखेडेत एकमेव कसोटी, भारत-इंग्लंड भिडणार, पाहुणे दौऱ्याचा शेवट विजयाने करणार?",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-18T18:02:34",
-            "url": "https://www.esakal.com/krida/khelo-india-youth-games-2026-maharashtra-virendra-ranaware-high-jump-record-ranveer-farkate-gold-medal-judo-himanshu-pagare-vrunda-shelar-vsb99",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-18/8pjkqxf5/sport-8.jpg",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "a9c1ed32d84d",
-            "feed": "esakal",
-            "title": "Gautam Gambhir Trolling: गौतम गंभीरच्या 'लाडक्यां' ना नेटकऱ्यांकडून जोरदार उत्तर; महात्मा गांधींपासून ते सलमान खानच्या नावाने धडाधड पोस्ट...",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
                 "category": "sports"
             },
-            "published": "2026-12-18T17:50:44",
-            "url": "https://www.esakal.com/krida/cricket/gautam-gambhir-trolling-viral-memes-salman-khan-mahatma-gandhi-harshit-rana-prasidh-krishna-team-india-coach-vsb99",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-18/8djrq9rb/gautham-gambhir.jpg",
+            "published": "2026-12-18T20:48:11",
+            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/w-ind-vs-w-eng-india-against-englnad-women-only-test-kick-off-on-19-december-at-wankhede-stadium-mumbai/articleshow/136856637.cms",
+            "image": "",
             "isBreaking": false,
             "category_reason": "feed"
         }
     ],
     "business": [
         {
-            "id": "b0da00e19651",
+            "id": "6859e85b4250",
             "feed": "lokmat",
-            "title": "हिवाळ्यात रूम हीटर वापरताय? 'या' ६ चुका ठरू शकतात जीवघेण्या; सुरक्षिततेचे नियम नक्की वाचा",
+            "title": "थंडीच्या दिवसांत गोठ्यात बल्ब का लावतात, किती वॅटचा बल्ब लावावा, त्याचा काय फायदा होतो?",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-18T18:44:19",
-            "url": "https://www.lokmat.com/photos/tech/using-a-room-heater-in-winter-these-6-mistakes-can-be-fatal-be-sure-to-read-the-safety-rules-a1013/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/room-heater8_2026121842516.jpg",
+            "published": "2026-12-18T20:35:01",
+            "url": "https://www.lokmat.com/agriculture/agri-business/dairy/maintain-warmth-inside-cattle-shed-install-500-to-1000-watt-bulbs-at-lower-height-a993/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/gotha-s_2026121842593.jpeg",
             "isBreaking": false,
             "category_reason": "url"
         },
         {
-            "id": "e68d9cdfecc2",
+            "id": "2d32932926ad",
             "feed": "lokmat",
-            "title": "WhatsApp New Feature : व्हॉट्सॲप वापरकर्त्यांसाठी मोठी बातमी! १ जानेवारीपासून बदलणार नियम; नवीन 'सिम बाइंडिंग' फीचरमुळे तुम्हालाही येणार अलर्ट",
+            "title": "Jamin Mojani : आता जमीन मोजणी फक्त 15 दिवसांत होणार, महसूल विभागाने केले मोठे बदल, वाचा सविस्तर",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-18T18:09:56",
-            "url": "https://www.lokmat.com/photos/tech/whatsapp-sim-permission-feature-sim-binding-rule-from-january-1-2027-in-india-dot-guidelines-a941/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/whatsapp-sim-permission_2026121842482.jpg",
+            "published": "2026-12-18T19:35:02",
+            "url": "https://www.lokmat.com/agriculture/farming-ideas/now-land-census-will-be-done-in-just-15-days-revenue-department-has-made-major-changes-read-in-detail-a993/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/mojani-2.0_2026121842563.jpeg",
             "isBreaking": false,
             "category_reason": "url"
         },
         {
-            "id": "be3bf21dc67c",
+            "id": "0860d81f5f3d",
             "feed": "lokmat",
-            "title": "Soybean Market : सोयाबीनला ७,६५० रुपयांचा भाव; वाशीममध्ये सर्वाधिक आवक, लातूरमध्ये मोठी घट",
+            "title": "चार दशकांत 1 लाखाहून अधिक लघुसिंचन प्रकल्प पूर्ण झाले, राज्यात आजही पाण्यासाठी वणवण",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-18T18:09:05",
-            "url": "https://www.lokmat.com/agriculture/market-yard/latest-news-soybean-market-soybean-price-at-rs-7650-highest-arrival-in-washim-big-decline-in-latur-a1003/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/soybean-market18.12.26-1_2026121842486.jpg",
+            "published": "2026-12-18T18:55:01",
+            "url": "https://www.lokmat.com/agriculture/farming-ideas/1-lakh-minor-irrigation-projects-completed-in-four-decades-still-water-scarcity-in-maharashtra-a993/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/sinchan_2026121842523.jpeg",
             "isBreaking": false,
             "category_reason": "url"
         }
