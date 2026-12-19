@@ -1,6 +1,70 @@
 {
-    "lastUpdated": "19-12-2026 | 11:28 PM IST",
+    "lastUpdated": "20-12-2026 | 02:23 AM IST",
     "maharashtra": [
+        {
+            "id": "10964d8dedac",
+            "feed": "loksatta",
+            "title": "मुख्यमंत्री ग्रामसडक योजना, ‘बीसीसीआय’च्या बँक खात्यांवर डल्ला; बँक ऑफ महाराष्ट्रावर सायबर हल्ला; ९२ कोटींची फसवणूक",
+            "source": {
+                "id": "loksatta",
+                "name": "Loksatta",
+                "website": "https://www.loksatta.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-20T00:32:45",
+            "url": "https://www.loksatta.com/pune/bank-of-maharashtra-cyber-attack-92-crore-fraud-pune-print-news-rub-99-6333302/",
+            "image": "https://images.loksattaimg.com/2026/12/bank-of-maharashtra-cyber-attack.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "349bac58ff71",
+            "feed": "lokmat",
+            "title": "Cyber Attack: 'बँक ऑफ महाराष्ट्र'वर सायबर हल्ला, अनेक खात्यांमधून तब्बल ९२.५४ कोटी रुपये काढण्यात आले; कोणत्या खात्यांचा समावेश?",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-20T00:05:38",
+            "url": "https://www.lokmat.com/pune/cyber-attack-cyber-attack-on-bank-of-maharashtra-rs-9254-crore-was-withdrawn-from-several-accounts-which-accounts-were-included-a571/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/bank-of-maharashtra-cyber-attack-marathi_2026121843144.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "ba0fae896f61",
+            "feed": "esakal",
+            "title": "Bank of Maharashtra cyber incident : महाराष्ट्र बँकेवर सायबर हल्ला; दैनंदिन कामकाज अबाधित राहिल्याचा दावा",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-19T23:46:09",
+            "url": "https://www.esakal.com/pune/bank-of-maharashtra-cyber-incident-operations-normal-sebi-filing-bank-of-india-kenya-app-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-19/7d11yyff/yuvraj-2026-12-19T234301.783.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "9d9337f499d7",
+            "feed": "esakal",
+            "title": "e-registration : दस्तनोंदणी होणार सोपी अन् जलद; नवीन प्रणाली विकसनासाठी २५ डिसेंबरपर्यंत मागविल्या सूचना",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-19T23:36:10",
+            "url": "https://www.esakal.com/pune/maharashtra-registration-stamps-department-new-property-document-system-citizen-suggestions-december-25-pune-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-19/j7807x77/yuvraj-2026-12-19T233325.297.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
         {
             "id": "d9f8fb712b87",
             "feed": "esakal",
@@ -16,155 +80,123 @@
             "image": "https://cf-images.assettype.com/esakal/2026-12-19/0x644olz/yuvraj-2026-12-19T232325.005.jpg",
             "isBreaking": false,
             "category_reason": "feed"
-        },
-        {
-            "id": "1adbe0063cb0",
-            "feed": "esakal",
-            "title": "contractors blacklisted Pune : निकृष्ट कामांचा ठपका ठेकेदारांवर, पण बिले मंजूर करणाऱ्या १७ अभियंत्यांची फाइल धूळ खात; पिंपरी-चिंचवड महापालिकेत कारवाई का रखडली?",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-19T23:11:44",
-            "url": "https://www.esakal.com/pimpri-chinchwad/pcmc-substandard-works-11-contractors-blacklisted-17-engineers-action-pending-pimpri-chinchwad-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-19/oeppipnn/yuvraj-2026-12-19T231050.105.jpg",
-            "isBreaking": false,
-            "category_reason": "keyword"
-        },
-        {
-            "id": "a0710b16067b",
-            "feed": "esakal",
-            "title": "Success Story : साईराजची आयर्लंडमध्ये शैक्षणिक भरारी; प्रतिकूल परिस्थितीवर मात करीत पदव्युत्तर फार्मसीत प्रथम श्रेणी",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-19T23:02:14",
-            "url": "https://www.esakal.com/satara/sairaj-joshi-soars-academically-in-ireland-overcomes-adversity-to-achieve-first-class-in-postgraduate-pharmacy-education-success-motivation-pjp78",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-19/zvtmelk4/Sairaj-Joshi",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "ac3733d5f400",
-            "feed": "lokmat",
-            "title": "Akola Crime: घरात मिळाले आईसह तीन लेकरांचे मृतदेह, मृतांमध्ये एक २ महिन्याचा चिमुकलाही; धक्कादायक घटना",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-19T22:57:25",
-            "url": "https://www.lokmat.com/akola/akola-crime-bodies-of-three-children-including-mother-found-in-house-a-2-month-old-baby-among-the-dead-shocking-incident-a571/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/akola-crime-news-latest_2026121843140.jpg",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "f31e374b8a5b",
-            "feed": "esakal",
-            "title": "gas tanker collision Pune : बारामती-फलटण रस्त्यावर गॅस टँकरची लुनाला जोरदार धडक; शिरवलीतील नागरिकाचा मृत्यू, चालकावर मद्यप्राशनाचा आरोप",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-19T22:55:15",
-            "url": "https://www.esakal.com/pune/baramati-gas-tanker-collision-death-luna-rider-bhausa-gunaware-malegaon-police-case-pune-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-19/jqukdsdx/yuvraj-2026-12-19T225408.367.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
         }
     ],
     "india": [
         {
-            "id": "1f0fa2924cbd",
-            "feed": "maharashtratimes",
-            "title": "आजचे राशिभविष्य 20 डिसेंबर 2026 : या राशींना मिळणार कार्यक्षेत्रात नवीन उंची,आर्थिक स्थैर्य लाभणार ! पहा तुमचे आजचे राशिभविष्य !",
+            "id": "3b3bebca5342",
+            "feed": "loksatta",
+            "title": "भगवद्गीता आणि ‘हिंदुत्व’-राष्ट्र!",
             "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
+                "id": "loksatta",
+                "name": "Loksatta",
+                "website": "https://www.loksatta.com",
                 "category": null
             },
-            "published": "2026-12-19T22:58:00",
-            "url": "https://maharashtratimes.com/astro/daily-rashi-bhavishya/todays-horoscope-20-december-2026-aajache-dainik-rashi-bhavishya-daily-prediction/articleshow/136876695.cms",
-            "image": "",
+            "published": "2026-12-20T02:13:35",
+            "url": "https://www.loksatta.com/sampadkiya/features/bhagavad-gita-hindutva-rashtra-unity-analysis-rub-99-6333322/",
+            "image": "https://images.loksattaimg.com/2026/12/bhagavad-gita-jayanti-philosophical-editorial-marathi-1.jpg",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "b24788672d21",
-            "feed": "esakal",
-            "title": "पृथ्वीच्या पोटात जमिनीखाली दुसरा समुद्र आहे का?",
+            "id": "72a357857645",
+            "feed": "loksatta",
+            "title": "गणिताचं करायचं काय? विषय अवघड का?",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
+                "id": "loksatta",
+                "name": "Loksatta",
+                "website": "https://www.loksatta.com",
                 "category": null
             },
-            "published": "2026-12-19T22:45:00",
-            "url": "https://www.esakal.com/ampstories/web-story/earth-interior-hidden-water-reservoir-underground-ocean-ringwoodite-mantle-transition-zone-snk89",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-19/o525lzvv/9.jpg",
+            "published": "2026-12-20T01:30:00",
+            "url": "https://www.loksatta.com/lokrang/national-mathematics-day-fear-of-maths-education-rub-99-6333043/",
+            "image": "https://images.loksattaimg.com/2026/12/national-mathematics-day-india-.jpg",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "f6b2007172d3",
-            "feed": "esakal",
-            "title": "Eetha Movie Real Story : 'ईठा' चित्रपटातील 'मर्चंट' यांचा खरा फोटो पाहिलात का? विठाबाई नारायणगावकर यांच्यासोबतचे छायाचित्र व्हायरल",
+            "id": "f80901a4113c",
+            "feed": "loksatta",
+            "title": "आकडेमोडीपलीकडे…",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
+                "id": "loksatta",
+                "name": "Loksatta",
+                "website": "https://www.loksatta.com",
                 "category": null
             },
-            "published": "2026-12-19T22:14:01",
-            "url": "https://www.esakal.com/premier/eetha-movie-randeep-hooda-character-anna-merchant-real-photo-with-vithabai-narayangaonkar-goes-viral-shraddha-kapoor-box-office-vsw03",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-19/w2im713j/Sakal-4.jpg",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "779f1477e5de",
-            "feed": "esakal",
-            "title": "Blog : लेव्हिसन वुड चे नाईलचे पदभ्रमण – ‘वॉकिंग द नाईल’",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-19T22:13:11",
-            "url": "https://www.esakal.com/blog/levison-wood-walking-the-nile-book-review-africa-river-expedition-white-blue-nile-grove-press-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-19/4vm3e3b1/yuvraj-2026-12-19T221235.087.jpg",
+            "published": "2026-12-20T01:29:00",
+            "url": "https://www.loksatta.com/lokrang/ai-dependence-mental-math-reasoning-lokrang-ssb-93-6331040/",
+            "image": "https://images.loksattaimg.com/2026/12/WhatsApp-Image-2026-12-18-at-9.24.17-PM.jpeg",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "2674318ffb49",
-            "feed": "esakal",
-            "title": "Sikkim Snowfall: सिक्कीममध्ये बर्फवृष्टीचा कहर! ३,५०० पर्यटक अडकले; लष्कराने काय केले बघा",
+            "id": "69830204d38a",
+            "feed": "loksatta",
+            "title": "चित्रकथी सई‘बाईं’ची शाळा",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
+                "id": "loksatta",
+                "name": "Loksatta",
+                "website": "https://www.loksatta.com",
                 "category": null
             },
-            "published": "2026-12-19T22:09:01",
-            "url": "https://www.esakal.com/desh/sikkim-snowfall-army-rescues-3500-tourists-old-silk-route-asj81",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-19/b7imy2ds/news-2026-12-19T220727.627.jpg",
+            "published": "2026-12-20T01:24:00",
+            "url": "https://www.loksatta.com/lokrang/sai-paranjpye-loksatta-abhijat-litfest-chitrakathi-session-ssb-93-6331033/",
+            "image": "https://images.loksattaimg.com/2026/12/WhatsApp-Image-2026-12-18-at-9.22.42-PM.jpeg",
             "isBreaking": false,
-            "category_reason": "url"
+            "category_reason": "default"
+        },
+        {
+            "id": "86acdfa7bc4f",
+            "feed": "loksatta",
+            "title": "पृथ्वीवरील क्षेपणास्त्रांवर अंतराळातून हल्ला! चीनच्या ‘शियान-३३’ प्रयोगाने युद्धाचे गणित बदलणार? भारतासमोर नवे आव्हान",
+            "source": {
+                "id": "loksatta",
+                "name": "Loksatta",
+                "website": "https://www.loksatta.com",
+                "category": null
+            },
+            "published": "2026-12-20T01:13:38",
+            "url": "https://www.loksatta.com/research/china-space-based-missile-interceptor-shiyan-33-india-security-impact-researchdc-vp-70-6333331/",
+            "image": "https://images.loksattaimg.com/2026/12/Orbital-Satellite-and-Rocket-Launch.png",
+            "isBreaking": false,
+            "category_reason": "keyword"
         }
     ],
     "world": [
+        {
+            "id": "bcf9d022f0bd",
+            "feed": "lokmat",
+            "title": "बांगलादेशात पुन्हा हिसेंचा भडका! बंदच्या घोषणेनंतर संघर्ष उफाळला, सहा जणांचा मृत्यू; नेमकं काय घडलं?",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "world"
+            },
+            "published": "2026-12-19T23:47:27",
+            "url": "https://www.lokmat.com/international/violence-erupts-again-in-bangladesh-clashes-break-out-after-the-announcement-of-the-shutdown-six-people-die-what-exactly-happened-a571/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/bangladesh-violence-latest_2026121843142.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "1ddc8e2e9e18",
+            "feed": "loksatta",
+            "title": "२०२७ मध्ये आख्खं जग ७२ तासांसाठी अंधारात बुडेल; ‘लिव्हिंग नॉस्ट्रॅडॅमस’ची येत्या वर्षासाठी धडकी भरवणारी भविष्यवाणी!",
+            "source": {
+                "id": "loksatta",
+                "name": "Loksatta",
+                "website": "https://www.loksatta.com",
+                "category": null
+            },
+            "published": "2026-12-19T22:42:47",
+            "url": "https://www.loksatta.com/trending/living-nostradamus-athos-salome-2027-72-hour-blackout-prediction-cyberattack-gkt-96-6333192/",
+            "image": "https://images.loksattaimg.com/2026/12/Living-Nostradamus-2027-Prediction-1.jpg",
+            "isBreaking": false,
+            "category_reason": "keyword"
+        },
         {
             "id": "5bcb8bc82c2e",
             "feed": "maharashtratimes",
@@ -182,6 +214,22 @@
             "category_reason": "feed"
         },
         {
+            "id": "855b0a495bdc",
+            "feed": "loksatta",
+            "title": "जपानमध्ये भूकंपाआधी आकाशात शेकडो पक्षांची गर्दी; व्हायरल VIDEO चर्चेत",
+            "source": {
+                "id": "loksatta",
+                "name": "Loksatta",
+                "website": "https://www.loksatta.com",
+                "category": null
+            },
+            "published": "2026-12-19T21:09:29",
+            "url": "https://www.loksatta.com/trending/japan-earthquake-watch-hundreds-of-birds-before-earthquake-viral-video-trending-news-rak-94-6333105/",
+            "image": "https://images.loksattaimg.com/2026/12/marathi-news-2026-12-19T210749.986.jpg",
+            "isBreaking": false,
+            "category_reason": "keyword"
+        },
+        {
             "id": "a801eb8e4c72",
             "feed": "esakal",
             "title": "Marriage Astrology: ‘या’ २ राशींच्या महिला असतात आदर्श पत्नी; पतीसोबतच सासरच्यांचाही करतात मनापासून आदर!",
@@ -196,102 +244,54 @@
             "image": "https://cf-images.assettype.com/esakal/2026-12-19/i0g8hwq2/horospoe.jpg",
             "isBreaking": false,
             "category_reason": "keyword"
-        },
-        {
-            "id": "392aa044ffae",
-            "feed": "maharashtratimes",
-            "title": "शेख हसीना यांना फाशीपासून वाचण्याचा मार्ग सापडला? बांग्लादेशच्या कायदामंत्र्यांनीच सांगितला पर्याय",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": "world"
-            },
-            "published": "2026-12-19T17:31:51",
-            "url": "https://maharashtratimes.com/international/international-news/sheikh-hasina-death-sentence-bangladesh-government-law-miniter-suggest-way-to-save-former-pm-life/articleshow/136875453.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "cedd53d65b1f",
-            "feed": "maharashtratimes",
-            "title": "मटण लिव्हर की चिकन लिव्हर? शरीरासाठी काय जास्त पौष्टिक? खाण्याची ‘ही’ पद्धत माहितच हवी नाहीतर होईल नुकसान, तुमच्यासाठी काय योग्य?",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": null
-            },
-            "published": "2026-12-19T16:01:34",
-            "url": "https://maharashtratimes.com/lifestyle-news/health-news/chicken-liver-vs-mutton-liver-nutrition-benefits-side-effects-risks-and-precautions-who-should-avoid/articleshow/136874269.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "keyword"
-        },
-        {
-            "id": "9b878e9bf4c7",
-            "feed": "maharashtratimes",
-            "title": "तुरुंगातून कैद्यांचे फिल्मी स्टाइल पलायन, पोलिसांच्या हातावर तुरी देण्यासाठी भन्नाट शक्कल, बेल्जियममधील थराराची सर्वत्र चर्चा",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": "world"
-            },
-            "published": "2026-12-19T15:47:31",
-            "url": "https://maharashtratimes.com/international/international-news/belgium-two-prisoners-escape-in-filmy-style-by-breaking-jail/articleshow/136873648.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "feed"
         }
     ],
     "sports": [
         {
-            "id": "0abaa00d3dad",
+            "id": "35e5c26305e0",
             "feed": "esakal",
-            "title": "IND vs SL: 'चेस मास्टर' विराटने पुन्हा दाखवली आपली ताकद! ८८ व्या शतकासह सचिन तेंडुलकरची बरोबरी, तर विव रिचर्ड्सचा विक्रम मोडला",
+            "title": "IND vs SL: शुभमन गिलचा विश्वविक्रम! क्रिकेट इतिहासात आजवर कोणालाही जमले नाही ते करून दाखवले; विराटलाही मागे टाकले",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": "sports"
             },
-            "published": "2026-12-19T23:01:01",
-            "url": "https://www.esakal.com/krida/cricket/virat-kohli-records-india-vs-sri-lanka-3rd-odi-17000-list-a-runs-viv-richards-17th-hundred-vs-sri-lanka-psk96",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-19/ufdlrqdk/Virat-Kohli-Century-India-vs-Sri-Lanka-3rd-ODI.jpg",
+            "published": "2026-12-20T01:03:44",
+            "url": "https://www.esakal.com/krida/cricket/shubman-gill-record-most-150-plus-scores-odi-captain-surpassing-virat-kohli-babar-azam-in-2026-psk96",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-19/qcn601ra/Shubman-Gill-India-vs-Sri-Lanka-3rd-ODI.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "c4903c528fa0",
+            "id": "d08162c5eb05",
             "feed": "maharashtratimes",
-            "title": "W U19 Asia Cup 2026 Final : भारत-श्रीलंका अंतिम सामना, दोन्ही संघ अजिंक्य, कोण जिंकणार आशिया कप?",
+            "title": "IND vs SL : रोहितची सलग दोन तर विराट आणि कुसल मेंडिसचेही दोन शतके; 'मॅन ऑफ द सिरीज' कोण ठरला?",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
                 "category": "sports"
             },
-            "published": "2026-12-19T22:53:08",
-            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/w-u19-asia-cup-2026-final-sri-lanka-has-challenge-stop-india-to-won-consecutive-2nd-title-on-20-december-live-streaming/articleshow/136882125.cms",
+            "published": "2026-12-20T00:23:10",
+            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/ind-vs-sl-odi-series-rohit-sharma-man-of-the-series-two-centuries/articleshow/136881934.cms",
             "image": "",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "723da39fcd05",
-            "feed": "maharashtratimes",
-            "title": "Virat Kohli : विराट कोहलीचा ऐतिहासिक शतकासह वर्षाचा गोड शेवट; सचिनचा 100शतकांचा वर्ल्ड रेकॉर्ड मोडण्यापासून किती दूर?",
+            "id": "71b9750225f8",
+            "feed": "esakal",
+            "title": "IND vs SL: चेहऱ्यावर तणाव अन् आक्रमक शेकहँड... विराट - गंभीरमधील तणाव कायम? तिसऱ्या ODI नंतरच्या Viral Video ने चर्चेला उधाण",
             "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
                 "category": "sports"
             },
-            "published": "2026-12-19T22:28:46",
-            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/ind-vs-sl-3rd-odi-virat-kohli-scores-88th-century-close-to-sachin-tendulkar-100-centuries-record/articleshow/136881060.cms",
-            "image": "",
+            "published": "2026-12-20T00:12:05",
+            "url": "https://www.esakal.com/krida/cricket/virat-kohli-gautam-gambhir-aggressive-handshake-after-india-vs-sri-lanka-odi-series-win-goes-viral-psk96",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-19/dpcenn1w/Virat-Kohli-Gautam-Gambhir-India-vs-Sri-Lanka-3rd-ODI.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         }
@@ -330,20 +330,20 @@
             "category_reason": "url"
         },
         {
-            "id": "18c510088650",
-            "feed": "lokmat",
-            "title": "हळद पिकवली, पावडर बनवली अन् थेट विकली, हळद प्रक्रिया, मिनी डाळ मिलमधून डबल उत्पन्न",
+            "id": "133de55de7fe",
+            "feed": "loksatta",
+            "title": "२२ डिसेंबरला बुध बदलणार ‘या’ ४ राशींचे नशीब; कमाईची मोठी संधी, करिअरमध्ये प्रगती आणि व्यवसायात मोठे बदल",
             "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
+                "id": "loksatta",
+                "name": "Loksatta",
+                "website": "https://www.loksatta.com",
                 "category": null
             },
-            "published": "2026-12-19T19:35:01",
-            "url": "https://www.lokmat.com/agriculture/success-story/turmeric-is-grown-powdered-and-sold-directly-turmeric-processing-double-income-from-mini-dal-mill-a993/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/halads_2026121843078.jpeg",
+            "published": "2026-12-19T20:24:53",
+            "url": "https://www.loksatta.com/astrology/budh-gochar-22-december-2026-mercury-transit-sagittarius-zodiac-signs-career-business-benefits-sjr-98-6333021/",
+            "image": "https://images.loksattaimg.com/2026/12/Budh-Gochar-2026-Effect.jpg",
             "isBreaking": false,
-            "category_reason": "url"
+            "category_reason": "keyword"
         }
     ]
 }
