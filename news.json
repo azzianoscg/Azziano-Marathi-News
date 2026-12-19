@@ -1,22 +1,6 @@
 {
-    "lastUpdated": "20-12-2026 | 02:23 AM IST",
+    "lastUpdated": "20-12-2026 | 05:08 AM IST",
     "maharashtra": [
-        {
-            "id": "10964d8dedac",
-            "feed": "loksatta",
-            "title": "मुख्यमंत्री ग्रामसडक योजना, ‘बीसीसीआय’च्या बँक खात्यांवर डल्ला; बँक ऑफ महाराष्ट्रावर सायबर हल्ला; ९२ कोटींची फसवणूक",
-            "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-20T00:32:45",
-            "url": "https://www.loksatta.com/pune/bank-of-maharashtra-cyber-attack-92-crore-fraud-pune-print-news-rub-99-6333302/",
-            "image": "https://images.loksattaimg.com/2026/12/bank-of-maharashtra-cyber-attack.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
         {
             "id": "349bac58ff71",
             "feed": "lokmat",
@@ -80,88 +64,104 @@
             "image": "https://cf-images.assettype.com/esakal/2026-12-19/0x644olz/yuvraj-2026-12-19T232325.005.jpg",
             "isBreaking": false,
             "category_reason": "feed"
+        },
+        {
+            "id": "1adbe0063cb0",
+            "feed": "esakal",
+            "title": "contractors blacklisted Pune : निकृष्ट कामांचा ठपका ठेकेदारांवर, पण बिले मंजूर करणाऱ्या १७ अभियंत्यांची फाइल धूळ खात; पिंपरी-चिंचवड महापालिकेत कारवाई का रखडली?",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-19T23:11:44",
+            "url": "https://www.esakal.com/pimpri-chinchwad/pcmc-substandard-works-11-contractors-blacklisted-17-engineers-action-pending-pimpri-chinchwad-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-19/oeppipnn/yuvraj-2026-12-19T231050.105.jpg",
+            "isBreaking": false,
+            "category_reason": "keyword"
         }
     ],
     "india": [
         {
-            "id": "3b3bebca5342",
-            "feed": "loksatta",
-            "title": "भगवद्गीता आणि ‘हिंदुत्व’-राष्ट्र!",
+            "id": "ab2f71f1bb98",
+            "feed": "maharashtratimes",
+            "title": "अंकभविष्य 20 December 2026: मूलांक 3 बोलण्याचा प्रभाव, कामात यश! मूलांक 6 व्यवहारात सावध राहा! जाणून घ्या,अंकशास्त्रानुसार तुमचे राशिभविष्य",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-20T02:13:35",
-            "url": "https://www.loksatta.com/sampadkiya/features/bhagavad-gita-hindutva-rashtra-unity-analysis-rub-99-6333322/",
-            "image": "https://images.loksattaimg.com/2026/12/bhagavad-gita-jayanti-philosophical-editorial-marathi-1.jpg",
+            "published": "2026-12-20T04:00:00",
+            "url": "https://maharashtratimes.com/astro/numerology/numerology-horoscope-20-december-mokshada-ekadashi-gita-jayanti-today-daily-astrology-ank-bhavishya/articleshow/136884299.cms",
+            "image": "",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "72a357857645",
-            "feed": "loksatta",
-            "title": "गणिताचं करायचं काय? विषय अवघड का?",
+            "id": "5dfbfa2426f1",
+            "feed": "maharashtratimes",
+            "title": "पंचांग 20 December 2026: मोक्षदा एकादशी, गीता जयंती, अनफा योग! तिथीसह पाहा शुभ मुहूर्त, योग आणि राहुकाळ",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-20T01:30:00",
-            "url": "https://www.loksatta.com/lokrang/national-mathematics-day-fear-of-maths-education-rub-99-6333043/",
-            "image": "https://images.loksattaimg.com/2026/12/national-mathematics-day-india-.jpg",
+            "published": "2026-12-19T23:54:08",
+            "url": "https://maharashtratimes.com/astro/daily-marathi-panchang/panchang-20-december-in-marathi-mokshada-ekadashi-gita-jayanti-and-shubha-muhurta/articleshow/136881474.cms",
+            "image": "",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "f80901a4113c",
-            "feed": "loksatta",
-            "title": "आकडेमोडीपलीकडे…",
+            "id": "1f0fa2924cbd",
+            "feed": "maharashtratimes",
+            "title": "आजचे राशिभविष्य 20 डिसेंबर 2026 : या राशींना मिळणार कार्यक्षेत्रात नवीन उंची,आर्थिक स्थैर्य लाभणार ! पहा तुमचे आजचे राशिभविष्य !",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-20T01:29:00",
-            "url": "https://www.loksatta.com/lokrang/ai-dependence-mental-math-reasoning-lokrang-ssb-93-6331040/",
-            "image": "https://images.loksattaimg.com/2026/12/WhatsApp-Image-2026-12-18-at-9.24.17-PM.jpeg",
+            "published": "2026-12-19T22:58:00",
+            "url": "https://maharashtratimes.com/astro/daily-rashi-bhavishya/todays-horoscope-20-december-2026-aajache-dainik-rashi-bhavishya-daily-prediction/articleshow/136876695.cms",
+            "image": "",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "69830204d38a",
-            "feed": "loksatta",
-            "title": "चित्रकथी सई‘बाईं’ची शाळा",
+            "id": "b24788672d21",
+            "feed": "esakal",
+            "title": "पृथ्वीच्या पोटात जमिनीखाली दुसरा समुद्र आहे का?",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-20T01:24:00",
-            "url": "https://www.loksatta.com/lokrang/sai-paranjpye-loksatta-abhijat-litfest-chitrakathi-session-ssb-93-6331033/",
-            "image": "https://images.loksattaimg.com/2026/12/WhatsApp-Image-2026-12-18-at-9.22.42-PM.jpeg",
+            "published": "2026-12-19T22:45:00",
+            "url": "https://www.esakal.com/ampstories/web-story/earth-interior-hidden-water-reservoir-underground-ocean-ringwoodite-mantle-transition-zone-snk89",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-19/o525lzvv/9.jpg",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "86acdfa7bc4f",
-            "feed": "loksatta",
-            "title": "पृथ्वीवरील क्षेपणास्त्रांवर अंतराळातून हल्ला! चीनच्या ‘शियान-३३’ प्रयोगाने युद्धाचे गणित बदलणार? भारतासमोर नवे आव्हान",
+            "id": "f6b2007172d3",
+            "feed": "esakal",
+            "title": "Eetha Movie Real Story : 'ईठा' चित्रपटातील 'मर्चंट' यांचा खरा फोटो पाहिलात का? विठाबाई नारायणगावकर यांच्यासोबतचे छायाचित्र व्हायरल",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-20T01:13:38",
-            "url": "https://www.loksatta.com/research/china-space-based-missile-interceptor-shiyan-33-india-security-impact-researchdc-vp-70-6333331/",
-            "image": "https://images.loksattaimg.com/2026/12/Orbital-Satellite-and-Rocket-Launch.png",
+            "published": "2026-12-19T22:14:01",
+            "url": "https://www.esakal.com/premier/eetha-movie-randeep-hooda-character-anna-merchant-real-photo-with-vithabai-narayangaonkar-goes-viral-shraddha-kapoor-box-office-vsw03",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-19/w2im713j/Sakal-4.jpg",
             "isBreaking": false,
-            "category_reason": "keyword"
+            "category_reason": "url"
         }
     ],
     "world": [
@@ -182,22 +182,6 @@
             "category_reason": "feed"
         },
         {
-            "id": "1ddc8e2e9e18",
-            "feed": "loksatta",
-            "title": "२०२७ मध्ये आख्खं जग ७२ तासांसाठी अंधारात बुडेल; ‘लिव्हिंग नॉस्ट्रॅडॅमस’ची येत्या वर्षासाठी धडकी भरवणारी भविष्यवाणी!",
-            "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": null
-            },
-            "published": "2026-12-19T22:42:47",
-            "url": "https://www.loksatta.com/trending/living-nostradamus-athos-salome-2027-72-hour-blackout-prediction-cyberattack-gkt-96-6333192/",
-            "image": "https://images.loksattaimg.com/2026/12/Living-Nostradamus-2027-Prediction-1.jpg",
-            "isBreaking": false,
-            "category_reason": "keyword"
-        },
-        {
             "id": "5bcb8bc82c2e",
             "feed": "maharashtratimes",
             "title": "हेल्थ इन्शुरन्सकंपनीच्या  CEO ला संपवलं, 35 वर्षाहून अधिक शिक्षा; नेमकं प्रकरण काय?",
@@ -214,22 +198,6 @@
             "category_reason": "feed"
         },
         {
-            "id": "855b0a495bdc",
-            "feed": "loksatta",
-            "title": "जपानमध्ये भूकंपाआधी आकाशात शेकडो पक्षांची गर्दी; व्हायरल VIDEO चर्चेत",
-            "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
-                "category": null
-            },
-            "published": "2026-12-19T21:09:29",
-            "url": "https://www.loksatta.com/trending/japan-earthquake-watch-hundreds-of-birds-before-earthquake-viral-video-trending-news-rak-94-6333105/",
-            "image": "https://images.loksattaimg.com/2026/12/marathi-news-2026-12-19T210749.986.jpg",
-            "isBreaking": false,
-            "category_reason": "keyword"
-        },
-        {
             "id": "a801eb8e4c72",
             "feed": "esakal",
             "title": "Marriage Astrology: ‘या’ २ राशींच्या महिला असतात आदर्श पत्नी; पतीसोबतच सासरच्यांचाही करतात मनापासून आदर!",
@@ -242,6 +210,38 @@
             "published": "2026-12-19T19:26:00",
             "url": "https://www.esakal.com/culture-and-religion/these-2-zodiac-sign-women-are-ideal-wives-who-love-husband-and-respect-in-laws-happy-married-life-vsb99",
             "image": "https://cf-images.assettype.com/esakal/2026-12-19/i0g8hwq2/horospoe.jpg",
+            "isBreaking": false,
+            "category_reason": "keyword"
+        },
+        {
+            "id": "392aa044ffae",
+            "feed": "maharashtratimes",
+            "title": "शेख हसीना यांना फाशीपासून वाचण्याचा मार्ग सापडला? बांग्लादेशच्या कायदामंत्र्यांनीच सांगितला पर्याय",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": "world"
+            },
+            "published": "2026-12-19T17:31:51",
+            "url": "https://maharashtratimes.com/international/international-news/sheikh-hasina-death-sentence-bangladesh-government-law-miniter-suggest-way-to-save-former-pm-life/articleshow/136875453.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "cedd53d65b1f",
+            "feed": "maharashtratimes",
+            "title": "मटण लिव्हर की चिकन लिव्हर? शरीरासाठी काय जास्त पौष्टिक? खाण्याची ‘ही’ पद्धत माहितच हवी नाहीतर होईल नुकसान, तुमच्यासाठी काय योग्य?",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": null
+            },
+            "published": "2026-12-19T16:01:34",
+            "url": "https://maharashtratimes.com/lifestyle-news/health-news/chicken-liver-vs-mutton-liver-nutrition-benefits-side-effects-risks-and-precautions-who-should-avoid/articleshow/136874269.cms",
+            "image": "",
             "isBreaking": false,
             "category_reason": "keyword"
         }
@@ -330,20 +330,20 @@
             "category_reason": "url"
         },
         {
-            "id": "133de55de7fe",
-            "feed": "loksatta",
-            "title": "२२ डिसेंबरला बुध बदलणार ‘या’ ४ राशींचे नशीब; कमाईची मोठी संधी, करिअरमध्ये प्रगती आणि व्यवसायात मोठे बदल",
+            "id": "18c510088650",
+            "feed": "lokmat",
+            "title": "हळद पिकवली, पावडर बनवली अन् थेट विकली, हळद प्रक्रिया, मिनी डाळ मिलमधून डबल उत्पन्न",
             "source": {
-                "id": "loksatta",
-                "name": "Loksatta",
-                "website": "https://www.loksatta.com",
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-19T20:24:53",
-            "url": "https://www.loksatta.com/astrology/budh-gochar-22-december-2026-mercury-transit-sagittarius-zodiac-signs-career-business-benefits-sjr-98-6333021/",
-            "image": "https://images.loksattaimg.com/2026/12/Budh-Gochar-2026-Effect.jpg",
+            "published": "2026-12-19T19:35:01",
+            "url": "https://www.lokmat.com/agriculture/success-story/turmeric-is-grown-powdered-and-sold-directly-turmeric-processing-double-income-from-mini-dal-mill-a993/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/halads_2026121843078.jpeg",
             "isBreaking": false,
-            "category_reason": "keyword"
+            "category_reason": "url"
         }
     ]
 }
