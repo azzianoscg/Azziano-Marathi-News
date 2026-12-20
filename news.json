@@ -1,218 +1,170 @@
 {
-    "lastUpdated": "20-12-2026 | 02:22 PM IST",
+    "lastUpdated": "20-12-2026 | 08:27 PM IST",
     "maharashtra": [
         {
-            "id": "e89ae9ae22e3",
+            "id": "c2dfcca7ed15",
             "feed": "lokmat",
-            "title": "सेल्फीचा प्रयत्न जीवावर बेतला; झुल्यावरून पडून अभियांत्रिकी विद्यार्थ्याचा मृत्यू",
+            "title": "संजू परब यांना रुग्णालयातून डिस्चार्ज; हल्ल्यात वापरलेल्या तीन कार पोलिसांच्या ताब्यात",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-20T14:18:42",
-            "url": "https://www.lokmat.com/chandrapur/selfie-attempt-ends-in-death-engineering-student-dies-after-falling-from-swing-a865-c719/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/chandrapur-utsav-mela_2026121843305.jpg",
+            "published": "2026-12-20T20:22:19",
+            "url": "https://www.lokmat.com/sindhudurga/sanjay-parab-discharged-from-hospital-police-seize-three-cars-in-attack-case-a456-c1001/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/sanjay-parab-discharged_2026121843390.jpg",
             "isBreaking": false,
             "category_reason": "url"
         },
         {
-            "id": "2919c7a19731",
+            "id": "7f9e4ad27736",
             "feed": "esakal",
-            "title": "मेकर-चेकरचा रोल बदलून 'दरोडा'; बँक ऑफ महाराष्ट्रचे ९२ कोटी कसे लुटले? पोलिसांची माहिती, सामान्य ग्राहकांच्या खात्यावरही डल्ला",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-20T14:09:18",
-            "url": "https://www.esakal.com/pune/bank-of-maharashtra-cyber-attack-how-92-crore-was-diverted-using-1100-accounts-police-reveal-details-ssy93",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-20/dervc1bb/bank-of-maharashtra-1.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "cdf8ce681222",
-            "feed": "esakal",
-            "title": "तालुकास्तरीय विज्ञान प्रदर्शनास सुरुवात",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-20T14:00:35",
-            "url": "https://www.esakal.com/uttar-maharashtra/nashik/taluka-science-exhibition-jdm-public-school",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-20/edx0fqql/NAM26B10334_MED_MLGTDY2.jpeg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "0a50b8848cc7",
-            "feed": "esakal",
-            "title": "Premium|Chh. Shivaji Maharaj Naval Strategy : बेतूलचा किल्ला उभारून शिवरायांनी पोर्तुगीजांना कसे रोखले?",
+            "title": "Pharma League : नांदेडमध्ये फार्मा क्रिकेट प्रीमियर लीग २०२६ ला उत्साहात प्रारंभ; औषधनिर्माण आणि आरोग्य क्षेत्रातील आठ संघांचा सहभाग",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-20T13:58:33",
-            "url": "https://www.esakal.com/premium-article/shivaji-maharaj-betul-fort-portuguese-conflict-maratha-navy-naval-strategy-konkan-coast-sagarik-swarajya-maratha-empire-amp17",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-20/x0e44lik/Abhi-24.jpg",
+            "published": "2026-12-20T20:21:50",
+            "url": "https://www.esakal.com/marathwada/nanded-pharma-premier-league-2026-cricket-tournament-eight-teams-participation-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-20/5vywvrj3/yuvraj-15.jpg",
             "isBreaking": false,
-            "category_reason": "keyword"
+            "category_reason": "url"
         },
         {
-            "id": "88260c844ef9",
+            "id": "7c6ce90e2ecf",
             "feed": "esakal",
-            "title": "Pune Ahilyanagar Railway : पुणे-अहिल्यानगर दुहेरी रेल्वेमार्गाच्या कामाला वेग; ४४ गावांतील भूसंपादनासाठी केंद्राची अधिसूचना जारी",
+            "title": "Sugarcane Workers Protest : ऊसतोड कामगारांच्या आंदोलनामुळे माळेगाव कारखान्यात तणाव; प्रशासनाने कोणते आश्वासन दिले? चर्चेनंतर अखेर तोडगा",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
-                "category": null
+                "category": "maharashtra"
             },
-            "published": "2026-12-20T13:57:52",
-            "url": "https://www.esakal.com/ahmednagar/pune-ahilyanagar-double-railway-line-land-acquisition-44-villages-vss03",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-19/um20464o/Konkan-Railway-project-affected-candidates-recruitment-demands",
+            "published": "2026-12-20T20:12:59",
+            "url": "https://www.esakal.com/pune/malegaon-sugarcane-workers-protest-harvesting-rate-commission-demands-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-20/te814pvi/yuvraj-14.jpg",
             "isBreaking": false,
-            "category_reason": "url"
+            "category_reason": "feed"
+        },
+        {
+            "id": "9a80ca4adc43",
+            "feed": "esakal",
+            "title": "दुष्काळाच्या झळांनी वैरणीचा भडका; पशुधन जगवायचे कसे?",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-20T20:12:56",
+            "url": "https://www.esakal.com/pune/drought-crisis-farmers-livestock",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-20/ir1ue2rs/Banner1.png",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "18b24e880f9a",
+            "feed": "esakal",
+            "title": "माळेगाव कारखान्यावर आंदोलन",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-20T20:10:11",
+            "url": "https://www.esakal.com/pune/malegaon-sugarcane-protest",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-20/xf5jyh2b/Banner1.png",
+            "isBreaking": false,
+            "category_reason": "feed"
         }
     ],
     "india": [
         {
-            "id": "1b973dd17582",
+            "id": "bba8cafb6323",
             "feed": "esakal",
-            "title": "Latest Marathi News Live Update : Mumbai : बिबट्याचा थेट घरात शिरून हल्ला! चौघे जखमी; तरुणीच्या प्रसंगावधानामुळे बिबट्या खोलीत बंद",
+            "title": "Balasaheb Thackeray Story : वैर विसरून नामदेव ढसाळ 'मातोश्री'वर आले अन् बाळासाहेबांनी दादू इंदुरीकरांच्या हातात ठेवले ५० हजारांचे पुडके! वाचा हा अविस्मरणीय किस्सा",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-20T14:17:27",
+            "published": "2026-12-20T20:03:45",
+            "url": "https://www.esakal.com/premier/dadu-indurikar-gadhwacha-lagna-fire-incident-namdeo-dhasal-matoshree-meeting-balasaheb-thackeray-50-thousand-rupees-help-story-vsw03",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-20/o4prajyv/Sakal-7.jpg",
+            "isBreaking": false,
+            "category_reason": "url"
+        },
+        {
+            "id": "1b973dd17582",
+            "feed": "esakal",
+            "title": "Latest Marathi News Live Update : Mumbai : \"२ हजार रुपयांत देवेंद्र फडणवीसांचं घर चालेल का?\" शेतकरी मदतीवरून अभिजीत दिपेंचा सरकारवर जोरदार हल्लाबोल",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-20T19:59:29",
             "url": "https://www.esakal.com/desh/latest-marathi-news-live-today-20-december-2026-maratha-reservation-manoj-jarange-andolan-amit-shah-sharad-pawar-meeting-rohit-pawar-at-hospital-shaktipeeth-expressway-fda-actions-delimitation-bill-raju-shetti-sugarcane-agitation-maharashtra-politics-cm-devendra-fadnavis-eknath-shinde-pm-modi-rahul-gandhi-gold-rate-weather-mumbai-pune-traffic-breaking-news",
             "image": "https://cf-images.assettype.com/esakal/2026-04-29/2eznqz9u/sandeep-shirguppe-2026-04-29T082146.191.jpg",
             "isBreaking": false,
             "category_reason": "url"
         },
         {
-            "id": "d28e0260e203",
-            "feed": "lokmat",
-            "title": "भयंकर घडलं! दोन कारच्या मध्ये अ‍ॅक्टिव्हा चिरडली, गाडीचा चेंदामेंदा; 'डान्स इंडिया डान्स' फेम नृत्यांगणा खुशबूचा मृत्यू",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-20T14:10:12",
-            "url": "https://www.lokmat.com/filmy/television/dance-india-dance-fame-khushboo-panchal-dies-in-road-accident-activa-scooter-crushed-in-between-2-cars-a971/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/khushbu-panchal-death_2026121843304.jpg",
-            "isBreaking": false,
-            "category_reason": "keyword"
-        },
-        {
-            "id": "09e889ac14d0",
-            "feed": "esakal",
-            "title": "घरातील घड्याळाबद्दलचे 'हे' वास्तुशास्त्राचे नियम नक्की वाचा!",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-20T14:05:53",
-            "url": "https://www.esakal.com/culture-and-religion/vastu-tips-wall-clock-direction-rules-at-home-asb02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-20/j1sgjcyi/Wall-Clock-Vastu-Shastra",
-            "isBreaking": false,
-            "category_reason": "default"
-        },
-        {
-            "id": "acdad9f2cfc7",
-            "feed": "esakal",
-            "title": "Sukhoi Production : भारतीय हवाई दलाची ताकद वाढणार! पुन्हा सुरू होणार सुखोई विमानांचे उत्पादन; HAL च्या नाशिक प्रकल्पात मोठी तयारी",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-20T14:03:02",
-            "url": "https://www.esakal.com/desh/su-30mki-production-restart-hal-nashik-sukhoi-12-jets-13500-crore-deal-62-6-percent-indigenous-indian-air-force-ymk86",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-20/fcrhn2ig/Sukhoi-2.jpg",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "34847250f9c9",
+            "id": "1bcc7057acaa",
             "feed": "maharashtratimes",
-            "title": "Ekta Kapoor Firing Case Update : एकता कपूरच्या बालाजी टेलिफिल्म्स फायरिंग केसमध्ये नवी अपडेट, मुंबईनंतर आता ठाणे कनेक्शन समोर, 3 आरोपींनी कशी केलेली प्लॅनिंग?",
+            "title": "एअर इंडियाच्या विमानांचे पार्ट्स चोरून बाजारात विकले, 15 कर्मचार्‍यांसह दोन कंपन्यांवर गुन्हा",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-20T13:57:58",
-            "url": "https://maharashtratimes.com/entertainment/entertainment-news/bollywood-news/ekta-kapoor-balaji-telefilms-office-firing-case-update-thane-connection/articleshow/136891799.cms",
+            "published": "2026-12-20T19:45:03",
+            "url": "https://maharashtratimes.com/india-news/delhi-airport-air-india-aircraft-parts-sold-15-employees-and-two-companies-case-registered/articleshow/136897136.cms",
             "image": "",
             "isBreaking": false,
             "category_reason": "url"
-        }
-    ],
-    "world": [
+        },
         {
-            "id": "9e7f26b36e30",
-            "feed": "esakal",
-            "title": "Drone Rescue Bill : झाडावर अडकलेला ड्रोन काढण्यासाठी ७० हजार बिल!, स्वित्झर्लंडमध्ये भारतीय अधिकाऱ्याला अनुभव; सोशल मीडियावर चर्चा",
+            "id": "a3983e5e2183",
+            "feed": "lokmat",
+            "title": "२०२६चे शेवटचे सोम प्रदोष व्रत: शिव पूजनाचा विधी काय? ३ मंत्रांचा जप करा, अखंड कृपा लाभेल!",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-20T13:57:04",
-            "url": "https://www.esakal.com/global/drone-stuck-in-tree-switzerland-seventy-thousand-rescue-bill-recovery-cost-social-midea-viral-srs92",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-20/kbra2ctz/sandeep-shirguppe-2026-12-20T135626.839.jpg",
+            "published": "2026-12-20T19:39:37",
+            "url": "https://www.lokmat.com/bhakti/2026-last-som-pradosh-vrat-know-about-date-ritual-of-worshiping-lord-shiva-mahadev-chant-these-3-impactful-mantra-you-will-receive-endless-grace-a719/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/shiv-mahadev-pradosh-vrat_2026121843387.jpg",
             "isBreaking": false,
             "category_reason": "url"
         },
         {
-            "id": "285978349007",
-            "feed": "esakal",
-            "title": "Premium|G20 Summit 2026 : जी-२० परिषदेत बहुपक्षीयतेला धक्का; ट्रम्प यांच्या सौदेबाजीचे राजकारण",
+            "id": "c8c93945a667",
+            "feed": "lokmat",
+            "title": "मणिपूरच्या दोन गावांमध्ये तुफान राडा, गोळीबारात तिघे जखमी, आदिवासी संघटनेच्या बंदने जनजीवन ठप्प",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "india"
             },
-            "published": "2026-12-20T10:00:00",
-            "url": "https://www.esakal.com/premium-article/g20-summit-miami-donald-trump-global-politics-multilateral-cooperation-bilateral-deals-world-economy-international-relations-global-leadership-amp17",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-19/zaz0gnv2/Abhi-2026-12-19T182100.426.jpg",
+            "published": "2026-12-20T19:13:51",
+            "url": "https://www.lokmat.com/national/clashes-erupt-in-two-villages-of-manipur-three-injured-in-firing-tribal-organizations-bandh-paralyzes-normal-life-a747/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/manipur-firing_2026121843381.jpg",
             "isBreaking": false,
-            "category_reason": "keyword"
-        },
-        {
-            "id": "a9e7343b39e5",
-            "feed": "esakal",
-            "title": "Premium|Geopolitical Strategy\n: भू-राजकारण म्हणजे काय? इतिहास आणि भूगोलाचा महासत्ता होण्यातील वाटा",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-20T09:00:00",
-            "url": "https://www.esakal.com/premium-article/geopolitics-global-power-politics-history-geography-national-security-superpower-strategy-india-world-relations-geopolitical-influence-amp17",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-19/d874550a/Abhi-2026-12-19T180449.694.jpg",
-            "isBreaking": false,
-            "category_reason": "keyword"
-        },
+            "category_reason": "feed"
+        }
+    ],
+    "world": [
         {
             "id": "ed738376eaf0",
             "feed": "maharashtratimes",
@@ -248,102 +200,102 @@
     ],
     "sports": [
         {
-            "id": "53a3b82f9b4e",
+            "id": "20b34708cfb7",
+            "feed": "esakal",
+            "title": "U19 Asia Cup Final: विजेतेपद भारताचे, पण ट्रॉफीविनाच जल्लोष! भारतीय पोरींचाही मोहसीन नक्वींच्या हातून पुरस्कार घेण्यास नकार",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": "sports"
+            },
+            "published": "2026-12-20T19:55:34",
+            "url": "https://www.esakal.com/krida/cricket/india-u19-womens-team-snub-mohsin-naqvi-asia-cup-final-trophy-refusal-sri-lanka-dubai-psk96",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-20/exj81dee/India-U19-Women-Refuse-Trophy-From-Mohsin-Naqvi-in-Dubai.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "21e3f2ac162f",
             "feed": "maharashtratimes",
-            "title": "BCCI : बँक ऑफ महाराष्ट्रवर झालेल्या सायबर हल्ल्यावर BCCI ची मोठी अपडेट; पैसे मिळाले, बोर्डाचा फंडही सुरक्षित; इतर रकमेचं काय?",
+            "title": "W U19 IND vs SA : 1 मालिका-3 सामने, बीसीसीआयकडून भारत-दक्षिण आफ्रिका टी 20 सीरिजचं वेळापत्रक जाहीर",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
                 "category": "sports"
             },
-            "published": "2026-12-20T14:00:47",
-            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/bcci-clarification-bank-of-maharashtra-cyber-fraud-3-92-crore-refunded/articleshow/136891887.cms",
+            "published": "2026-12-20T19:38:26",
+            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/w-u19-ind-vs-w-u19-sa-bcci-announced-india-against-south-africa-womens-3-match-t20-series-2027-schedule-know-venue-time-ahead-of-t20-world-cup/articleshow/136897658.cms",
             "image": "",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "da58c82a36f1",
+            "id": "af8bbe56f1fe",
             "feed": "lokmat",
-            "title": "VIDEO: इतरांशी उत्साहाने गळाभेट, एकमेकांसमोर आल्यावर फक्त 'शेकहँड'... विराट-गंभीर भेटीची चर्चा",
+            "title": "नाही म्हणजे नाही...!! Asia Cupमध्ये तुफान राडा; भारताच्या पोरींनी मोहसीन नक्वींच्या हातून घेतली नाही ट्रॉफी",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": "sports"
             },
-            "published": "2026-12-20T13:55:31",
-            "url": "https://www.lokmat.com/cricket/news/ind-vs-sl-3rd-odi-video-virat-kohli-gautam-gambhir-handshake-goes-viral-again-fans-spot-tension-a747/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/virat-kohli-gautam-gambhir-2012_2026121843301.jpg",
+            "published": "2026-12-20T19:36:11",
+            "url": "https://www.lokmat.com/cricket/news/indian-u19-women-team-refused-to-receive-the-asia-cup-trophy-from-mohsin-naqvi-pakistan-a747/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/india-mohsin-naqvi-2012_2026121843386.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        }
+    ],
+    "business": [
+        {
+            "id": "e341915e307b",
+            "feed": "lokmat",
+            "title": "H-1B व्हिसा नियमांमुळे १४,००० भारतीय टेक एक्सपर्ट मायदेशी परतले; 'या' क्षेत्रांसाठी भविष्यातील चित्र कसे असेल?",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "business"
+            },
+            "published": "2026-12-20T19:42:59",
+            "url": "https://www.lokmat.com/business/news/14000-indian-tech-experts-returned-home-due-to-h-1b-visa-rules-what-does-the-future-hold-for-these-sectors-a732/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/usa-visa-rules_2026121843388.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "62f0e2743cd7",
+            "id": "e4f729580ae7",
+            "feed": "lokmat",
+            "title": "जुने मीटर काढून नवीन मीटर लावल्यास लाईट बील अचूक येते का, सोलर लावल्यास काय फरक पडतो?",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": null
+            },
+            "published": "2026-12-20T19:32:30",
+            "url": "https://www.lokmat.com/agriculture/farming-ideas/mahavitaran-light-bill-electricity-bill-be-accurate-if-i-remove-old-meter-and-install-new-meter-a993/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/maha-solar_2026121843382.jpeg",
+            "isBreaking": false,
+            "category_reason": "url"
+        },
+        {
+            "id": "3bbb5299a6db",
             "feed": "esakal",
-            "title": "कॉलेजमध्ये पहिलं वर्ष अन् IPLमध्ये कोट्यवधींची बोली; एकाला २० कोटी, दुसऱ्याला पाच कोटी",
+            "title": "MSEDCL IPO : महावितरणचा १० हजार कोटींचा आयपीओ कधी येणार? सेबीकडे कागदपत्रे जमा; वीज ग्राहकांसाठीही मोठी अपडेट",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-20T13:17:08",
-            "url": "https://www.esakal.com/krida/ipl-2027-auction-delhi-university-students-siddharth-joon-and-samant-jakhar-bag-multi-crore-deals-with-lsg-and-csk-ssy93",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-20/puakh50j/siddharth-joon-samant-jakhar.jpg",
-            "isBreaking": false,
-            "category_reason": "url"
-        }
-    ],
-    "business": [
-        {
-            "id": "1b9fc79f01b3",
-            "feed": "lokmat",
-            "title": "खात्रीशीर, शाश्वत पाणी असेल तरच उन्हाळी पिके घ्या; राहुरी कृषी विद्यापीठाचा सल्ला",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-20T14:01:41",
-            "url": "https://www.lokmat.com/agriculture/farming-ideas/grow-summer-crops-only-if-there-is-reliable-sustainable-water-rahuri-agricultural-university-advises-a999/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/34-34-34-34-34-34-_2026121843236.jpeg",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "bdef412b4ec4",
-            "feed": "lokmat",
-            "title": "\"१७ वर्ष झाली, पण...\"; प्रसिद्ध अभिनेत्याने बॉलिवूड कायमचं सोडलं, भावुक व्हिडीओ केला शेअर",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-20T13:46:29",
-            "url": "https://www.lokmat.com/filmy/bollywood/crime-patrol-actor-saheem-leaves-bollywood-forever-shares-emotional-video-a998/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/crime-patrol-actor-saheem-leaves-bollywood-forever-shares-emotional-video_2026121843296.jpg",
+            "published": "2026-12-20T19:25:15",
+            "url": "https://www.esakal.com/sakal-money/msedcl-mahavitaran-10000-crore-ipo-march-2027-sebi-drhp-filed-debt-reduction-electricity-tariff-lokesh-chandra-vsw03",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-20/bt9vgef6/Sakal-6.jpg",
             "isBreaking": false,
             "category_reason": "keyword"
-        },
-        {
-            "id": "ce736680f70d",
-            "feed": "lokmat",
-            "title": "Mini Tractor Scheme : मिनी ट्रॅक्टर योजनेचे अर्ज सुरु झाले, मिळणार तीन लाखांचे अनुदान मिळणार, वाचा योजनेची माहिती",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-20T13:40:02",
-            "url": "https://www.lokmat.com/agriculture/farming-ideas/applications-for-mini-tractor-scheme-three-lakhs-anudan-read-full-scheme-details-a993/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/minis_2026121843242.jpeg",
-            "isBreaking": false,
-            "category_reason": "url"
         }
     ]
 }
