@@ -1,170 +1,186 @@
 {
-    "lastUpdated": "21-12-2026 | 04:27 AM IST",
+    "lastUpdated": "21-12-2026 | 07:17 AM IST",
     "maharashtra": [
         {
-            "id": "11bbdb3083dd",
-            "feed": "maharashtratimes",
-            "title": "Sangli Crime: सांगलीतील ९ वर्षीय आदित्यच्या मृत्यू प्रकरणाचा धक्कादायक उलगडा; आईच्या प्रियकराकडूनच घात, CCTV मध्ये काय आढळलं?",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-20T23:46:58",
-            "url": "https://maharashtratimes.com/maharashtra/sangli/sangli-9-year-old-aditya-murder-case-revealed-mothers-boyfriend-detained-cctv-footage-provides-a-crucial-lead/articleshow/136902929.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "8b91109851e5",
-            "feed": "lokmat",
-            "title": "मुंबईत मासळी बाजारावरून वातावरण तापले; आदित्य ठाकरेंची आंदोलकांना साथ, उद्या ससून डॉक बंदचे आवाहन",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-20T23:43:46",
-            "url": "https://www.lokmat.com/mumbai/aaditya-thackeray-backs-crawford-market-fish-vendors-protest-slams-bjp-and-bmc-over-alleged-builder-nexus-a1001/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/crawford-fish-market-protest_2026121843424.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "6e2817c48012",
+            "id": "3b76c4f8bb2b",
             "feed": "esakal",
-            "title": "Gangapur News : मौजादाबाद येथे शेतीच्या वादातून कुटुंबीयांना मारहाण; महिलांचे सोन्याचे दागिने हिसकावल्याची पोलिसांत तक्रार",
+            "title": "Latest Marathi News Live Update : गोकुळ संघाच्या आजच्या सभेत सत्तासंघर्षाचे पडसाद उमटण्याची शक्यता",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-21T07:05:58",
+            "url": "https://www.esakal.com/maharashtra/latest-marathi-news-live-today-21-december-2026-maharashtra-india-breaking-news-maratha-reservation-manoj-jarange-andolan-gokul-agm-mpsc-exam-shaktipeeth-expressway-fda-action-delimitation-bill-raju-shetti-sugarcane-agitation-maharashtra-politics-devendra-fadnavis-eknath-shinde-pm-modi-rahul-gandhi-amit-shah-sharad-pawar-gold-rate-weather-mumbai-pune-traffic",
+            "image": "https://cf-images.assettype.com/esakal/2026-11-05/qglr7h4m/Latest-Marathi-News-Live-Update",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "3ef217243006",
+            "feed": "esakal",
+            "title": "Bank Officer Dies in Jaysingpur Accident : नव्या घराचं स्वप्न अधुरंच राहिलं! जयसिंगपुरात एसटीच्या धडकेने बँक अधिकारी जागीच ठार; डोक्याला गंभीर दुखापत होऊन मृत्यू",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-21T07:03:23",
+            "url": "https://www.esakal.com/paschim-maharashtra/kolhapur/jaysingpur-road-accident-bank-officer-dies-st-bus-collision-prarthana-hotel-motorcycle-accident-bam92",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-21/aberqtcz/Jaysingpur-Accident-Bank-Officer-Dies-After-ST-Bus-Collision",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "563c5d14b3b8",
+            "feed": "esakal",
+            "title": "Dr. Sharan Kumar Limbale : 'वादाने, आंदोलनाने काही साध्य होणार नाही, सवर्ण-दलित समाजामध्ये संवाद वाढणे गरजेचे'; साताऱ्यात डॉ. शरणकुमार लिंबाळे यांचं मोठं विधान",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-21T06:06:59",
+            "url": "https://www.esakal.com/satara/dr-sharan-kumar-limbale-social-equality-dalit-upper-caste-dialogue-100th-akhil-bharatiya-marathi-sahitya-sammelan-2026-literary-felicitation-news-bam92",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-21/v6pr1imk/Sharan-Kumar-Limbale-latest-news-2026",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "83573a072ae3",
+            "feed": "esakal",
+            "title": "Solapur BJP Worker Murder : ग्रामपंचायतीत वाद मिटण्याआधीच रक्तरंजित खेळ! 10 वर्षांपासूनच्या शेतीच्या वादातून भाजप कार्यकर्त्याची निर्घृण हत्या; तलवार, कोयत्याने वार, दोघे ताब्यात",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-20T23:23:39",
-            "url": "https://www.esakal.com/marathwada/gangapur-maujabad-farm-dispute-family-assault-gold-jewellery-mobile-investigation-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-20/5wypgo8w/yuvraj-27.jpg",
+            "published": "2026-12-21T05:48:40",
+            "url": "https://www.esakal.com/paschim-maharashtra/solapur/solapur-malshiras-kolegaon-bjp-worker-sangramsinh-dupade-killed-case-six-accused-agricultural-land-road-dispute-velapur-police-investigation-bam92",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-21/omaq2hoz/BJP-worker-killed-in-Solapur-district",
             "isBreaking": false,
             "category_reason": "url"
         },
         {
-            "id": "133455b55009",
+            "id": "1011eb4e7e24",
             "feed": "esakal",
-            "title": "छाप्यात ४५ लाखांचा गुटखा जप्त",
+            "title": "Gokul Kolhapur Politics : 'गोकुळ'ची वार्षिक सभा आज! शासन नियुक्त संचालकांच्या अध्यादेशावरून सभागृह तापणार? सभेत हसन मुश्रीफ-सतेज पाटील आमनेसामने येणार?",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-20T23:19:47",
-            "url": "https://www.esakal.com/uttar-maharashtra/nashik/gutkha-bust-maharashtra-farmhouse",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-20/ypzpif1t/Sakal20Wesite20Banner20_20Nashik.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "0e4b30f71912",
-            "feed": "esakal",
-            "title": "Nashik Kumbh Mela : सिंहस्थ कुंभमेळ्याच्या पार्श्वभूमीवर वणी येथे पोलीस पाटील आणि ग्राम सुरक्षा दलाच्या सदस्यांचा मेळावा",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-20T23:14:55",
-            "url": "https://www.esakal.com/uttar-maharashtra/nashik/nashik-simhastha-kumbh-mela-police-patil-village-security-force-meet-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-20/bf85epvt/yuvraj-26.jpg",
+            "published": "2026-12-21T05:29:34",
+            "url": "https://www.esakal.com/paschim-maharashtra/kolhapur/gokul-milk-union-annual-general-meeting-government-nominated-directors-voting-rights-kolhapur-political-power-struggle-agm-2026-bam92",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-20/7q2fz2r2/Gokul-government-nominated-directors-controversy",
             "isBreaking": false,
             "category_reason": "feed"
         }
     ],
     "india": [
         {
-            "id": "f58c5cd09c11",
+            "id": "e04a6f7d907f",
+            "feed": "lokmat",
+            "title": "४०० युनिट मोफत वीज, महिलांना दरमहा ३,१०० रुपये, पंजाबमध्ये काँग्रेसने दिल्या महत्त्वाच्या ५ निवडणूक हमी",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "india"
+            },
+            "published": "2026-12-21T07:04:15",
+            "url": "https://www.lokmat.com/national/400-units-of-free-electricity-rs-3100-per-month-for-women-a301/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/punjab-news-1212_2026121843457.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "a828ff7f8ef8",
+            "feed": "esakal",
+            "title": "Leftover Tomato Rice: उरलेल्या भाताला द्या चविष्ट ट्विस्ट! अवघ्या १० मिनिटांत बनवा चमचमीत टोमॅटो राईस",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-21T07:00:00",
+            "url": "https://www.esakal.com/food/10-minute-tomato-rice-recipe-using-leftover-rice-onion-garlic-and-green-chillies-aht00",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-17/1xj1d805/Leftover-Tomato-Rice.jpg",
+            "isBreaking": false,
+            "category_reason": "default"
+        },
+        {
+            "id": "970cd414ad76",
+            "feed": "esakal",
+            "title": "आजचे राशिभविष्य - 21 डिसेंबर 2026",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-21T07:00:00",
+            "url": "https://www.esakal.com/horoscope/on-this-day-today-rashi-bhavishya-horoscope-in-marathi-21th-december-2026-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/import/s3fs-public/news-story/cover-images/2Bhavishya_115.jpg",
+            "isBreaking": false,
+            "category_reason": "default"
+        },
+        {
+            "id": "63ee5d84ed36",
             "feed": "maharashtratimes",
-            "title": "अंकभविष्य 21 December 2026: मूलांक 6 घरात सुखसमाधान! मूलांक 8 खुषखबर मिळण्याचे योग! जाणून घ्या,अंकशास्त्रानुसार तुमचे राशिभविष्य",
+            "title": "Parliament Winter Session 2026: आजपासून संसदेचे हिवाळी अधिवेशन; सोनिया गांधींविरोधातील गुन्ह्यावरुन गदारोळ? विरोधकांचे चर्चेसाठी 50हून अधिक मुद्दे",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-21T04:00:00",
-            "url": "https://maharashtratimes.com/astro/numerology/numerology-horoscope-21-december-dwigrah-yog-som-pradosh-2026-today-daily-astrology-ank-bhavishya/articleshow/136899224.cms",
+            "published": "2026-12-21T06:58:54",
+            "url": "https://maharashtratimes.com/india-news/parliament-winter-session-begins-on-today-21-december-2026-which-topics-will-be-discussed/articleshow/136907728.cms",
             "image": "",
-            "isBreaking": false,
-            "category_reason": "default"
-        },
-        {
-            "id": "8d49fc1b9df8",
-            "feed": "lokmat",
-            "title": "Bigg Boss 20: \"मला विश्वास बसत नाहीये\" 'बिग बॉस'ची ट्रॉफी जिंकताच Yung DSA च्या भावना, प्राईज मनी म्हणून मिळाले 'इतके' रुपये",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-21T01:59:53",
-            "url": "https://www.lokmat.com/filmy/photos/television/bigg-boss-20-winner-yung-dsa-harsh-machare-beats-qazi-touqeer-to-lift-trophy-wins-rs-50-lakh-a988/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/bigg-boss-20-winner-yung-dsa-harsh_2026121843440.jpg",
-            "isBreaking": false,
-            "category_reason": "default"
-        },
-        {
-            "id": "11a33cacfdf9",
-            "feed": "lokmat",
-            "title": "Bigg Boss 20 Winner: आली रे आली, बिग बॉसची ट्रॉफी पुण्याला आली! काझी तौकीरला हरवत महाराष्ट्राच्या यंग DSA ने बाजी मारली!",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-21T00:39:27",
-            "url": "https://www.lokmat.com/filmy/television/bigg-boss-20-grand-finale-winner-yung-dsa-kazi-touqeer-a988/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/bigg-boss-20-grand-finale-winner-yung-dsa-kazi-touqeer-1_2026121843428.jpg",
-            "isBreaking": false,
-            "category_reason": "default"
-        },
-        {
-            "id": "8a84e4754d22",
-            "feed": "esakal",
-            "title": "BIGG BOSS 20 WINNER: पुण्याचा Young DSA ठरला बिग बॉस २० चा विजेता; काजी तौकीरला मागे टाकत जिंकली ट्रॉफी",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-21T00:17:25",
-            "url": "https://www.esakal.com/premier/pune-rapper-young-dsa-harsh-vijay-machare-wins-bigg-boss-20-trophy-biography-bpo-job-to-reality-show-winner-amk08",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-20/lnbioicg/YOUNG-DSA-WINS-BIGG-BOSS-20-WINNER",
             "isBreaking": false,
             "category_reason": "url"
         },
         {
-            "id": "a8249a808ea2",
-            "feed": "esakal",
-            "title": "माशाचा काटा घशात अडकला? लगेच करा 'हे'!",
+            "id": "1babfc32d94c",
+            "feed": "lokmat",
+            "title": "व्यापार करारांमुळे निम्मी जागतिक बाजारपेठ भारतासाठी खुली, पंतप्रधान नरेंद्र मोदींचं विधान",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "india"
             },
-            "published": "2026-12-20T23:53:14",
-            "url": "https://www.esakal.com/ampstories/web-story/fish-bone-stuck-in-throat-what-to-do-and-what-to-avoid-asb02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-20/fmrsor37/fish.jpg",
+            "published": "2026-12-21T06:58:12",
+            "url": "https://www.lokmat.com/national/half-of-the-world-market-is-open-to-india-due-to-trade-agreements-says-prime-minister-narendra-modi-a301/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/narendra-modi-trade-deal-1_2026121843455.jpg",
             "isBreaking": false,
-            "category_reason": "default"
+            "category_reason": "feed"
         }
     ],
     "world": [
+        {
+            "id": "7f93c366566d",
+            "feed": "lokmat",
+            "title": "इस्रायलमध्ये नव्या सरकारविरोधात हजारोंचा एल्गार; प्रमुख महामार्ग रोखला, आतापर्यंतचे सर्वांत मोठे आंदोलन; सरकारचा इशारा",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "world"
+            },
+            "published": "2026-12-21T06:51:45",
+            "url": "https://www.lokmat.com/international/thousands-protest-against-new-government-in-israel-block-major-highway-a301/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/israel-andolan-1_2026121843454.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
         {
             "id": "41d0e4e299d9",
             "feed": "maharashtratimes",
@@ -228,70 +244,54 @@
             "image": "",
             "isBreaking": false,
             "category_reason": "feed"
-        },
-        {
-            "id": "5bcb8bc82c2e",
-            "feed": "maharashtratimes",
-            "title": "हेल्थ इन्शुरन्स कंपनीच्या  CEO ला संपवलं, 35 वर्षाहून अधिक शिक्षा; नेमकं प्रकरण काय?",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": "world"
-            },
-            "published": "2026-12-19T21:14:10",
-            "url": "https://maharashtratimes.com/international/international-news/ceo-health-insurance-company-brian-thompson-killed-perpetrator-35-year-prison/articleshow/136879775.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "feed"
         }
     ],
     "sports": [
         {
-            "id": "bfd3cdc3ed1b",
+            "id": "86bca10cf900",
             "feed": "lokmat",
-            "title": "लातूरच्या एकनाथ देवडेच्या २१७ धावा; मणिपूरच्या संघाला लाेळवले!",
+            "title": "ऑस्ट्रेलियासमोर ३५१ धावांचे लक्ष्य, न्यूझीलंडविरुद्धची दुसरी कसोटी रंगतदार स्थितीत",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": "sports"
             },
-            "published": "2026-12-20T23:57:54",
-            "url": "https://www.lokmat.com/cricket/news/latur-eknath-devde-hits-217-as-maharashtra-rout-manipur-in-u-19-cooch-behar-trophy-a463-c1001/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/eknath-devde-latur_2026121843427.jpg",
+            "published": "2026-12-21T06:20:19",
+            "url": "https://www.lokmat.com/cricket/news/australia-set-351-run-target-second-test-against-new-zealand-in-exciting-condition-a301/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/aus-nz-4_2026121843448.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "7fa48cbb7f13",
-            "feed": "maharashtratimes",
-            "title": "Team India : भारताच्या पुढील एकदिवसीय मालिकेत 3 सामने, मुंबईत 1 मॅच, कुणाविरुद्ध खेळणार?",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": "sports"
-            },
-            "published": "2026-12-20T22:23:49",
-            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/ind-vs-zim-team-india-will-play-1st-odi-series-in-2027-against-zimbabwe-total-3-matches-see-schedule/articleshow/136900810.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "07eb39f30c75",
+            "id": "bc19280910ef",
             "feed": "lokmat",
-            "title": "Rohit Sharma: \"रोहित शर्मा टीम इंडियातून बाहेर जाणार होता..!\"; जय शाह यांचा मोठा खुलासा",
+            "title": "राष्ट्रीय बाॅक्सिंगमध्ये निखत, मीनाक्षी, जस्मिनचा गोल्डन पंच!",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": null
+            },
+            "published": "2026-12-21T06:11:53",
+            "url": "https://www.lokmat.com/other-sports/nikhat-meenakshi-jasmins-golden-punch-in-national-boxing-a301/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/boxing-111_2026121843447.jpg",
+            "isBreaking": false,
+            "category_reason": "keyword"
+        },
+        {
+            "id": "0535afa0efe3",
+            "feed": "lokmat",
+            "title": "‘गिलला कोहली-रोहितची उपस्थिती ठरेल फायद्याची’, सुनील गावसकर यांचं मत",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": "sports"
             },
-            "published": "2026-12-20T21:39:11",
-            "url": "https://www.lokmat.com/cricket/photos/jay-shah-said-rohit-sharma-was-about-to-lose-his-spot-in-team-india-but-hard-work-saved-him-icc-odi-world-cup-2027-a747/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/jay-shah-rohit-sharma-2012_2026121843405.jpg",
+            "published": "2026-12-21T06:05:59",
+            "url": "https://www.lokmat.com/cricket/news/gilla-will-benefit-from-kohli-rohits-presence-says-sunil-gavaskar-a301/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/shubhman-gill-virat-kohli-1_2026121843445.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         }
