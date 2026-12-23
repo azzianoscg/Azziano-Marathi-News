@@ -1,170 +1,186 @@
 {
-    "lastUpdated": "23-12-2026 | 09:36 PM IST",
+    "lastUpdated": "24-12-2026 | 03:12 AM IST",
     "maharashtra": [
         {
-            "id": "c00b44bdede1",
-            "feed": "lokmat",
-            "title": "उल्हासनगरातील सोनार गल्लीत महापालिकेचा जेसीबी, ‘कुटुंब कसे जगवायचे?’ व्यापाऱ्यांचा टाहो",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-23T21:06:31",
-            "url": "https://www.lokmat.com/thane/municipal-corporations-jcb-in-sonar-galli-ulhasnagar-how-to-support-a-family-traders-plight-a571/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/ulhasnagar-encroachment-demolition-update_2026121845614.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "cf3a0becc027",
-            "feed": "lokmat",
-            "title": "Top Marathi News Live: अहिल्यानगर जिल्ह्यात विखे पाटलांचे समर्थक आक्रमक, जरांगेंचा फोटो जाळला; बस फोडली",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-23T20:56:40",
-            "url": "https://www.lokmat.com/maharashtra/maharashtra-marathi-news-live-updates-23-december-2026-parliament-session-2026-lok-sabha-adhiveshan-pm-narendra-modi-rahul-gandhi-kopardi-case-ujjwal-nikam-cm-devendra-fadnavis-drought-rohit-pawar-manoj-jarange-patil-supriya-sule-ncp-congress-a573/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/live-blog-daily_2026021635955.jpeg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "6e0e1eb9977b",
-            "feed": "lokmat",
-            "title": "\"...या भ्रमात मनोज जरांगे यांनी राहू नये\", उज्ज्वल निकमांवरील टीकेनंतर राधाकृष्ण विखे-पाटलांचे विधान",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-23T20:51:43",
-            "url": "https://www.lokmat.com/maharashtra/manoj-jarange-should-not-remain-in-this-illusion-radhakrishna-vikhe-patals-statement-after-criticism-of-ujjwal-nikam-a571/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/radhakrishna-vikhe-patil-manoj-jarange-patil_2026121845611.jpeg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "22b757c9722a",
+            "id": "720dbd1ff6be",
             "feed": "maharashtratimes",
-            "title": "Kolhapur Sunny Leone: कोल्हापुरात सनी लिओनीचा शो रद्द; राजकीय नेत्यावर अवास्तव मागण्यांचे गंभीर आरोप;  3 ते 4 कोटींच्या दाव्याचा इशारा",
+            "title": "Pradeep Purnekar Case: ५ आरोपींविरुद्ध आज न्यायालयात दाखल होणार आरोपपत्र, हत्याकांडाचा उलगडा होणार? राजेंद्र शिंदेचं काय होणार?",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-23T20:50:51",
-            "url": "https://maharashtratimes.com/maharashtra/kolhapur/sunny-leone-dj-show-cancelled-in-kolhapur-organisers-allege-excessive-demands-from-political-leaders/articleshow/136988567.cms",
+            "published": "2026-12-24T00:14:11",
+            "url": "https://maharashtratimes.com/maharashtra/thane/pradeep-purnekar-murder-case-chargesheet-against-5-accused-to-be-filed-today-supplementary-chargesheet-against-rajendra-shinde/articleshow/136994169.cms",
             "image": "",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "9f5b4e3f975c",
+            "id": "4a64f6c7673d",
+            "feed": "maharashtratimes",
+            "title": "Satara FDA News: साताऱ्यातील डॉमिनोजला एफडीएचा दणका, स्वच्छतेत गंभीर त्रुटी आढळल्याने अन्न विक्री परवाना निलंबित",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-23T23:58:39",
+            "url": "https://maharashtratimes.com/maharashtra/satara/fda-takes-action-against-dominos-in-satara-food-sales-licence-suspended-over-serious-hygiene-lapses/articleshow/136993961.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "e83c85183b96",
             "feed": "esakal",
-            "title": "दुष्काळग्रस्त शेतकऱ्यांना मोफत धान्याची प्रतिक्षा",
+            "title": "Solapur Crime : महिलेच्या खुनात ५ वर्षे जेलमध्ये राहिलेला तरूण निर्दोष! न्यायालयाचे पोलिसांच्या तपासावर ताशेरे; बालसाक्षीदाराला काका अन्‌ पोलिसांनी शिकवून आणल्याचे उघड",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-23T23:47:23",
+            "url": "https://www.esakal.com/paschim-maharashtra/solapur/youth-jailed-for-5-years-in-womans-murder-case-acquitted-court-slams-police-investigation-after-child-witness-found-tutored-pjp78",
+            "image": "https://cf-images.assettype.com/esakal/2026-11-24/nuqdn3d3/court-.jpg",
+            "isBreaking": false,
+            "category_reason": "url"
+        },
+        {
+            "id": "05bc74b16c0a",
+            "feed": "esakal",
+            "title": "Solapur Crime : रिक्षात घालून नेले, ४ तास मारहाण, तरूण ठार; समजावून सांगूनही ऐकला नाही, पत्नीसोबत अनैतिक संबंधाच्या संशयातून चौघांनी केला तरूणाचा खून",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-23T23:39:41",
+            "url": "https://www.esakal.com/paschim-maharashtra/solapur/youth-abducted-in-rickshaw-and-beaten-to-death-over-4-hours-four-accused-murder-man-suspecting-illicit-affair-with-wife-crime-pjp78",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-23/rsqeec53/rehan-sayyad",
+            "isBreaking": false,
+            "category_reason": "url"
+        },
+        {
+            "id": "14aa4f3d51c7",
+            "feed": "esakal",
+            "title": "Pune Ringroad : पश्चिम रिंगरोडला गती; ६० टक्के काम पूर्ण; उर्वरित काम वेगात",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-23T20:49:00",
-            "url": "https://www.esakal.com/uttar-maharashtra/nashik/free-grain-for-farmers-drought-maharashtra",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-23/u8xrjokf/Sakal20Wesite20Banner20_20Nashik.jpg",
+            "published": "2026-12-23T23:31:55",
+            "url": "https://www.esakal.com/pune/western-ring-road-gains-momentum-60-percent-work-completed-remaining-construction-underway-rapidly-pjp78",
+            "image": "https://cf-images.assettype.com/esakal/2026-09-02/5fmxox38/pune-ring-road-work",
             "isBreaking": false,
             "category_reason": "feed"
         }
     ],
     "india": [
         {
-            "id": "f0b9b5982bc7",
+            "id": "293610e64fc2",
             "feed": "esakal",
-            "title": "नव्या वर्षाच्या सुरुवातीलाच नवपंचम राजयोग; 'या' ४ राशींचं नशीब पालटणार, सुरू होणार सुखाचे दिवस",
+            "title": "\"हातात ट्रॉफी पण मनात शिवराय\" त्या VIRAL VIDEOवर Yung DSAची प्रतिक्रिया ; \"ट्रॉफीपेक्षा मूर्ती मोठी\"",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-23T21:29:57",
-            "url": "https://www.esakal.com/culture-and-religion/navpancham-rajyog-2027-four-zodiac-signs-career-money-benefits-horoscope-news-spb94",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-23/ef3zfs65/Navpancham-Rajyog-2027",
+            "published": "2026-12-24T01:02:36",
+            "url": "https://www.esakal.com/premier/yung-dsa-shared-his-emotion-while-receiving-chhatrapati-shivaji-maharaj-statue-after-winning-bigg-boss-trophy-entertainment-news-kds07",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-23/77ldttsb/yung.jpg",
+            "isBreaking": false,
+            "category_reason": "url"
+        },
+        {
+            "id": "2ce1bd7680b6",
+            "feed": "esakal",
+            "title": "Tharal Tar Mag: श्वेता आहे साक्षी ? सायलीच्या हाती लागणार महत्त्वाचा पुरावा; प्रोमोने  प्रेक्षक चकित",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-23T23:56:20",
+            "url": "https://www.esakal.com/premier/star-pravah-tharal-tar-mag-sayali-find-sakshi-shikhare-documents-in-shweta-purse-whereas-arjun-saw-shweta-and-mahipat-together-entertainment-news-kds07",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-23/wg59be8b/tharal-tar-mag-5.jpg",
+            "isBreaking": false,
+            "category_reason": "url"
+        },
+        {
+            "id": "960885c15cb7",
+            "feed": "esakal",
+            "title": "Honda Alpha : होंडा कंपनीची ‘अल्फा’ नवी इलेक्ट्रिक एसयूव्ही बाजारपेठेत दाखल; चिंचवडमधील गारवे होंडा शोरूममध्ये मान्यवरांच्या उपस्थितीत लोकार्पण",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-23T23:34:13",
+            "url": "https://www.esakal.com/pimpri-chinchwad/honda-alpha-electric-suv-launch-chinchwad-garve-honda-502km-range-battery-price-features-adas-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-23/w0p43696/yuvraj-64.jpg",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "e52d5d2a1bd2",
+            "id": "fbfcb9a68abb",
             "feed": "maharashtratimes",
-            "title": "दोन ट्रकच्या मधोमध स्कूल व्हॅन अडकली; वाहनाचा चेंदामेंदा, भीषण अपघातात 2 मुलांसह तिघांचा शेवट",
+            "title": "पंचांग 24 December 2026: बुधादित्य योग, सर्वार्थ सिद्धी योग! तिथीसह पाहा शुभ मुहूर्त, योग आणि राहुकाळ",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-23T21:28:08",
-            "url": "https://maharashtratimes.com/india-news/west-bengal-3-dead-17-injured-after-school-van-mangled-in-truck-collision/articleshow/136989556.cms",
+            "published": "2026-12-23T23:16:46",
+            "url": "https://maharashtratimes.com/astro/daily-marathi-panchang/panchang-24-december-in-marathi-budhaditya-and-navam-pancham-yog-shubha-muhurta/articleshow/136987887.cms",
             "image": "",
             "isBreaking": false,
-            "category_reason": "url"
+            "category_reason": "default"
         },
         {
-            "id": "51db2de8fa18",
+            "id": "36f45ed71ad1",
             "feed": "esakal",
-            "title": "Latest Marathi News Update : श्रीरामपूरमध्ये आंदोलनाला पुन्हा हिंसक वळण!",
+            "title": "Sangvi Police : नाताळ आणि ३१ डिसेंबरसाठी पोलिसांनी हॉटेल व बार चालकांना कडक सूचना; पार्किंग, सीसीटीव्ही आणि महिला सुरक्षेचे नवे नियम",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-23T21:09:49",
-            "url": "https://www.esakal.com/desh/latest-marathi-news-live-today-23-december-2026-maratha-reservation-manoj-jarange-andolan-dr-balaji-falke-case-mumbai-crawford-market-parliament-winter-session-mpsc-examination-fda-actions-delimitation-bill-maharashtra-politics-cm-devendra-fadnavis-eknath-shinde-pm-modi-rahul-gandhi-amit-shah-sharad-pawar-gold-rate-weather-mumbai-pune-traffic-breaking-news",
-            "image": "https://cf-images.assettype.com/esakal/2026-11-05/qglr7h4m/Latest-Marathi-News-Live-Update",
+            "published": "2026-12-23T23:16:36",
+            "url": "https://www.esakal.com/pimpri-chinchwad/pimple-gurav-sangvi-police-christmas-new-year-guidelines-women-safety-traffic-management-hotel-instructions-cctv-parking-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-23/mmqrm7z3/yuvraj-63.jpg",
             "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "ba7e10ab740d",
-            "feed": "maharashtratimes",
-            "title": "Rohini hattangadi on Ranbir Kapoor: रणबीर कपूरला काय झालंय माहिती नाही,   ना ॲनिमल पाहिला ,ना 'रामायण' पाहायची इच्छा  ,रोहिणी हट्टंगडी यांनी स्पष्टच सांगितलं कारण",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": null
-            },
-            "published": "2026-12-23T21:04:33",
-            "url": "https://maharashtratimes.com/entertainment/entertainment-news/bollywood-news/rohini-hattangadi-questioned-ranbir-kapoor-film-choices-animal-and-ramayana/articleshow/136988677.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "9628804be056",
-            "feed": "esakal",
-            "title": "Christmas 2026 : सांता क्लॉज मुलांचे गिफ्ट्स पायमोज्यांमध्येच का ठेवतो? जाणून घ्या या शेकडो वर्षे जुन्या परंपरेमागची रंजक कथा",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-23T20:51:32",
-            "url": "https://www.esakal.com/desh/christmas-2026-why-santa-claus-puts-gifts-in-stockings-saint-nicholas-chimney-gold-coins-legend-1823-poem-tradition-history-vsw03",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-23/a6zd9nzo/Sakal-4.jpg",
-            "isBreaking": false,
-            "category_reason": "url"
+            "category_reason": "default"
         }
     ],
     "world": [
+        {
+            "id": "bec3dfac1740",
+            "feed": "esakal",
+            "title": "शेख हसीना यांचा मायदेशी परतण्याचा निर्णय; तारीखही ठरली! अवामी लीगच्या नेत्यांना दिले महत्त्वाचे आदेश",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-23T22:45:03",
+            "url": "https://www.esakal.com/global/sheikh-hasina-return-to-bangladesh-on-december-27-awami-league-leaders-travel-plan-spb94",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-23/164ug7zh/Sheikh-Hasina",
+            "isBreaking": false,
+            "category_reason": "url"
+        },
         {
             "id": "4cf4d38e9837",
             "feed": "maharashtratimes",
@@ -198,22 +214,6 @@
             "category_reason": "keyword"
         },
         {
-            "id": "5779ac961745",
-            "feed": "esakal",
-            "title": "Premium|Study Room : नेतान्याहू गेले, इस्रायलचे धोरण बदलेल का? सत्ताबदल आणि पश्चिम आशियाची आव्हाने",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-23T19:00:00",
-            "url": "https://www.esakal.com/premium-article/israel-election-2026-benjamin-netanyahu-gadi-eisenkot-government-likud-party-knesset-coalition-politics-minority-government-west-asia-amp17",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-23/arz7lhk6/Abhi-2026-12-23T133215.415.jpg",
-            "isBreaking": false,
-            "category_reason": "keyword"
-        },
-        {
             "id": "19ee14eb32f4",
             "feed": "maharashtratimes",
             "title": "डोळ्यांशिवायही पाहता येणार जग, इलॉन मस्क यांची जादूई चिप तयार; आता फक्त एका सहीची प्रतीक्षा",
@@ -230,23 +230,55 @@
             "category_reason": "keyword"
         },
         {
-            "id": "4387c9f7a99f",
+            "id": "5779ac961745",
+            "feed": "esakal",
+            "title": "Premium|Study Room : नेतान्याहू गेले, इस्रायलचे धोरण बदलेल का? सत्ताबदल आणि पश्चिम आशियाची आव्हाने",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-23T19:00:00",
+            "url": "https://www.esakal.com/premium-article/israel-election-2026-benjamin-netanyahu-gadi-eisenkot-government-likud-party-knesset-coalition-politics-minority-government-west-asia-amp17",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-23/arz7lhk6/Abhi-2026-12-23T133215.415.jpg",
+            "isBreaking": false,
+            "category_reason": "keyword"
+        }
+    ],
+    "sports": [
+        {
+            "id": "a4a54ab45c53",
+            "feed": "lokmat",
+            "title": "क्रिकेटच्या मैदानातून थेट 'हॉटनेस'च्या पटांगणात... शेफाली बग्गाच्या 'कातिल' अदांनी चाहते 'क्लीन बोल्ड' (PHOTOS)",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": null
+            },
+            "published": "2026-12-23T23:59:12",
+            "url": "https://www.lokmat.com/filmy/photos/television/shefali-bagga-killer-look-hot-photos-bold-revealing-intimate-pics-sports-presenter-cricket-ground-to-beach-beauty-see-pics-a747/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/shefali-bagga-2312-main_2026121845628.jpg",
+            "isBreaking": false,
+            "category_reason": "keyword"
+        },
+        {
+            "id": "1988d941907b",
             "feed": "maharashtratimes",
-            "title": "चीनची नदी आटताच सापडली हजारो नाणी, गोळा करण्यासाठी  नागरिकांची झुंबड, सरकारकडून गंभीर इशारा",
+            "title": "IND vs SL : टीम इंडियाचं मिशन मालिका, श्रीलंकेसाठी 'करो या मरो' स्थिती, कटकमधील कामगिरी कशी?",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
-                "category": "world"
+                "category": "sports"
             },
-            "published": "2026-12-23T18:22:18",
-            "url": "https://maharashtratimes.com/international/international-news/china-river-thousands-of-1300-year-old-coin-discovered-government-warning-to-people/articleshow/136983987.cms",
+            "published": "2026-12-23T22:11:26",
+            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/ind-vs-sl-2nd-t20i-team-india-set-to-named-series-do-or-die-for-sri-lanka-see-stats-at-cuttack/articleshow/136990695.cms",
             "image": "",
             "isBreaking": false,
             "category_reason": "feed"
-        }
-    ],
-    "sports": [
+        },
         {
             "id": "9e0f1d07092e",
             "feed": "lokmat",
@@ -262,41 +294,25 @@
             "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/shreyas-iyer-2312_2026121845613.jpg",
             "isBreaking": false,
             "category_reason": "feed"
-        },
+        }
+    ],
+    "business": [
         {
-            "id": "fc7e9c4e54bc",
+            "id": "674d5d7ff1e7",
             "feed": "maharashtratimes",
-            "title": "Rohit Sharma 2026 मधील 'सिक्सर किंग', वनडेत सर्वाधिक षटकार लगावणारे 5 फलंदाज, विराट कितव्या स्थानी?",
+            "title": "तंत्रज्ञानाचे वेड! AI साठी सोडली 60 लाख पगाराची नोकरी, वयस्करांना दिले आधुनिकतेचे धडे; कोण आहेत Nate Herk?",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
-                "category": "sports"
+                "category": "business"
             },
-            "published": "2026-12-23T20:05:16",
-            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/top-5-batters-who-smashed-most-odi-sixes-in-2026-rohit-sharma-no-1-spot-see-other-batters-stats/articleshow/136987352.cms",
+            "published": "2026-12-23T21:53:42",
+            "url": "https://maharashtratimes.com/business/business-news/nathan-herkelman-profile-story-of-nate-herk-left-job-at-goldman-sachs-to-teach-ai-to-40-65-age-group-people/articleshow/136990203.cms",
             "image": "",
             "isBreaking": false,
             "category_reason": "feed"
         },
-        {
-            "id": "8241faaf859e",
-            "feed": "lokmat",
-            "title": "IND vs SL: सामना जिंकला, नाबाद राहिला, पण ICCने दिला मोठा दणका! नमन धीरवर कारवाई",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "sports"
-            },
-            "published": "2026-12-23T18:50:03",
-            "url": "https://www.lokmat.com/cricket/news/india-player-naman-dhir-fined-15-per-cent-match-fee-for-breaching-icc-code-of-conduct-ind-vs-sl-1st-t20-a747/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/naman-dhir-icc-2312_2026121845532.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        }
-    ],
-    "business": [
         {
             "id": "e1968f148064",
             "feed": "lokmat",
@@ -326,22 +342,6 @@
             "published": "2026-12-23T19:35:01",
             "url": "https://www.lokmat.com/agriculture/agri-business/dairy/important-advice-for-livestock-farmers-take-these-two-measures-to-prevent-animal-milk-loss-in-cold-a993/",
             "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/duhd-du_2026121845527.jpeg",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "2784568794fb",
-            "feed": "maharashtratimes",
-            "title": "Maharashtra Draught Relief: केंद्राकडे 30,221 कोटींची मागणी; 316 पैकी 304 तालुक्यांचीच यादी,मदत कधी?",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": null
-            },
-            "published": "2026-12-23T19:27:03",
-            "url": "https://maharashtratimes.com/agriculture/maharashtra-drought-relief-30221-crore-316-talukas-304-talukas/videoshow/136986510.cms",
-            "image": "",
             "isBreaking": false,
             "category_reason": "url"
         }
