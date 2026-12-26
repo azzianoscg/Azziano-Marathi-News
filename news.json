@@ -1,6 +1,38 @@
 {
-    "lastUpdated": "27-12-2026 | 12:42 AM IST",
+    "lastUpdated": "27-12-2026 | 04:43 AM IST",
     "maharashtra": [
+        {
+            "id": "6c0c5be1a7f3",
+            "feed": "lokmat",
+            "title": "पुणे पब पार्किंगबाहेर गोळीबारामागे बिश्नोई टोळीचा हात? पोलिस आयुक्त अमितेश कुमार म्हणाले...",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-27T00:43:05",
+            "url": "https://www.lokmat.com/pune/pune-firing-at-ballr-pub-parking-lot-police-commissioner-amitesh-kumar-gives-updates-a747/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/amitesh-kumar-pune-2712n_2026121847288.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "9c59d49d1b23",
+            "feed": "esakal",
+            "title": "३९ व्या महाराष्ट्र पक्षिमित्र संमेलनाचे उद्घाटन;  राज्यभरातील पक्षीप्रेमींचा सहभाग",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-27T00:15:42",
+            "url": "https://www.esakal.com/uttar-maharashtra/nashik/maharashtra-bird-friends-conference-nature-protection",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-26/qbr8gd9m/Sakal20Wesite20Banner20_20Nashik.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
         {
             "id": "81e8a51b7f2c",
             "feed": "lokmat",
@@ -48,41 +80,57 @@
             "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/accident-2612_2026121847282.jpg",
             "isBreaking": false,
             "category_reason": "feed"
-        },
+        }
+    ],
+    "india": [
         {
-            "id": "e982620e5d85",
+            "id": "51f40bd01519",
             "feed": "esakal",
-            "title": "Black Film Fine : वाहनांना काळी फिल्म लावणाऱ्यांनो सावधान! पोलिसांची कडक भूमिका, नियम न पाळल्यास दंडात्मक कारवाईला सामोरे जावे लागणार.",
+            "title": "वृश्चिक साप्ताहिक राशिभविष्य (२७ डिसेंबर २०२६ ते २ जानेवारी २०२७) : बुद्धिकौशल्यातून मोठा लाभ; परदेशात करिअरची संधी, नववर्षात आनंदाची मेजवानी!",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
-                "category": "maharashtra"
+                "category": null
             },
-            "published": "2026-12-26T23:36:05",
-            "url": "https://www.esakal.com/pune/pimpri-chinchwad-traffic-police-action-against-39325-vehicles-black-film-tinted-glass-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-26/o7y9l0yz/yuvraj-2026-12-26T233237.091.jpg",
+            "published": "2026-12-27T04:15:00",
+            "url": "https://www.esakal.com/horoscope/scorpio-weekly-horoscope-27-december-2026-to-2-january-2027-big-gains-through-intelligence-career-opportunities-abroad-a-feast-of-joy-in-the-new-year-pjp78",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-25/k5a1klsq/Scorpio-zodiac-sign-27-December-to-2-january",
             "isBreaking": false,
-            "category_reason": "feed"
+            "category_reason": "default"
         },
         {
-            "id": "639da9668a4f",
+            "id": "22d556d844ab",
             "feed": "maharashtratimes",
-            "title": "Pune Firing : पुण्यात पुन्हा गोळीबाराची घटना, बॉलर पबच्या पार्किंगमध्ये राडा, एक जण जखमी झाल्याची माहिती",
+            "title": "अंकभविष्य 27 December 2026: मूलांक 1, 5, 8 आर्थिक लाभ, खुषखबर मिळण्याचे योग! जाणून घ्या,अंकशास्त्रानुसार तुमचे राशिभविष्य",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
-                "category": "maharashtra"
+                "category": null
             },
-            "published": "2026-12-26T23:13:59",
-            "url": "https://maharashtratimes.com/maharashtra/pune-news/firing-at-baller-pub-parking-lot-in-pune-young-man-injured-yerawada-police-investigate/articleshow/137067702.cms",
+            "published": "2026-12-27T04:00:00",
+            "url": "https://maharashtratimes.com/astro/numerology/numerology-horoscope-27-december-budhadity-yog-daily-astrology-ank-bhavishya/articleshow/137070485.cms",
             "image": "",
             "isBreaking": false,
-            "category_reason": "feed"
-        }
-    ],
-    "india": [
+            "category_reason": "default"
+        },
+        {
+            "id": "0d7dd32c973d",
+            "feed": "esakal",
+            "title": "मीन साप्ताहिक राशिभविष्य (२७ डिसेंबर २०२६ ते २ जानेवारी २०२७) : नववर्षात तरुणांचा भाग्योदय; नोकरीत वरिष्ठांकडून मिळणार मोठे कौतुक!",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-27T03:30:00",
+            "url": "https://www.esakal.com/horoscope/pisces-weekly-horoscope-27-december-2026-to-2-january-2027-youths-fortune-rises-in-the-new-year-big-praise-from-seniors-at-work-pjp78",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-25/m6w04qu1/Pisces-zodiac-sign-27-December-to-2-january",
+            "isBreaking": false,
+            "category_reason": "default"
+        },
         {
             "id": "434a38b1db56",
             "feed": "lokmat",
@@ -112,54 +160,6 @@
             "published": "2026-12-27T00:02:21",
             "url": "https://maharashtratimes.com/astro/daily-marathi-panchang/panchang-27-december-in-marathi-budhaditya-yog-shubha-muhurta/articleshow/137067306.cms",
             "image": "",
-            "isBreaking": false,
-            "category_reason": "default"
-        },
-        {
-            "id": "656ed2ef7c8a",
-            "feed": "esakal",
-            "title": "PCMC : दहा महिन्यांत अठराशेहून अधिक ठराव; पिंपरी-चिंचवड महापालिकेत पाणीपुरवठा, कर्जउभारणी आणि स्वच्छता निविदेचे मुद्दे गाजले.",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-26T23:25:36",
-            "url": "https://www.esakal.com/pimpri-chinchwad/pcmc-1800-resolutions-10-months-water-supply-loan-indrayani-river-sanitation-tender-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-03-26/svwtge6u/PCMC",
-            "isBreaking": false,
-            "category_reason": "default"
-        },
-        {
-            "id": "9b89f849f200",
-            "feed": "maharashtratimes",
-            "title": "आजचे राशिभविष्य 27 डिसेंबर 2026 : बुधादित्य योगाचा शुभ संयोग देणार या राशींना फायदा,करिअरमध्ये नव्या संधी! पहा आजचे राशिभविष्य काय सांगते?",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": null
-            },
-            "published": "2026-12-26T22:40:00",
-            "url": "https://maharashtratimes.com/astro/daily-rashi-bhavishya/todays-horoscope-27-december-2026-aajache-dainik-rashi-bhavishya-daily-prediction/articleshow/137063265.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "default"
-        },
-        {
-            "id": "e67f5caae6d0",
-            "feed": "esakal",
-            "title": "सूर्याच्या धनु राशीतील प्रवेशामुळे ४ राशींचं टेन्शन वाढणार; नोकरीत अडचणी, खर्चात वाढ अन् नात्यांत दुरावा येण्याची शक्यता",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-26T22:06:20",
-            "url": "https://www.esakal.com/culture-and-religion/sun-transit-sagittarius-2027-four-zodiac-signs-face-challenges-horoscope-prediction-spb94",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-26/s8709da7/Sun-Transit-Horoscope",
             "isBreaking": false,
             "category_reason": "default"
         }
@@ -298,52 +298,52 @@
     ],
     "business": [
         {
-            "id": "ef2d8898c040",
-            "feed": "lokmat",
-            "title": "द्राक्षवेलींच्या मुळांतील रूट कॉयलिंगची समस्या, याची प्रमुख कारणे, नवीन लागवडीवेळी घ्यावयाची खबरदारी",
+            "id": "d99ef8343bd1",
+            "feed": "esakal",
+            "title": "तूळ साप्ताहिक राशिभविष्य (२७ डिसेंबर २०२६ ते २ जानेवारी २०२७) : नववर्षाची सुरुवात यशाच्या बातमीने! व्यवसायात मोठी झेप घेण्याची संधी",
             "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-26T20:55:01",
-            "url": "https://www.lokmat.com/agriculture/smart-farming/root-coiling-problem-in-grapevines-its-main-causes-precautions-to-be-taken-during-new-planting-a993/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/draksh-veli-2_2026121847272.jpeg",
+            "published": "2026-12-27T04:30:00",
+            "url": "https://www.esakal.com/horoscope/libra-weekly-horoscope-27-december-2026-to-2-january-2027-new-year-begins-with-news-of-success-opportunity-to-take-a-big-leap-in-business-pjp78",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-25/j5yny8z2/libra-zodiac-sign-27-December-to-2-january",
             "isBreaking": false,
-            "category_reason": "url"
+            "category_reason": "keyword"
         },
         {
-            "id": "d1893ec41003",
-            "feed": "lokmat",
-            "title": "Soyabean Market : राज्यात 24 हजार 564 क्विंटल सोयाबीनची आवक, कुठल्या मार्केटमध्ये सर्वाधिक भाव मिळाला?",
+            "id": "7f1cd3a69415",
+            "feed": "esakal",
+            "title": "धनु साप्ताहिक राशिभविष्य (२७ डिसेंबर २०२६ ते २ जानेवारी २०२७) : नववर्षात नोकरी-व्यवसायात प्रगतीचे संकेत; १ आणि २ जानेवारी ठरणार खास!",
             "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-26T20:50:01",
-            "url": "https://www.lokmat.com/agriculture/market-yard/soyabean-market-24-thousand-564-quintals-of-soybeans-arrived-in-markets-see-todays-soyabin-market-prices-a993/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/oya-oil_2026121847269.jpeg",
+            "published": "2026-12-27T04:00:00",
+            "url": "https://www.esakal.com/horoscope/sagittarius-weekly-horoscope-27-december-2026-to-2-january-2027-signs-of-progress-in-job-and-business-in-the-new-year-january-1-and-2-will-be-special-pjp78",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-25/080wgign/Sagittarius-zodiac-sign-27-December-to-2-january",
             "isBreaking": false,
-            "category_reason": "url"
+            "category_reason": "keyword"
         },
         {
-            "id": "280c2c908552",
-            "feed": "lokmat",
-            "title": "वाहनचालकांचे टेन्शन वाढणार, महामार्गावरील टोल ६% वाढणार? खिशाला लागू शकते मोठी कात्री!",
+            "id": "a7fff405ce6b",
+            "feed": "esakal",
+            "title": "कुंभ साप्ताहिक राशिभविष्य (२७ डिसेंबर २०२६ ते २ जानेवारी २०२७) : नववर्षात व्यवसायातून मोठा आर्थिक लाभ; रखडलेली सरकारी कामेही मार्गी लागणार!",
             "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "business"
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
             },
-            "published": "2026-12-26T20:13:27",
-            "url": "https://www.lokmat.com/photos/business/will-the-tension-of-drivers-increase-will-the-toll-on-the-highway-increase-by-6-it-may-hit-your-pocket-hard-a653/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/highway-toll-hike-april-2027_2026121847256.jpg",
+            "published": "2026-12-27T03:45:00",
+            "url": "https://www.esakal.com/horoscope/aquarius-weekly-horoscope-27-december-2026-to-2-january-2027-big-financial-gains-from-business-in-the-new-year-stalled-government-work-will-also-get-back-on-track-pjp78-2",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-25/0tls7104/Aquarius-zodiac-sign-27-December-to-2-january",
             "isBreaking": false,
-            "category_reason": "feed"
+            "category_reason": "keyword"
         }
     ]
 }
