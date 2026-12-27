@@ -1,167 +1,167 @@
 {
-    "lastUpdated": "27-12-2026 | 10:41 PM IST",
+    "lastUpdated": "28-12-2026 | 03:11 AM IST",
     "maharashtra": [
         {
-            "id": "2fc94a0f4627",
+            "id": "48a3c48ea3b7",
+            "feed": "maharashtratimes",
+            "title": "Chhatrapati Sambhajinagar : तापमान घटले, आरोग्य बिघडले, शहरवासीयांमध्ये सर्दी, खोकला, तापासह श्वसनविकार बळावले; मुले, वृद्ध अधिक त्रस्त",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-27T23:36:59",
+            "url": "https://maharashtratimes.com/maharashtra/aurangabad/cold-wave-triggers-rise-in-respiratory-illnesses-in-chhatrapati-sambhajinagar/articleshow/137088099.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "c71e0762279e",
             "feed": "esakal",
-            "title": "Respiratory Issues Pune : श्वसनाच्या त्रासाकडे नको दुर्लक्ष! धूलिकण आणि वाढत्या प्रदूषणामुळे पुणेकर हैराण; रुग्णसंख्येत मोठी वाढ",
+            "title": "Rajgad Dam Protest : काळूबाई देवीची यात्रा रद्द! २५ टीएमसी धरणाच्या निषेधार्थ भागीनघर व करंजावणे ग्रामस्थांचा तीव्र संताप",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-27T22:29:46",
-            "url": "https://www.esakal.com/pune/pune-air-pollution-respiratory-issues-dust-allergy-ent-warning-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-27/80dxzi9i/yuvraj-2026-12-27T222842.451.jpg",
+            "published": "2026-12-27T23:24:07",
+            "url": "https://www.esakal.com/pune/rajgad-bhaginghar-kalubai-devi-yatra-cancelled-bhor-dam-protest-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-27/p0dr28jd/yuvraj-2026-12-27T232327.854.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "0871a5c7df58",
+            "id": "e473ef59da8e",
             "feed": "lokmat",
-            "title": "\"जरांगे पाटील आणि आमच्यात कोणताही वाद नाही\"; गैरसमज दूर झाल्याचे म्हणत विखे पाटलांची मोठी प्रतिक्रिया",
+            "title": "सिंहगड रस्त्यावर पोलिस असल्याचे सांगून धाराशिवच्या शिक्षकाला लुटले; एक्साईजच्या PSI सह चौघे अटकेत",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-27T22:23:55",
-            "url": "https://www.lokmat.com/ahilyanagar/no-personal-dispute-with-jarange-patil-committed-to-fulfilling-maratha-quota-demands-says-radhakrishna-vikhe-patil-a1001/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/manoj-jarange-patek-1_2026121846368.jpg",
+            "published": "2026-12-27T23:14:23",
+            "url": "https://www.lokmat.com/pune/dharashiv-teacher-robbed-on-sinhagad-road-by-claiming-to-be-a-policeman-four-arrested-including-excise-psi-a1014-c1001/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/nagpur-police-news_2026091777479.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "bf4a39b81b3e",
+            "id": "f4c8a1f31239",
             "feed": "esakal",
-            "title": "Dowry Harassment : यवतमाळमध्ये हुंड्यासाठी विवाहितेचा छळ; पतीसह सासरच्या मंडळींवर गुन्हा, समेट अपयशी ठरल्यानंतर कारवाई",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-27T22:19:06",
-            "url": "https://www.esakal.com/vidarbha/yavatmal-dowry-harassment-case-avdhootwadi-police-10-lakh-demand-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-04-06/teldlj0m/marathi-news-prashant-patil-2026-04-06T083829.012.jpg",
-            "isBreaking": false,
-            "category_reason": "url"
-        },
-        {
-            "id": "361fc384aae1",
-            "feed": "lokmat",
-            "title": "वेगात कार चालवून महिलेचा बळी घेणारी महिला बँक अधिकारी गजाआड; एक दिवसाची पोलिस कोठडी",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-27T22:17:48",
-            "url": "https://www.lokmat.com/nagpur/nagpur-female-bank-officer-who-killed-woman-by-speeding-in-car-arrested-a877-c1001/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/maharashtra-police-api-to-pi-promotion-list-2-26_2026121832832.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "c3a446b375ad",
-            "feed": "esakal",
-            "title": "नांदूरमधमेश्वरात दुर्मिळ\n‘रेषाळ गवती वटवट्या",
+            "title": "पान-१ साठी पिंपळगाव बाजार समिती अविश्वास ठराव",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-27T22:14:29",
-            "url": "https://www.esakal.com/uttar-maharashtra/nashik/striated-grassbird-nandur-madhmeshwar",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-27/gtvx16dw/Sakal20Wesite20Banner20_20Nashik.jpg",
+            "published": "2026-12-27T23:14:14",
+            "url": "https://www.esakal.com/uttar-maharashtra/nashik/dilip-bankar-no-confidence-pimpalgaon",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-27/lpls89r2/Sakal20Wesite20Banner20_20Nashik.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "d33aceb20a2f",
+            "feed": "esakal",
+            "title": "मागोवा २०२६ : आदिवासी विकास विभाग",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-27T23:09:24",
+            "url": "https://www.esakal.com/uttar-maharashtra/nashik/tribal-school-protests",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-27/vwbiax01/Sakal20Wesite20Banner20_20Nashik.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         }
     ],
     "india": [
         {
-            "id": "a7098b85ab52",
-            "feed": "esakal",
-            "title": "Latest Marathi News Update : दिवसभरात देश-विदेशात काय घडलं? वाचा एका क्लिकवर...",
+            "id": "747d2bf3fd73",
+            "feed": "maharashtratimes",
+            "title": "आर्थिक राशिभविष्य 28 डिसेंबर 2026: तुळला व्यवसायात लाभ! धनुसाठी नशिबाची साथ! तुमची राशी काय सांगते? पाहा, तुमचे राशिभविष्य",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-27T22:08:22",
-            "url": "https://www.esakal.com/desh/latest-marathi-news-live-today-27-december-2026-maratha-reservation-manoj-jarange-andolan-radhakrishna-vikhepatil-dr-balaji-phalke-case-winter-session-maharashtra-drought-weather-update-fda-actions-sugarcane-agitation-cm-devendra-fadnavis-eknath-shinde-pm-modi-rahul-gandhi-amit-shah-sharad-pawar-gold-rate-weather-mumbai-pune-traffic-breaking-news",
-            "image": "https://cf-images.assettype.com/esakal/2026-11-05/qglr7h4m/Latest-Marathi-News-Live-Update",
+            "published": "2026-12-27T23:34:00",
+            "url": "https://maharashtratimes.com/astro/financial-horoscope/today-financial-money-horoscope-28-december-astrology-gajkesari-yog-aarthik-rashi-bhavishya-in-marathi/articleshow/137087160.cms",
+            "image": "",
             "isBreaking": false,
-            "category_reason": "url"
+            "category_reason": "default"
         },
         {
-            "id": "c05f33a68a84",
+            "id": "6f5fbac0ada9",
             "feed": "lokmat",
-            "title": "Cooking Tips: पदार्थ बिघडतात, अळणी होतात? कोणत्या वेळी थंड- गरम पाणी घालावं, ७ टिप्स- जेवण होईल रुचकर",
+            "title": "जेवताना घश्यात घास अडकला तर काय करावं? लगेच पाणी पिणं योग्य की चुकीचं, पाहा",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": null
             },
-            "published": "2026-12-27T22:00:02",
-            "url": "https://www.lokmat.com/sakhi/photos/food/when-to-add-hot-water-or-cold-water-while-cooking-should-you-add-hot-or-cold-water-to-vegetables-while-cooking-a1011/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/cooking-tips-for-adding-water-at-the-right-time_2026121847610.jpeg",
+            "published": "2026-12-27T23:32:13",
+            "url": "https://www.lokmat.com/sakhi/health/lifestyle-diseases/what-to-do-first-if-food-gets-stuck-in-throat-is-it-right-or-wrong-to-drink-water-a648/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/whatsapp-image-2026-12-27-at-5.14.01-pm_2026121847669.jpeg",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "3436d855a877",
+            "id": "e31afb6c7a5d",
+            "feed": "maharashtratimes",
+            "title": "आजचे राशिभविष्य 28 डिसेंबर 2026 : 'या' राशींना मिळणार ग्रहस्थितीची साथ तर यांच्यासाठी पैशांची होणार बरकत! पहा आजचे राशिभविष्य काय सांगते?",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": null
+            },
+            "published": "2026-12-27T23:12:00",
+            "url": "https://maharashtratimes.com/astro/daily-rashi-bhavishya/todays-horoscope-28-december-2026-aajache-dainik-rashi-bhavishya-daily-prediction/articleshow/137063920.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "default"
+        },
+        {
+            "id": "bb1c80cea918",
+            "feed": "esakal",
+            "title": "Illegal Rooftop Restaurants PCMC : नववर्ष स्वागताची तयारी; सुरक्षेचा प्रश्न ऐरणीवर, पिंपरी चिंचवडमधील अनधिकृत रूफटॉप हॉटेल्स सुसाट",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-27T23:08:51",
+            "url": "https://www.esakal.com/pimpri-chinchwad/pimpri-chinchwad-illegal-rooftop-hotels-new-year-safety-fire-audit-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-27/ezxa8pvy/yuvraj-2026-12-27T230808.876.jpg",
+            "isBreaking": false,
+            "category_reason": "default"
+        },
+        {
+            "id": "45a4a69f7eac",
             "feed": "lokmat",
-            "title": "अमेरिकेच्या राष्ट्राध्यक्षपदाची निवडणूक लढवली, आता भारतात अटक! कोण आहे डोनाल्ड ट्रम्प यांचा कट्टर विरोधक?",
+            "title": "“बोलताना सांभाळून बोला”; मेधा कुलकर्णींशी वाद घालणाऱ्या करवरियांना भाजपने दिली तंबी",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": "india"
             },
-            "published": "2026-12-27T21:58:57",
-            "url": "https://www.lokmat.com/national/former-us-presidential-candidate-lucifer-everylove-re-arrested-after-5-hour-search-following-escape-from-police-custody-in-tamil-nadu-a1001/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/lucifer-everylove_2026121847686.jpg",
+            "published": "2026-12-27T22:56:46",
+            "url": "https://www.lokmat.com/national/bjp-summons-former-mla-udaybhan-karwariya-over-reservation-free-india-remark-and-spat-with-mp-medha-kulkarni-a1001/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/udaybhan-karwariya-medha-kulkarni_2026121847692.jpg",
             "isBreaking": false,
             "category_reason": "feed"
-        },
-        {
-            "id": "d99e79817a74",
-            "feed": "esakal",
-            "title": "PCMC Flood Lines : नद्यांच्या पूररेषा नव्याने ठरणार; राज्य सरकारकडून समिती नियुक्त, मुळा, पवना, इंद्रायणीला मिळणार नवी दिशा",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-27T21:31:12",
-            "url": "https://www.esakal.com/pimpri-chinchwad/pimpri-chinchwad-mula-pavana-indrayani-river-flood-line-resurvey-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-27/hyr2f1tw/yuvraj-2026-12-27T212654.117.jpg",
-            "isBreaking": false,
-            "category_reason": "default"
-        },
-        {
-            "id": "7155430949e6",
-            "feed": "esakal",
-            "title": "Lucifer Everlever : अमेरिकेच्या राष्ट्राध्यक्षपदाची निवडणूक लढवलेल्या उमेदवाराला भारतात अटक, नेपाळमार्गे देशात घुसला अन्... नेमकं प्रकरण काय?",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2026-12-27T21:11:27",
-            "url": "https://www.esakal.com/desh/lucifer-everlever-trump-2024-presidential-candidate-rearrested-tamil-nadu-police-escape-drone-cctv-cuddalore-kallakurichi-ymk86",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-27/m3g2a0b7/Lucifer-Everlever-.jpg",
-            "isBreaking": false,
-            "category_reason": "url"
         }
     ],
     "world": [
@@ -180,86 +180,54 @@
             "image": "https://cf-images.assettype.com/esakal/2026-12-27/ut548hco/Worlds-First-New-Year-Fireworks.jpg",
             "isBreaking": false,
             "category_reason": "keyword"
-        },
-        {
-            "id": "ad08d977d065",
-            "feed": "lokmat",
-            "title": "Year Ender 2026 :'धुरंधर' पासून 'रामायण' पर्यंत! २०२६ मध्ये 'या' चित्रपटांनी बॉक्स ऑफिसवर घातला धुमाकूळ",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-27T16:55:45",
-            "url": "https://www.lokmat.com/filmy/photos/bollywood/dhurandhar-to-ramayana-2026-highest-grossing-films-shatter-global-box-office-records-a991/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/2026-blockbuster-movie_2026121847566.jpg",
-            "isBreaking": false,
-            "category_reason": "keyword"
-        },
-        {
-            "id": "0b2759f4e036",
-            "feed": "maharashtratimes",
-            "title": "भारतीय मालगाड्या रोखल्या, 200 नेत्यांची गुप्त बैठक, 48 तास लॉकडाऊन; बांगलादेशात घडामोडींना वेग",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": "world"
-            },
-            "published": "2026-12-26T18:07:48",
-            "url": "https://maharashtratimes.com/international/international-news/sheikh-hasina-to-return-bangladesh-awami-league-leaders-meeting-in-kolkata-heavy-security-on-border/articleshow/137062081.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "feed"
         }
     ],
     "sports": [
         {
-            "id": "af9614a88b67",
+            "id": "4184cf4a6467",
             "feed": "esakal",
-            "title": "IND vs SL, 3rd T20I: भारतीय संघाने केला वर्षाचा शेवट गोड! पुण्यात रोमांचक विजय मिळवत श्रीलंकेला दिला व्हाईटवॉश",
+            "title": "IND vs SL, T20I: पुण्यात १७ धावांनी भारताचा श्रीलंकेवर थरारक विजय अन् झाले ३ मोठे विश्वविक्रम",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": "sports"
             },
-            "published": "2026-12-27T22:39:17",
-            "url": "https://www.esakal.com/krida/cricket/india-beats-sri-lanka-17runs-pune-seals-3-0-t20i-series-sweep-dasun-shanaka-psk96",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-27/fn8c80mo/India-vs-Sri-Lanka-3rd-T20I-1.jpg",
+            "published": "2026-12-28T00:04:16",
+            "url": "https://www.esakal.com/krida/cricket/india-t20i-world-records-2026-29-wins-439-sixes-five-250-plus-totals-ind-vs-sl-pune-psk96",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-27/7gvav4lp/India-vs-Sri-Lanka-3rd-T20I-2.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "e0000664be18",
-            "feed": "esakal",
-            "title": "Vijay Hazare Trophy: १८ सिक्स अन् १९६ धावा! पंजाबच्या कर्णधाराने तीन दिवसाच मोडला वर्ल्ड रेकॉर्ड, ऋतुराज गायकवाडलाही टाकलं मागे",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": "sports"
-            },
-            "published": "2026-12-27T22:23:18",
-            "url": "https://www.esakal.com/krida/cricket/uday-saharan-196-runs-18-sixes-record-vijay-hazare-trophy2026-27-punjab-vs-goa-psk96",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-27/r0ajxyky/Uday-Saharan.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "890b5f3e977d",
+            "id": "40d8e4fb212d",
             "feed": "maharashtratimes",
-            "title": "IND vs SL : तिलक वर्माचं फायर अर्धशतक, रोहित-विराटला पछाडलं, उपकर्णधार अशी कामगिरी करणारा पहिलाच भारतीय",
+            "title": "IND vs SL : \"मॅच झाल्यावर वैभवला फोन करून एक गोष्ट विचारणार\", भारताला वर्ल्ड कप जिंकवून देणाऱ्या कॅप्टनची पोस्ट व्हायरल",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
                 "category": "sports"
             },
-            "published": "2026-12-27T22:18:06",
-            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/tilak-varma-became-1st-indian-and-overall-4th-youngest-batter-to-completed-2-thousand-in-t20i-runs-ind-vs-sl-3rd-match/articleshow/137086905.cms",
+            "published": "2026-12-28T00:02:15",
+            "url": "https://maharashtratimes.com/sports/cricket/cricket-news/ind-vs-sl-3rd-t20-former-captain-suryakumar-yadav-post-on-vaibhav-suryavanshi-during-match/articleshow/137089618.cms",
             "image": "",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "54454d9c0d75",
+            "feed": "lokmat",
+            "title": "IND vs SL : 'हा फक्त ट्रेलर, पिक्चर अजून बाकी!' सामनावीर पुरस्कार मिळाल्यानंतर वैभव सूर्यवंशी काय म्हणाला?",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "sports"
+            },
+            "published": "2026-12-27T23:41:07",
+            "url": "https://www.lokmat.com/cricket/news/ind-vs-sl-3rd-t20i-vaibhav-suryavanshi-wins-player-of-the-match-award-in-indias-final-match-of-2026-a1004/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/ind-vs-sl-3rd-t20i-vaibhav-suryavanshi-wins-player-of-the-match-award-m_2026121847694.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         }
