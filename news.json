@@ -1,170 +1,186 @@
 {
-    "lastUpdated": "28-12-2026 | 03:11 AM IST",
+    "lastUpdated": "28-12-2026 | 07:19 AM IST",
     "maharashtra": [
         {
-            "id": "48a3c48ea3b7",
-            "feed": "maharashtratimes",
-            "title": "Chhatrapati Sambhajinagar : तापमान घटले, आरोग्य बिघडले, शहरवासीयांमध्ये सर्दी, खोकला, तापासह श्वसनविकार बळावले; मुले, वृद्ध अधिक त्रस्त",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": "maharashtra"
-            },
-            "published": "2026-12-27T23:36:59",
-            "url": "https://maharashtratimes.com/maharashtra/aurangabad/cold-wave-triggers-rise-in-respiratory-illnesses-in-chhatrapati-sambhajinagar/articleshow/137088099.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "c71e0762279e",
+            "id": "659a647f5eee",
             "feed": "esakal",
-            "title": "Rajgad Dam Protest : काळूबाई देवीची यात्रा रद्द! २५ टीएमसी धरणाच्या निषेधार्थ भागीनघर व करंजावणे ग्रामस्थांचा तीव्र संताप",
+            "title": "सायबर सुरक्षा : म्यूल खात्यांचे महाजाल",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
-                "category": "maharashtra"
+                "category": null
             },
-            "published": "2026-12-27T23:24:07",
-            "url": "https://www.esakal.com/pune/rajgad-bhaginghar-kalubai-devi-yatra-cancelled-bhor-dam-protest-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-27/p0dr28jd/yuvraj-2026-12-27T232327.854.jpg",
+            "published": "2026-12-28T06:59:00",
+            "url": "https://www.esakal.com/sakal-money/cyber-security-mule-accounts-network-bank-of-maharashtra-fraud-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-27/xruq51n7/yuvraj-2026-12-27T200441.645.jpg",
             "isBreaking": false,
-            "category_reason": "feed"
+            "category_reason": "keyword"
         },
         {
-            "id": "e473ef59da8e",
+            "id": "a4419e982b9a",
             "feed": "lokmat",
-            "title": "सिंहगड रस्त्यावर पोलिस असल्याचे सांगून धाराशिवच्या शिक्षकाला लुटले; एक्साईजच्या PSI सह चौघे अटकेत",
+            "title": "‘लोकमत’चे संचालक अशोक जैन कालवश; आधारस्तंभ हरवला! ५ दशकांपासून ‘लोकमत’च्या विकासात मोलाचे योगदान",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-27T23:14:23",
-            "url": "https://www.lokmat.com/pune/dharashiv-teacher-robbed-on-sinhagad-road-by-claiming-to-be-a-policeman-four-arrested-including-excise-psi-a1014-c1001/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/nagpur-police-news_2026091777479.jpg",
+            "published": "2026-12-28T06:39:24",
+            "url": "https://www.lokmat.com/nagpur/lokmat-director-ashok-jain-passes-away-the-pillar-of-support-has-been-lost-valuable-contribution-to-the-development-of-lokmat-for-5-decades-a941/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/nagpur-ashok-jain_2026121847722.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "f4c8a1f31239",
-            "feed": "esakal",
-            "title": "पान-१ साठी पिंपळगाव बाजार समिती अविश्वास ठराव",
+            "id": "81bdf9d5bcb4",
+            "feed": "lokmat",
+            "title": "मुंबई-दिल्ली रेल्वे मार्गाला ‘कवच ४.०’चे सुरक्षा कवच; ‘प.रे.’चा मार्ग सुरक्षित, पुढील वर्षी दर दाेन मिनिटांत लोकल धावणार",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-27T23:14:14",
-            "url": "https://www.esakal.com/uttar-maharashtra/nashik/dilip-bankar-no-confidence-pimpalgaon",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-27/lpls89r2/Sakal20Wesite20Banner20_20Nashik.jpg",
+            "published": "2026-12-28T06:27:46",
+            "url": "https://www.lokmat.com/mumbai/mumbai-delhi-railway-line-gets-kavach-40-security-cover-pr-route-is-safe-local-trains-will-run-every-two-minutes-next-year-a941/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/mumbai-local-train_2026121847721.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "d33aceb20a2f",
-            "feed": "esakal",
-            "title": "मागोवा २०२६ : आदिवासी विकास विभाग",
+            "id": "bade62a0b0cb",
+            "feed": "lokmat",
+            "title": "नगरसेवक दिनकर पाटील याच्याविरुद्ध नऊ दिवसांत आठवा गुन्हा झाला दाखल; जमीन व्यवहारातील ३४ लाख ५० हजार थकविले",
             "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
                 "category": "maharashtra"
             },
-            "published": "2026-12-27T23:09:24",
-            "url": "https://www.esakal.com/uttar-maharashtra/nashik/tribal-school-protests",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-27/vwbiax01/Sakal20Wesite20Banner20_20Nashik.jpg",
+            "published": "2026-12-28T06:22:24",
+            "url": "https://www.lokmat.com/nashik/eighth-case-registered-against-corporator-dinkar-patil-in-nine-days-rs-34-lakh-50-thousand-defaulted-in-land-transaction-a941/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/nashik-dinkar-patil-court_2026121847718.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
+            "id": "54650b3d1172",
+            "feed": "lokmat",
+            "title": "शिर्डीत भाविकांची अडवणूक; ३५ एजंट जाळ्यात; पोलिसांचे ‘डिकॉय’ ऑपरेशन; थर्टीफर्स्टपूर्वी सापळा रचून पोलिसांनी केली कारवाई",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "maharashtra"
+            },
+            "published": "2026-12-28T06:13:37",
+            "url": "https://www.lokmat.com/ahilyanagar/devotees-obstructed-in-shirdi-35-agents-caught-police-decoy-operation-police-took-action-by-laying-a-trap-before-the-31st-a941/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/shirdi-temple_2026121847716.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         }
     ],
     "india": [
         {
-            "id": "747d2bf3fd73",
+            "id": "e4ce6e51d4dc",
             "feed": "maharashtratimes",
-            "title": "आर्थिक राशिभविष्य 28 डिसेंबर 2026: तुळला व्यवसायात लाभ! धनुसाठी नशिबाची साथ! तुमची राशी काय सांगते? पाहा, तुमचे राशिभविष्य",
+            "title": "Kashmir Snowfall: जम्मू-काश्मीर गोठले; बर्फवृष्टीमुळे आतापर्यंत 11 जणांचा करुण अंत, सहा बेपत्ता, पुढील 24 तास धोक्याचे",
             "source": {
                 "id": "maharashtratimes",
                 "name": "Maharashtra Times",
                 "website": "https://maharashtratimes.com",
                 "category": null
             },
-            "published": "2026-12-27T23:34:00",
-            "url": "https://maharashtratimes.com/astro/financial-horoscope/today-financial-money-horoscope-28-december-astrology-gajkesari-yog-aarthik-rashi-bhavishya-in-marathi/articleshow/137087160.cms",
+            "published": "2026-12-28T07:06:29",
+            "url": "https://maharashtratimes.com/india-news/jk-weather-fury-death-toll-reaches-11-six-missing-red-alert-issued-as-air-surface-transport-remain-disrupted/articleshow/137094077.cms",
             "image": "",
             "isBreaking": false,
-            "category_reason": "default"
+            "category_reason": "url"
         },
         {
-            "id": "6f5fbac0ada9",
-            "feed": "lokmat",
-            "title": "जेवताना घश्यात घास अडकला तर काय करावं? लगेच पाणी पिणं योग्य की चुकीचं, पाहा",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2026-12-27T23:32:13",
-            "url": "https://www.lokmat.com/sakhi/health/lifestyle-diseases/what-to-do-first-if-food-gets-stuck-in-throat-is-it-right-or-wrong-to-drink-water-a648/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/whatsapp-image-2026-12-27-at-5.14.01-pm_2026121847669.jpeg",
-            "isBreaking": false,
-            "category_reason": "default"
-        },
-        {
-            "id": "e31afb6c7a5d",
-            "feed": "maharashtratimes",
-            "title": "आजचे राशिभविष्य 28 डिसेंबर 2026 : 'या' राशींना मिळणार ग्रहस्थितीची साथ तर यांच्यासाठी पैशांची होणार बरकत! पहा आजचे राशिभविष्य काय सांगते?",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": null
-            },
-            "published": "2026-12-27T23:12:00",
-            "url": "https://maharashtratimes.com/astro/daily-rashi-bhavishya/todays-horoscope-28-december-2026-aajache-dainik-rashi-bhavishya-daily-prediction/articleshow/137063920.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "default"
-        },
-        {
-            "id": "bb1c80cea918",
+            "id": "cc16ec939dc3",
             "feed": "esakal",
-            "title": "Illegal Rooftop Restaurants PCMC : नववर्ष स्वागताची तयारी; सुरक्षेचा प्रश्न ऐरणीवर, पिंपरी चिंचवडमधील अनधिकृत रूफटॉप हॉटेल्स सुसाट",
+            "title": "करकायदा : परदेशातील मालमत्तेबाबत करदात्यांना दिलासा",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-27T23:08:51",
-            "url": "https://www.esakal.com/pimpri-chinchwad/pimpri-chinchwad-illegal-rooftop-hotels-new-year-safety-fire-audit-ysi02",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-27/ezxa8pvy/yuvraj-2026-12-27T230808.876.jpg",
+            "published": "2026-12-28T07:02:00",
+            "url": "https://www.esakal.com/sakal-money/foreign-asset-disclosure-relief-2026-schedule-fa-20-lakh-limit-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-27/0uvbh4bv/yuvraj-2026-12-27T193221.740.jpg",
             "isBreaking": false,
             "category_reason": "default"
         },
         {
-            "id": "45a4a69f7eac",
-            "feed": "lokmat",
-            "title": "“बोलताना सांभाळून बोला”; मेधा कुलकर्णींशी वाद घालणाऱ्या करवरियांना भाजपने दिली तंबी",
+            "id": "b90f264425c3",
+            "feed": "esakal",
+            "title": "अर्थभान : ‘काबिल-ए-तारीफ है तू !’",
             "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "india"
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
             },
-            "published": "2026-12-27T22:56:46",
-            "url": "https://www.lokmat.com/national/bjp-summons-former-mla-udaybhan-karwariya-over-reservation-free-india-remark-and-spat-with-mp-medha-kulkarni-a1001/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/udaybhan-karwariya-medha-kulkarni_2026121847692.jpg",
+            "published": "2026-12-28T07:00:00",
+            "url": "https://www.esakal.com/sakal-money/mutual-fund-investors-2026-discipline-large-cap-small-cap-gold-fund-review-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-27/7gpu02po/yuvraj-2026-12-27T193155.844.jpg",
             "isBreaking": false,
-            "category_reason": "feed"
+            "category_reason": "default"
+        },
+        {
+            "id": "5364161e1534",
+            "feed": "esakal",
+            "title": "आजचे राशिभविष्य - 28 डिसेंबर 2026",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-28T07:00:00",
+            "url": "https://www.esakal.com/horoscope/daily-horoscope-28-december-2026-marathi-leo-moon-sagittarius-sun-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-02-27/jqolocdx/1.jpg",
+            "isBreaking": false,
+            "category_reason": "default"
+        },
+        {
+            "id": "f77e7a140d4a",
+            "feed": "esakal",
+            "title": "Tomato Dosa Recipe: डाळ भिजवण्याची कटकट नाही, पीठ चाळण्याचीही गरज नाही! झटपट बनवा कुरकुरीत टोमॅटो डोसा",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-28T07:00:00",
+            "url": "https://www.esakal.com/food/easy-crispy-tomato-dosa-recipe-without-soaking-dal-or-fermentation-quick-morning-breakfast-ideas-aht00",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-27/8nietu38/Tomato-Dosa-Recipe.jpg",
+            "isBreaking": false,
+            "category_reason": "default"
         }
     ],
     "world": [
+        {
+            "id": "5a660811ed3e",
+            "feed": "esakal",
+            "title": "WTC मध्ये सर्वाधिक धावा करणारे टॉप-५ फलंदाज",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-28T06:28:00",
+            "url": "https://www.esakal.com/ampstories/web-story/most-runs-world-test-championship-joe-root-7000-steve-smith-5000-wtc-psk96",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-27/85ka58pv/Most-Runs-World-Test-Championship-7.jpg",
+            "isBreaking": false,
+            "category_reason": "keyword"
+        },
         {
             "id": "70774e03e178",
             "feed": "esakal",
@@ -234,52 +250,52 @@
     ],
     "business": [
         {
-            "id": "0c2707486e0b",
+            "id": "b26d07039aae",
             "feed": "esakal",
-            "title": "Yes Bank : भारतीय बँकिंग क्षेत्रात मोठी उलथापालथ! येस बँक जपानी कंपनीच्या ताब्यात जाणार? ७४ हजार कोटींची ऑफर, 30 डिसेंबरला मोठा निर्णय",
+            "title": "अर्थवेध : आढावा २०२६चा आणि कानोसा २०२७चा!",
             "source": {
                 "id": "esakal",
                 "name": "eSakal",
                 "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-27T22:36:22",
-            "url": "https://www.esakal.com/sakal-money/businessbankingyes-bank-smbc-takeover-sumitomo-mitsui-offer-rs-74617-crore-60-percent-stake-rbi-approval-board-meeting-december-30-ymk86",
-            "image": "https://cf-images.assettype.com/esakal/2026-12-27/4v7dwkxc/Yes-Bank-.jpg",
+            "published": "2026-12-28T07:01:00",
+            "url": "https://www.esakal.com/sakal-money/arthavedh-2026-review-2027-outlook-sensex-rupee-market-analysis-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-27/o3v7k4if/yuvraj-2026-12-27T193129.444.jpg",
             "isBreaking": false,
             "category_reason": "keyword"
         },
         {
-            "id": "c739ebe20a8f",
-            "feed": "lokmat",
-            "title": "भारत-EU व्यापार कराराचा परिणाम; सेकंड-हँड लग्झरी कारच्या किमती ३० टक्क्यांपर्यंत घसरल्या",
+            "id": "b6d36871961e",
+            "feed": "esakal",
+            "title": "अर्थबोध : ‘एफआयआय’ गेले गावाला...!",
             "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": "business"
-            },
-            "published": "2026-12-27T20:41:26",
-            "url": "https://www.lokmat.com/business/news/impact-of-india-eu-trade-deal-second-hand-luxury-car-prices-fall-by-up-to-30-percent-a732/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/luxury-carss_2026121847681.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "997ace2b40ea",
-            "feed": "lokmat",
-            "title": "Fish Business Scheme : महाडीबीटी पोर्टलवर मुख्यमंत्री मत्स्यसंपदा योजनेचा अर्ज नेमका कसा करावा, जाणून घ्या स्टेप बाय स्टेप",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
                 "category": null
             },
-            "published": "2026-12-27T20:35:01",
-            "url": "https://www.lokmat.com/agriculture/agri-business/fisheries/fish-business-scheme-how-to-submit-an-application-for-the-mukhyamantri-matsyasampada-yojana-on-the-mahadbt-portal-a993/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/matsy-samda_2026121847673.jpeg",
+            "published": "2026-12-28T07:00:00",
+            "url": "https://www.esakal.com/sakal-money/fii-exit-market-volatility-nifty-sensex-dii-buying-support-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-27/vxy9nehm/yuvraj-2026-12-27T193055.881.jpg",
             "isBreaking": false,
-            "category_reason": "url"
+            "category_reason": "keyword"
+        },
+        {
+            "id": "0d0e41feac6b",
+            "feed": "esakal",
+            "title": "शेअर बाजार : निट्टा जिलेटीन इंडिया",
+            "source": {
+                "id": "esakal",
+                "name": "eSakal",
+                "website": "https://www.esakal.com",
+                "category": null
+            },
+            "published": "2026-12-28T07:00:00",
+            "url": "https://www.esakal.com/sakal-money/nitta-gelatin-india-share-analysis-capex-expansion-valuation-ysi02",
+            "image": "https://cf-images.assettype.com/esakal/2026-12-27/09wqw2hy/yuvraj-2026-12-27T193025.042.jpg",
+            "isBreaking": false,
+            "category_reason": "keyword"
         }
     ]
 }
