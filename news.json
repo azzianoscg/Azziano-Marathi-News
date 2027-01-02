@@ -1,24 +1,56 @@
 {
-    "lastUpdated": "02-01-2027 | 12:59 AM IST",
+    "lastUpdated": "02-01-2027 | 06:29 AM IST",
     "maharashtra": [
         {
-            "id": "d5e3969db072",
+            "id": "a8b0a6126392",
             "feed": "lokmat",
-            "title": "महामार्ग ओलांडताना बिबट्याला दोन वाहनांची धडक; जखमी अवस्थेत उसाच्या शेतात आश्रय",
+            "title": "एमआयडीसीच्या जमिनींवर आता पुनर्विकासाची कवाडे; सरकारचा प्रस्ताव; अधिकृत रहिवाशांना देणार २५ टक्के वाढीव घर",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": null
+            },
+            "published": "2027-01-02T06:23:13",
+            "url": "https://www.lokmat.com/navi-mumbai/redevelopment-efforts-now-underway-on-midc-lands-government-proposal-25-percent-additional-housing-will-be-provided-to-authorized-residents-a941/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/midc-news_2027011851445.jpg",
+            "isBreaking": false,
+            "category_reason": "url"
+        },
+        {
+            "id": "5ab232e314e0",
+            "feed": "lokmat",
+            "title": "खून प्रकरणाच्या तपासात राजकीय हस्तक्षेप? न्यायालयाने पोलिसांवर ओढले ताशेरे; आरोपी निलेश भोसलेचा अटकपूर्व जामीन फेटाळला",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": "maharashtra"
             },
-            "published": "2027-01-02T00:12:19",
-            "url": "https://www.lokmat.com/ahilyanagar/leopard-hit-by-two-vehicles-while-crossing-highway-injured-takes-shelter-in-sugarcane-field-a1001/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/leopard-hit-by-two-vehicles_2027011851422.jpg",
+            "published": "2027-01-02T06:14:31",
+            "url": "https://www.lokmat.com/mumbai/political-interference-in-the-investigation-of-the-murder-case-court-slams-police-accused-nilesh-bhosales-anticipatory-bail-rejected-a941/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/court-crime_2027011851443.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "38c749068927",
+            "id": "ba80a449f071",
+            "feed": "lokmat",
+            "title": "नवी मुंबईकरांसाठी रस्त्यावर उतरणार, मंत्रिपद गेले डब्यात; आठ दिवसांत पाणीप्रश्न सोडवा : गणेश नाईक",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": null
+            },
+            "published": "2027-01-02T06:04:38",
+            "url": "https://www.lokmat.com/navi-mumbai/will-take-to-the-streets-for-navi-mumbaikars-ministerial-post-in-the-bag-solve-the-water-issue-in-eight-days-ganesh-naik-a941/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/ganesh-naik-minister_2027011851441.jpg",
+            "isBreaking": false,
+            "category_reason": "url"
+        },
+        {
+            "id": "fefa25fd0a94",
             "feed": "lokmat",
             "title": "नेपाळला विकण्यासाठी नेणाऱ्या अपहृत मुलीची पोलिसांकडून सिनेस्टाईल सुटका; धावत्या ट्रेनमधून लावला शोध",
             "source": {
@@ -27,62 +59,62 @@
                 "website": "https://www.lokmat.com",
                 "category": "maharashtra"
             },
-            "published": "2027-01-02T00:07:33",
-            "url": "https://www.lokmat.com/nagpur/police-rescue-kidnapped-girl-who-was-being-taken-to-nepal-to-be-sold-cinestyle-a877-c1001/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/indian-railway-a_202209886721.jpg",
+            "published": "2027-01-02T05:56:16",
+            "url": "https://www.lokmat.com/nagpur/police-rescue-kidnapped-girl-who-was-being-taken-to-nepal-for-sale-search-made-on-a-moving-train-a941/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/mumbai-police-arrested_2027011851439.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         },
         {
-            "id": "5b53c552debb",
+            "id": "085f24eb6c4f",
             "feed": "lokmat",
-            "title": "राष्ट्रवादीचे टेन्शन वाढणार, रोहित पवार उद्या शिर्डीत करणार मोठी घोषणा, संघटनेचे नावही ठरले?",
+            "title": "Vinod Tawde: विनोद तावडे यांच्या 'संविधानाच्या प्रती'सह फोटोने रंगल्या चर्चा; केंद्रीय मंत्रिमंडळ विस्तारात मिळणार नवी जबाबदारी?",
             "source": {
                 "id": "lokmat",
                 "name": "Lokmat",
                 "website": "https://www.lokmat.com",
                 "category": "maharashtra"
             },
-            "published": "2027-01-01T23:57:29",
-            "url": "https://www.lokmat.com/maharashtra/rohit-pawar-expected-to-be-announced-new-political-organisation-in-maharashtra-named-maharashtra-dharma-vichar-manch-a1001/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/rohit-pawar-party_2027011851420.jpg",
-            "isBreaking": false,
-            "category_reason": "feed"
-        },
-        {
-            "id": "a91b653335a9",
-            "feed": "esakal",
-            "title": "Pune Grand Challenge Tour : मावळ, मुळशीतील १३० कि.मी. रस्ते गुळगुळीत; पीएमआरडीएकडून २१८ कोटींचा निधी वर्ग",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2027-01-01T23:34:20",
-            "url": "https://www.esakal.com/pimpri-chinchwad/pune-grand-challenge-tour-130-km-of-roads-in-maval-and-mulshi-to-become-smooth-pmrda-transfers-rupees-218-crore-fund-pjp78",
-            "image": "https://cf-images.assettype.com/esakal/2027-01-01/7q5bqcwc/PMRDA",
-            "isBreaking": false,
-            "category_reason": "keyword"
-        },
-        {
-            "id": "b9c48142d24d",
-            "feed": "esakal",
-            "title": "Baramati Crime : आईचा खून करून मृतदेह शेडमध्ये पुरला; बारामतीतील ढेकळवाडी येथे पैशांवरून झालेल्या वादातून प्रकार",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": "maharashtra"
-            },
-            "published": "2027-01-01T23:19:57",
-            "url": "https://www.esakal.com/pune/mother-murdered-and-body-buried-in-shed-incident-occurs-over-money-dispute-in-dhekalwadi-baramati-crime-pjp78",
-            "image": "https://cf-images.assettype.com/esakal/2026-01-30/ta20gkq3/crime",
+            "published": "2027-01-02T05:40:52",
+            "url": "https://www.lokmat.com/mumbai/vinod-tawde-vinod-tawdes-photo-with-copy-of-the-constitution-sparked-discussions-will-he-get-new-responsibility-in-the-union-cabinet-expansion-a941/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/bjp-vinod-tawade_2027011851435.jpg",
             "isBreaking": false,
             "category_reason": "feed"
         }
     ],
     "india": [
+        {
+            "id": "8597ebe71bf8",
+            "feed": "maharashtratimes",
+            "title": "नवीन वर्षात BSNL चा 'डेटा पॉवर्ड पॅक' चर्चेत; फक्त 97 मध्ये 20 दिवसांची व्हॅलिडिटी, 300GB डेटा आणि अनलिमिटेड कॉलिंग",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": null
+            },
+            "published": "2027-01-02T06:00:00",
+            "url": "https://maharashtratimes.com/gadget-news/bsnl-rs-97-data-powered-pack-offers-300gb-high-speed-data-unlimited-calling-and-20-days-validity-for-new-users/articleshow/137222423.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "default"
+        },
+        {
+            "id": "7efb586c7551",
+            "feed": "maharashtratimes",
+            "title": "अंकभविष्य 2 January 2027: मूलांक 4, 8, 9 कामाचे कौतुक, नशिबाची साथ! जाणून घ्या,अंकशास्त्रानुसार तुमचे राशिभविष्य",
+            "source": {
+                "id": "maharashtratimes",
+                "name": "Maharashtra Times",
+                "website": "https://maharashtratimes.com",
+                "category": null
+            },
+            "published": "2027-01-02T03:04:00",
+            "url": "https://maharashtratimes.com/astro/numerology/numerology-horoscope-2-january-vashi-and-sarvarth-siddhi-yog-daily-astrology-ank-bhavishya/articleshow/137232175.cms",
+            "image": "",
+            "isBreaking": false,
+            "category_reason": "default"
+        },
         {
             "id": "b8fa64d798a3",
             "feed": "esakal",
@@ -130,38 +162,6 @@
             "image": "",
             "isBreaking": false,
             "category_reason": "default"
-        },
-        {
-            "id": "f10bbf3bce83",
-            "feed": "lokmat",
-            "title": "सकाळी मिस्ट्री वुमनसोबत फोटो, रात्री दुखापत झालेला चेहरा; सलमान खानच्या पोस्टने वाढवली चिंता",
-            "source": {
-                "id": "lokmat",
-                "name": "Lokmat",
-                "website": "https://www.lokmat.com",
-                "category": null
-            },
-            "published": "2027-01-01T23:25:15",
-            "url": "https://www.lokmat.com/filmy/bollywood/salman-khan-shares-photo-with-mystery-woman-in-the-morning-fans-concerned-over-eye-injury-in-night-post-a1001/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/salman-khan-new-year-post_2027011851419.jpg",
-            "isBreaking": false,
-            "category_reason": "default"
-        },
-        {
-            "id": "0db7f0a34eca",
-            "feed": "esakal",
-            "title": "आसाराम बापूच्या पत्नीचं निधन; पाच महिन्यांपासून रुग्णालयात सुरू होते उपचार",
-            "source": {
-                "id": "esakal",
-                "name": "eSakal",
-                "website": "https://www.esakal.com",
-                "category": null
-            },
-            "published": "2027-01-01T22:51:29",
-            "url": "https://www.esakal.com/desh/asaram-wife-lakshmi-devi-death-hospital-treatment-five-months-funeral-update-spb94",
-            "image": "https://cf-images.assettype.com/esakal/2027-01-01/eretjqc9/Asaram-Wife",
-            "isBreaking": false,
-            "category_reason": "url"
         }
     ],
     "world": [
@@ -298,6 +298,22 @@
     ],
     "business": [
         {
+            "id": "57351286d27e",
+            "feed": "lokmat",
+            "title": "१०, २० आणि १०० रुपयांच्या नव्या नोटा लवकरच चलनात! सुरक्षा अन् टिकाऊपणात मोठे बदल; जुन्या नोटाही राहणार वैध",
+            "source": {
+                "id": "lokmat",
+                "name": "Lokmat",
+                "website": "https://www.lokmat.com",
+                "category": "business"
+            },
+            "published": "2027-01-02T05:45:09",
+            "url": "https://www.lokmat.com/business/news/new-notes-of-10-20-and-100-rupees-will-soon-be-in-circulation-major-changes-in-security-and-durability-old-notes-will-also-remain-valid-a941/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/reserve-bank-of-india-new_2027011851438.jpg",
+            "isBreaking": false,
+            "category_reason": "feed"
+        },
+        {
             "id": "de96c2682fe6",
             "feed": "maharashtratimes",
             "title": "Bank Cyber Attack : ठाण्याच्या TJSB बँकेवर सायबर हल्ल्याचा प्रयत्न, एकाच दिवसात दोन बँका चर्चेत! 4 सेवा तात्पुरत्या बंद",
@@ -328,22 +344,6 @@
             "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/686x514/5-financial-habits_2027011851417.jpg",
             "isBreaking": false,
             "category_reason": "feed"
-        },
-        {
-            "id": "dbf6ebf120a3",
-            "feed": "maharashtratimes",
-            "title": "Cotton Import Duty Free: ६ महिन्यांची मुदतवाढ, कापूस उत्पादकांना मोठा फटका बसणार?",
-            "source": {
-                "id": "maharashtratimes",
-                "name": "Maharashtra Times",
-                "website": "https://maharashtratimes.com",
-                "category": null
-            },
-            "published": "2027-01-01T21:01:00",
-            "url": "https://maharashtratimes.com/agriculture/cotton-import-duty-free-extension-june-2027-india-cotton-price-forecast/videoshow/137228343.cms",
-            "image": "",
-            "isBreaking": false,
-            "category_reason": "url"
         }
     ]
 }
